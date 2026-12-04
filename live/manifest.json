@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "channel": "live",
+  "seq": 1,
+  "version": "r1-2026-12-04",
+  "commit": "2f71112cd71d6146ee3f0966ab1e5eb7b7e6e967",
+  "created": "2026-12-04 03:12:59 PST",
+  "bundle": "bundles/2f71112cd71d6146ee3f0966ab1e5eb7b7e6e967-1.bin",
+  "sha256": "792018d6824a1b16c84a04c2e35d45279aa41a7411618484672c9606968adf10",
+  "size": 125,
+  "files": 0,
+  "note": "baseline: records the live commit, changes no files"
+}
