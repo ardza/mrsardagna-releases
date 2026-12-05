@@ -1,13 +1,15 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 7,
-  "version": "r7-2026-12-05",
-  "commit": "e702d9efe4baacd9fbd47f1bf39f84eaf9825f9a",
-  "created": "2026-12-05 05:00:56 PST",
-  "bundle": "bundles/e702d9efe4baacd9fbd47f1bf39f84eaf9825f9a-7.bin",
-  "sha256": "fadb22c58626b41a8ee7263655523f8eb4c7504872a4e7e1cb1867df360b9494",
-  "size": 4888519,
-  "files": 601,
-  "note": "Zach okayed Dec 5 4:19 AM PST: v52 - games fit on screen + open in Present mode"
+  "seq": 8,
+  "version": "r8-2026-12-05",
+  "commit": "e122bc456bdea465d3209dac13b73bf5827a1c74",
+  "created": "2026-12-05 08:11:44 PST",
+  "bundle": "bundles/e122bc456bdea465d3209dac13b73bf5827a1c74-8.bin",
+  "sha256": "92751c9e14f30be76dbe1760b838aa4bcbe494f189c4162f83e46dfba9b270ef",
+  "size": 4959120,
+  "files": 607,
+  "note": "Zach okayed 4:19 AM Dec 5: v53 site banner, plan fail-closed, data-key allow-list, admin bug form, doc present, spring contrast, clock fixes, edit-link lock",
+  "fixed_bugs": [],
+  "site_version": "v53"
 }
