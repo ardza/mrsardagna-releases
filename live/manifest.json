@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 2,
-  "version": "r2-2026-12-04",
-  "commit": "e6836c393cc34425d87911361cabdc482aa4bb06",
-  "created": "2026-12-04 20:54:49 PST",
-  "bundle": "bundles/e6836c393cc34425d87911361cabdc482aa4bb06-2.bin",
-  "sha256": "f2ce94880c3a9b384f06e06b5c7dd215e1f9dd8c97e260050c035f982dfc9d75",
-  "size": 4578405,
+  "seq": 3,
+  "version": "r3-2026-12-04",
+  "commit": "cd01d2743994d1a7d97a76d6f280e0b64ee01a3b",
+  "created": "2026-12-04 21:04:18 PST",
+  "bundle": "bundles/cd01d2743994d1a7d97a76d6f280e0b64ee01a3b-3.bin",
+  "sha256": "2e27b2563dda9d9b308f94314077f20ef11a072819afabd0541143d1a0c1866a",
+  "size": 4578375,
   "files": 550,
-  "note": "Zach okayed Dec 4 8:41 PM PT: overnight merge minus legal pages"
+  "note": "Hotfix for API 500 after r2, Zach-reported 9:02 PM"
 }
