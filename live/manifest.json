@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 5,
-  "version": "r5-2026-12-05",
-  "commit": "49f833051cd7f446814227d2b5c66f6eef0d2c12",
-  "created": "2026-12-05 04:12:15 PST",
-  "bundle": "bundles/49f833051cd7f446814227d2b5c66f6eef0d2c12-5.bin",
-  "sha256": "6b0bb5b2fa70ef4e9375d91a77b755f2fbb8f3928c22d9cb5c0035d2b7ae5950",
-  "size": 4879253,
-  "files": 598,
-  "note": "Zach okayed Dec 5 3:38 AM PST: v50 push - tumbleweed, 404 page, vocab regroup, live whiteboard photos, security audit + rate limits, Y1 key-case fix, 5 math games (Off)"
+  "seq": 6,
+  "version": "r6-2026-12-05",
+  "commit": "71dc089708e3f4072d11b19cda8e8238a0ae8c16",
+  "created": "2026-12-05 04:37:04 PST",
+  "bundle": "bundles/71dc089708e3f4072d11b19cda8e8238a0ae8c16-6.bin",
+  "sha256": "f121109d08743ba2efd4f60936c6f300fb3e33cee43b440f1d4e52e469842816",
+  "size": 4884935,
+  "files": 599,
+  "note": "Zach okayed Dec 5 4:19 AM PST: hotfix v51 - Off games hide like tools"
 }
