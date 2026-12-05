@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 4,
-  "version": "r4-2026-12-04",
-  "commit": "18c373869b8dbe1a39121ea7b770c794f23df4a1",
-  "created": "2026-12-04 22:20:03 PST",
-  "bundle": "bundles/18c373869b8dbe1a39121ea7b770c794f23df4a1-4.bin",
-  "sha256": "652fe5bbeb73b84da23219fcf3855b25bac056c30692bcb399c9d7a4099af177",
-  "size": 4605757,
-  "files": 555,
-  "note": "Zach okayed Dec 4 10:19 PM PST: Water units, whiteboard text-align, Tools dropdown, and live-whiteboard"
+  "seq": 5,
+  "version": "r5-2026-12-05",
+  "commit": "49f833051cd7f446814227d2b5c66f6eef0d2c12",
+  "created": "2026-12-05 04:12:15 PST",
+  "bundle": "bundles/49f833051cd7f446814227d2b5c66f6eef0d2c12-5.bin",
+  "sha256": "6b0bb5b2fa70ef4e9375d91a77b755f2fbb8f3928c22d9cb5c0035d2b7ae5950",
+  "size": 4879253,
+  "files": 598,
+  "note": "Zach okayed Dec 5 3:38 AM PST: v50 push - tumbleweed, 404 page, vocab regroup, live whiteboard photos, security audit + rate limits, Y1 key-case fix, 5 math games (Off)"
 }
