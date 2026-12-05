@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 6,
-  "version": "r6-2026-12-05",
-  "commit": "71dc089708e3f4072d11b19cda8e8238a0ae8c16",
-  "created": "2026-12-05 04:37:04 PST",
-  "bundle": "bundles/71dc089708e3f4072d11b19cda8e8238a0ae8c16-6.bin",
-  "sha256": "f121109d08743ba2efd4f60936c6f300fb3e33cee43b440f1d4e52e469842816",
-  "size": 4884935,
-  "files": 599,
-  "note": "Zach okayed Dec 5 4:19 AM PST: hotfix v51 - Off games hide like tools"
+  "seq": 7,
+  "version": "r7-2026-12-05",
+  "commit": "e702d9efe4baacd9fbd47f1bf39f84eaf9825f9a",
+  "created": "2026-12-05 05:00:56 PST",
+  "bundle": "bundles/e702d9efe4baacd9fbd47f1bf39f84eaf9825f9a-7.bin",
+  "sha256": "fadb22c58626b41a8ee7263655523f8eb4c7504872a4e7e1cb1867df360b9494",
+  "size": 4888519,
+  "files": 601,
+  "note": "Zach okayed Dec 5 4:19 AM PST: v52 - games fit on screen + open in Present mode"
 }
