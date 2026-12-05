@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 3,
-  "version": "r3-2026-12-04",
-  "commit": "cd01d2743994d1a7d97a76d6f280e0b64ee01a3b",
-  "created": "2026-12-04 21:04:18 PST",
-  "bundle": "bundles/cd01d2743994d1a7d97a76d6f280e0b64ee01a3b-3.bin",
-  "sha256": "2e27b2563dda9d9b308f94314077f20ef11a072819afabd0541143d1a0c1866a",
-  "size": 4578375,
-  "files": 550,
-  "note": "Hotfix for API 500 after r2, Zach-reported 9:02 PM"
+  "seq": 4,
+  "version": "r4-2026-12-04",
+  "commit": "18c373869b8dbe1a39121ea7b770c794f23df4a1",
+  "created": "2026-12-04 22:20:03 PST",
+  "bundle": "bundles/18c373869b8dbe1a39121ea7b770c794f23df4a1-4.bin",
+  "sha256": "652fe5bbeb73b84da23219fcf3855b25bac056c30692bcb399c9d7a4099af177",
+  "size": 4605757,
+  "files": 555,
+  "note": "Zach okayed Dec 4 10:19 PM PST: Water units, whiteboard text-align, Tools dropdown, and live-whiteboard"
 }
