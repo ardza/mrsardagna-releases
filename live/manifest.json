@@ -1,15 +1,15 @@
 {
   "format": 1,
   "channel": "live",
-  "seq": 8,
-  "version": "r8-2026-12-05",
-  "commit": "e122bc456bdea465d3209dac13b73bf5827a1c74",
-  "created": "2026-12-05 08:11:44 PST",
-  "bundle": "bundles/e122bc456bdea465d3209dac13b73bf5827a1c74-8.bin",
-  "sha256": "92751c9e14f30be76dbe1760b838aa4bcbe494f189c4162f83e46dfba9b270ef",
-  "size": 4959120,
-  "files": 607,
-  "note": "Zach okayed 4:19 AM Dec 5: v53 site banner, plan fail-closed, data-key allow-list, admin bug form, doc present, spring contrast, clock fixes, edit-link lock",
+  "seq": 9,
+  "version": "r9-2026-12-06",
+  "commit": "7878cd0640aebf07eafeb45fa1bceba422d417f8",
+  "created": "2026-12-06 13:41:33 PST",
+  "bundle": "bundles/7878cd0640aebf07eafeb45fa1bceba422d417f8-9.bin",
+  "sha256": "7f75cd0550bd89c896dc087220470312b4bf44279b720670332887815aaeecc9",
+  "size": 5193442,
+  "files": 629,
+  "note": "Zach okayed pre-demo push v54",
   "fixed_bugs": [],
-  "site_version": "v53"
+  "site_version": "v54"
 }
