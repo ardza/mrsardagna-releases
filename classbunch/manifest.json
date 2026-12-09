@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 3,
- "commit": "0a2be46d200d5ba5b318cc5508d75bab8110ca00",
+ "seq": 4,
+ "commit": "503f50a4770726bd3ab028bfa6960a6bf6f7d2b4",
  "target": "launch",
- "version": "r3-2026-12-08",
- "created": "2026-12-08 19:35:10 PST",
- "bundle": "bundles/0a2be46d200d5ba5b318cc5508d75bab8110ca00-3.bin",
- "sha256": "e99ba82164eace4a5e70d252f1dd0b9277dad405b7d6d828b281f9f7d6c4b9c9",
- "size": 3844891,
- "note": "Report a problem pop-up (switch Free/Off) + privacy wording",
+ "version": "r4-2026-12-08",
+ "created": "2026-12-08 20:23:52 PST",
+ "bundle": "bundles/503f50a4770726bd3ab028bfa6960a6bf6f7d2b4-4.bin",
+ "sha256": "10f37f735ff5a357405185ef0f8243f3c2ddb0f7df0d3960adef7a432ed3c0ff",
+ "size": 3847756,
+ "note": "Weather from the National Weather Service",
  "files": [
   {
    "p": "apple-touch-icon.png",
@@ -558,8 +558,8 @@
   },
   {
    "p": "js/dashboard.js",
-   "s": 99356,
-   "h": "08e25d651c85e17361ea39a9e5d149978444d71e31dfdc59a676cd3915f6d399"
+   "s": 99418,
+   "h": "a3c0e384c1a26c9c116b0220e3d9d93978598509ed3d3ed525253f0bf1557d97"
   },
   {
    "p": "js/define.js",
@@ -853,8 +853,8 @@
   },
   {
    "p": "js/weather.js",
-   "s": 6385,
-   "h": "fee6ce32d8b85b8709ca921ffd8928b36ae495362aa1febc33ccc467bf2c769c"
+   "s": 16020,
+   "h": "41add392896e80c96ac4ef6d0791927be294cab4b442adc32cdf94c2ea3146f1"
   },
   {
    "p": "og-image.png",
@@ -1923,13 +1923,13 @@
   },
   {
    "p": "index.html",
-   "s": 8392,
-   "h": "407ac5c904ccbbf00f46be9ba7c01bede8671e6e0c2183b77d21f4caed78d1ae"
+   "s": 8316,
+   "h": "f7a821fd3e9eb21b73c2a108b811389826c5eb0ec153e739858d3b16cd2d05e0"
   },
   {
    "p": "privacy.html",
-   "s": 22809,
-   "h": "d27ebc91b565c78f0913c1a47d22fb52680d53d6cc713068eb4835553c00668f"
+   "s": 22800,
+   "h": "599799865f7c3fac5ea4b945a32b49b77ec4c1d0447b421db3e1eb5d800fad87"
   },
   {
    "p": "quiet-water/index.html",
@@ -1964,15 +1964,15 @@
   {
    "p": "sw.js",
    "s": 3664,
-   "h": "33925000dc622c6eedee867705e837e965e1453e0465ad1eb39d985700952065"
+   "h": "608574ae481fbec14c897998205670dadc169bbc7207adea2fbc29d496785b4d"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v85",
+ "site_version": "v86",
  "sw_cache": {
   "quiet-water/sw.js": "quiet-water-site-v48",
-  "sw.js": "ma-site-v85"
+  "sw.js": "ma-site-v86"
  },
- "smoke_marker": "cb-release:0a2be46d200d5ba5b318cc5508d75bab8110ca00:3",
- "index_nomarker_sha256": "f9a985631848ce497a2a15bae61921f7829f327ed4b97fef2e157e7e102c4ab9"
+ "smoke_marker": "cb-release:503f50a4770726bd3ab028bfa6960a6bf6f7d2b4:4",
+ "index_nomarker_sha256": "c90151beada4bbb325fc054bc8a874ff050d823eba4824c293d12879925137ab"
 }
