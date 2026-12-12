@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 6,
- "commit": "64f84e6f6554c49df8eaf7cc67a3fe3dbd026102",
+ "seq": 7,
+ "commit": "ef4a21294ae4fe1bdbc14e495b83b89b28b08763",
  "target": "launch",
- "version": "r6-2026-12-10",
- "created": "2026-12-10 21:48:04 PST",
- "bundle": "bundles/64f84e6f6554c49df8eaf7cc67a3fe3dbd026102-6.bin",
- "sha256": "05ed985e7eaa027de4ceba348181e4038762764291f1d418ccd2d23e7e6045bc",
- "size": 3848732,
- "note": "flash and 404 fix",
+ "version": "r7-2026-12-11",
+ "created": "2026-12-11 22:04:32 PST",
+ "bundle": "bundles/ef4a21294ae4fe1bdbc14e495b83b89b28b08763-7.bin",
+ "sha256": "e3f6eaf1f8c4ef592cc5f000ec2d241d18d6d612162da7fd8290c3b928b30b04",
+ "size": 3848890,
+ "note": "Temporary Coming Soon page while bug fixes finish",
  "files": [
   {
    "p": "apple-touch-icon.png",
@@ -1923,8 +1923,8 @@
   },
   {
    "p": "index.html",
-   "s": 8265,
-   "h": "3d76aa0611aa33df7e56b97a22fa4c27c076efebabb4f07c5c6d0d29f86a49dd"
+   "s": 3619,
+   "h": "652c28e8a27b432e8cb3cc6881fdf458c0ba88a0732f0970998f574e7020c89c"
   },
   {
    "p": "privacy.html",
@@ -1963,16 +1963,16 @@
   },
   {
    "p": "sw.js",
-   "s": 3664,
-   "h": "2d82700c4cc022bf33703affc3a0e72fa1dce60acd26f7a3b9986462ee849485"
+   "s": 3734,
+   "h": "7823bd35e30f4532e8097e2a6f9fd094605579324ba0b01e88e2ec138a85cfa8"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v88",
+ "site_version": "v89",
  "sw_cache": {
   "quiet-water/sw.js": "quiet-water-site-v50",
-  "sw.js": "ma-site-v88"
+  "sw.js": "ma-site-v89"
  },
- "smoke_marker": "cb-release:64f84e6f6554c49df8eaf7cc67a3fe3dbd026102:6",
- "index_nomarker_sha256": "b46f16ec15daae28b710fbbf1468368b1731ceb654dfed58cfabb707b85410e3"
+ "smoke_marker": "cb-release:ef4a21294ae4fe1bdbc14e495b83b89b28b08763:7",
+ "index_nomarker_sha256": "a755e602c7445c424c22a6820d4de5574fc86a4e17e8002ceb16df5e7d9bad20"
 }
