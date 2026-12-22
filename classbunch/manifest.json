@@ -1,14 +1,14 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 11,
+ "seq": 12,
  "commit": "e79eaef72297f58ff2310783dd1fcc4db09251e0",
  "target": "launch",
- "version": "r11-2026-12-21",
- "created": "2026-12-21 19:50:23 PST",
- "bundle": "bundles/e79eaef72297f58ff2310783dd1fcc4db09251e0-11.bin",
- "sha256": "4909a40e9293afc0f8cd833587dda76a5742b2a74274afc5b9646a87bef9bf73",
- "size": 15100453,
+ "version": "r12-2026-12-21",
+ "created": "2026-12-21 19:50:41 PST",
+ "bundle": "bundles/e79eaef72297f58ff2310783dd1fcc4db09251e0-12.bin",
+ "sha256": "887b4a6f6ca93a5e20605421c1a233b40f55b9f17b9cb9fcd9aa6f79c4a333a4",
+ "size": 15100455,
  "note": "Zach okayed Dec 21 6:37 PM PT: Release 11, simpler greeting weather and Contact page form",
  "files": [
   {
@@ -4454,7 +4454,7 @@
   {
    "p": "index.html",
    "s": 8389,
-   "h": "1c482d538f2838707728f3d51a4d79ba9e6dffce3a88e585fcbe2ed3ea58f35a"
+   "h": "5234310c7b877925ab5ed203be56eafe5627f5ee982fd3c7813f9d092434e078"
   },
   {
    "p": "privacy.html",
@@ -4515,6 +4515,6 @@
   "quiet-water/sw.js": "quiet-water-site-v63",
   "sw.js": "ma-site-v131"
  },
- "smoke_marker": "cb-release:e79eaef72297f58ff2310783dd1fcc4db09251e0:11",
+ "smoke_marker": "cb-release:e79eaef72297f58ff2310783dd1fcc4db09251e0:12",
  "index_nomarker_sha256": "22a317e9b48fe85dec31714e4221f2b3f2e7c44cb5462a79cca8fb742e08d21f"
 }
