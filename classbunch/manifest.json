@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 20,
- "commit": "bf663de68648abe47f1c1726983102647b328615",
+ "seq": 21,
+ "commit": "e96fad955d44c411cd989f255a78d47344d1f070",
  "target": "launch",
- "version": "r20-2026-12-23",
- "created": "2026-12-23 02:52:59 PST",
- "bundle": "bundles/bf663de68648abe47f1c1726983102647b328615-20.bin",
- "sha256": "b3027361aae6b8d21ed32edc01ff0a3d9336f60b853ed743c38142a33e040ac5",
- "size": 15831919,
- "note": "Dec 23 2:21 AM PT: Zach said go to merge and upload the account email change",
+ "version": "r21-2026-12-27",
+ "created": "2026-12-27 15:18:56 PST",
+ "bundle": "bundles/e96fad955d44c411cd989f255a78d47344d1f070-21.bin",
+ "sha256": "f8e30f7d38a0d940a8267420f7d33e0054adff5d0195654f1c4d1504b647a2c3",
+ "size": 17619587,
+ "note": "Dec 27 3:09 PM PT: Zach approved deploying the finished ClassBunch changes (Quiet Time Float fix, noise meter across pages, two-device sign-in limit, Constellations + default backgrounds, no-refund wording, Edit dashboard cleanup, BunchMaker refresh); Phonics later",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -23,18 +23,18 @@
   },
   {
    "p": "_test-accounts/accounts-features.js",
-   "s": 54644,
-   "h": "647f3e5c6b6c9e65249b4755cbd36eb59a4192466a7315761a7d7365f2ce27e3"
+   "s": 54711,
+   "h": "16c59f33d1632a0d4189d21870501c4a9a4bf0152ea394a630738ccd7dae4194"
   },
   {
    "p": "_test-accounts/accounts-switches.js",
-   "s": 32309,
-   "h": "4e0b6b66b1368c80b2dad57c377f6bf87a73049fd05497eeb68cb256e753dff5"
+   "s": 32382,
+   "h": "631f8536ade6edc5bd2b91058199030dc326511948aa75e08ded9846fd095f10"
   },
   {
    "p": "_test-accounts/accounts-sync.js",
-   "s": 224919,
-   "h": "1c7584b69c31867c093fe777cf3483a6bc43bb529d5ab20fc699b010f3974606"
+   "s": 225308,
+   "h": "0c407ba84ce3f2843c6873a4976bf2aa7becdec845d0a53511d5d91429f80b90"
   },
   {
    "p": "_test-accounts/accounts-trial.js",
@@ -58,8 +58,8 @@
   },
   {
    "p": "_test-accounts/api/billing.php",
-   "s": 32567,
-   "h": "23e6e2f0a66e7594f5067a1d32fa6df1c11b5f43a0c4aa7e1bebeb6867f2d453"
+   "s": 32673,
+   "h": "262aa6322980c826f87e25d400c69c33903eb80d5c5d2a4910810145ebad62ed"
   },
   {
    "p": "_test-accounts/api/bugs.php",
@@ -88,8 +88,8 @@
   },
   {
    "p": "_test-accounts/api/features.php",
-   "s": 48774,
-   "h": "0e829aba56f6b0a282aaa7953b0c4f761bbb91eb1c70d306629c52fc90b1093d"
+   "s": 49168,
+   "h": "e83fb3dd1c8749e462321f0be50d731ad7d63f53f24503eded627433ec2c471e"
   },
   {
    "p": "_test-accounts/api/google.php",
@@ -98,13 +98,13 @@
   },
   {
    "p": "_test-accounts/api/index.php",
-   "s": 54770,
-   "h": "1d6634a6c10bf3b778935c1725c6da904ade2b9f27742e55145f4aefc4733edd"
+   "s": 54938,
+   "h": "fdef67384895c033f526b8330c429af3f6dc521fc8e6c168a7e698fb401e4d44"
   },
   {
    "p": "_test-accounts/api/lib.php",
-   "s": 34726,
-   "h": "1c67d2d95c99c44d5fcf73bf474092d7db27e142464fc91d0f83e95979fb373b"
+   "s": 39500,
+   "h": "fd81a06195837614a2ad2dc129a7e5132e4803cd3d092b51d3a8fb4e32a96d51"
   },
   {
    "p": "_test-accounts/api/mfa.php",
@@ -293,8 +293,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker.css",
-   "s": 54341,
-   "h": "5914162dc2740b3bdfc2c9e50e7796870bfe67a792c7685cfede74f8934ebbb3"
+   "s": 67761,
+   "h": "16491d1d7e38891a41859ac3dcf4481e5f13db78742deb2adefb02a19f4f6a65"
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker.js",
@@ -413,8 +413,8 @@
   },
   {
    "p": "_test-accounts/site/css/refresh.css",
-   "s": 20989,
-   "h": "c6aa1335ce9a4b61ff79d41d7504fc0aba52822d080dd47ddb95f3ffbc32a069"
+   "s": 30288,
+   "h": "82a1b322ee7fde17b73d99fdb5336715d0c04514405a10dd5e621d812212efdc"
   },
   {
    "p": "_test-accounts/site/css/report-popup.css",
@@ -793,8 +793,8 @@
   },
   {
    "p": "_test-accounts/site/js/dashboard.js",
-   "s": 197365,
-   "h": "7a069968609f372574c2b3b82075a434fcd2e52150122b72305634b93bcc2c16"
+   "s": 200730,
+   "h": "b61f937edce73ffd845dd45ffc5d2d1f27d150b00b526cc4753c07a66c9a421f"
   },
   {
    "p": "_test-accounts/site/js/define.js",
@@ -908,13 +908,13 @@
   },
   {
    "p": "_test-accounts/site/js/lava-float-app.js",
-   "s": 53957,
-   "h": "b02c1d5e76938af0d7207b132ebbdc77560629e2920e86a8a5f6fee34b86ade7"
+   "s": 55115,
+   "h": "dcdac00a27315373fb4eb6ff4ef2e116e3b5352da7355c5d08c0873835fff677"
   },
   {
    "p": "_test-accounts/site/js/lava-float.js",
-   "s": 3472,
-   "h": "98ff6c6650efba8c82945485d758a5878cacd996f02349a4caa5e7ce027f8b08"
+   "s": 3517,
+   "h": "6dbcbfce0b25495d874da60d4910e481195937cff5e9c3d60a8eda6d9b9ab18c"
   },
   {
    "p": "_test-accounts/site/js/lunch-ramona.js",
@@ -1150,6 +1150,36 @@
    "p": "_test-accounts/site/quiet-water/assets/backgrounds/.gitkeep",
    "s": 0,
    "h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-math-chalkboard.webp",
+   "s": 104448,
+   "h": "7046445079dda8d2e86187fd6aad204dc2327ea7062742dc382473c05f2ff954"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-northern-lights.webp",
+   "s": 141650,
+   "h": "a494900cb6a6c8124e5f4d0ca91515df1a5fb5c1c78803546ef74984680e07a9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-ocean-sunset.webp",
+   "s": 141810,
+   "h": "064762d901d25bd072d879ed11f8946c4efcd14666de2762e7152bb7cbdc46cc"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-old-map.webp",
+   "s": 139914,
+   "h": "b2a950bb67e8d706318769363136658ff0b2a6b92236c30ee4406872cb4070c9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-reading-room.webp",
+   "s": 162210,
+   "h": "0ce45759c771fdf40aa15da601fddb762c0e14016fb344aac6a20fec3953a304"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/backgrounds/bg-sunny-hills.webp",
+   "s": 181192,
+   "h": "9c668d563d592378029cc2a844e2b9fe8df4e43b19f7e12264142874599eae2a"
   },
   {
    "p": "_test-accounts/site/quiet-water/assets/backgrounds/g3-helping-others.webp",
@@ -1978,8 +2008,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/css/style.css",
-   "s": 47613,
-   "h": "14ad08964b41caf6f03bf4337f937022292448a792f608e47ee56817888c42a7"
+   "s": 48748,
+   "h": "4f9d2f983446a04d809aab86de1f92ee5791f9a24f3066e6e65350db6203848d"
   },
   {
    "p": "_test-accounts/site/quiet-water/icon.svg",
@@ -1998,13 +2028,18 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/balloons.js",
-   "s": 63678,
-   "h": "f2dc8f3ffc14e63d7ac12766ea68e63356f3f783f077e280121e498d188fd1fc"
+   "s": 63648,
+   "h": "be13d0d7c47186cfbbdb19fd42fee92eb2ec4268d1d72aa3c13ff17888a277e5"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/bounce-pics.js",
-   "s": 29855,
-   "h": "4b05e0a5bd659e21c879456c4ff3ebfb3e4775955bf93e83c8cc125771b7bb59"
+   "s": 29967,
+   "h": "3ff6b222bdacb61f1569b6772c1c67dc65a6dc7f0219c1a3fe9e8267470254a0"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/js/constellations.js",
+   "s": 42001,
+   "h": "a62a33b16f79699c338f5bc5311fa48af30cd380994e3d51abd216eb89f1099f"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/custom-unit-look.js",
@@ -2043,8 +2078,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/main.js",
-   "s": 20306,
-   "h": "d97ded7a89fc62d433ac74349dd247e0b08809950621a137368b198f8444cdf6"
+   "s": 22064,
+   "h": "32f52c42a9d0da67185b7c2b3b27444b6f9cdcae37bc8b25c7a886796b073d27"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/monkeys.js",
@@ -2053,8 +2088,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/pics.js",
-   "s": 10864,
-   "h": "f2288227f45f2ab29cf1204d9d6bf3519f5234c467fd02367d007a61b4cfce22"
+   "s": 10976,
+   "h": "4c754c1cbe6d0aadb14ce6904c90e23299106b53513637c3e2cd2027796ffffc"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/qt-theme.js",
@@ -2063,13 +2098,13 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/scenes.js",
-   "s": 46259,
-   "h": "cd36be10aafdf61dc37e30349b64c9ae3d51a6854f43dfd2b9aa40254f436567"
+   "s": 47605,
+   "h": "4761866bdf3a622effe85c5354d276cd220309975056c94c7aa5f451a576138f"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/solar-system.js",
-   "s": 48488,
-   "h": "901e3f15bcae72ded8eda23be4c2a49eeaa6aa1ebc49e75844e172ee586837f8"
+   "s": 48600,
+   "h": "76614f85642754dec71e584e018649d01ca9ae78040577c07afc5dc1aa220c3d"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/state-symbols.js",
@@ -2093,13 +2128,13 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/ui.js",
-   "s": 32681,
-   "h": "a14569b8d23cf1d59805b0340c662f5b822d6e9d0cc35b6c630c0f2aef8c4aa7"
+   "s": 32786,
+   "h": "ec9ae133ff65f612eb5ffeb01250366df2fac52032c749a43ae141e9d0d8ef88"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/ui2.js",
-   "s": 40695,
-   "h": "6daba6b669cf28aed5675f2f1ebddbaa9a4d7165d9dc7feddc64ccd5440143bc"
+   "s": 41323,
+   "h": "b2acac1c07ab39c286169172f544aa073cbcccb6442a4a4d635e096c0d46f604"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/units-data.js",
@@ -2108,8 +2143,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/units-tab.js",
-   "s": 58889,
-   "h": "b6fe5200798b12d5720d034ca99eff7206a75ee752b6c8b1fec93eb380f789b0"
+   "s": 60228,
+   "h": "f323b0ed342b227767a92599f19c1750b0364f534afc21cd736eb4199330acab"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/water-bg.js",
@@ -2338,8 +2373,8 @@
   },
   {
    "p": "classroom-tools/group-maker/group-maker.css",
-   "s": 54341,
-   "h": "5914162dc2740b3bdfc2c9e50e7796870bfe67a792c7685cfede74f8934ebbb3"
+   "s": 67761,
+   "h": "16491d1d7e38891a41859ac3dcf4481e5f13db78742deb2adefb02a19f4f6a65"
   },
   {
    "p": "classroom-tools/group-maker/group-maker.js",
@@ -2458,8 +2493,8 @@
   },
   {
    "p": "css/refresh.css",
-   "s": 20989,
-   "h": "c6aa1335ce9a4b61ff79d41d7504fc0aba52822d080dd47ddb95f3ffbc32a069"
+   "s": 30288,
+   "h": "82a1b322ee7fde17b73d99fdb5336715d0c04514405a10dd5e621d812212efdc"
   },
   {
    "p": "css/report-popup.css",
@@ -2808,18 +2843,18 @@
   },
   {
    "p": "js/accounts-features.js",
-   "s": 54644,
-   "h": "647f3e5c6b6c9e65249b4755cbd36eb59a4192466a7315761a7d7365f2ce27e3"
+   "s": 54711,
+   "h": "16c59f33d1632a0d4189d21870501c4a9a4bf0152ea394a630738ccd7dae4194"
   },
   {
    "p": "js/accounts-switches.js",
-   "s": 32309,
-   "h": "4e0b6b66b1368c80b2dad57c377f6bf87a73049fd05497eeb68cb256e753dff5"
+   "s": 32382,
+   "h": "631f8536ade6edc5bd2b91058199030dc326511948aa75e08ded9846fd095f10"
   },
   {
    "p": "js/accounts-sync.js",
-   "s": 224919,
-   "h": "1c7584b69c31867c093fe777cf3483a6bc43bb529d5ab20fc699b010f3974606"
+   "s": 225308,
+   "h": "0c407ba84ce3f2843c6873a4976bf2aa7becdec845d0a53511d5d91429f80b90"
   },
   {
    "p": "js/calendar-data.js",
@@ -2853,8 +2888,8 @@
   },
   {
    "p": "js/dashboard.js",
-   "s": 197365,
-   "h": "7a069968609f372574c2b3b82075a434fcd2e52150122b72305634b93bcc2c16"
+   "s": 200730,
+   "h": "b61f937edce73ffd845dd45ffc5d2d1f27d150b00b526cc4753c07a66c9a421f"
   },
   {
    "p": "js/define.js",
@@ -2968,13 +3003,13 @@
   },
   {
    "p": "js/lava-float-app.js",
-   "s": 53957,
-   "h": "b02c1d5e76938af0d7207b132ebbdc77560629e2920e86a8a5f6fee34b86ade7"
+   "s": 55115,
+   "h": "dcdac00a27315373fb4eb6ff4ef2e116e3b5352da7355c5d08c0873835fff677"
   },
   {
    "p": "js/lava-float.js",
-   "s": 3472,
-   "h": "98ff6c6650efba8c82945485d758a5878cacd996f02349a4caa5e7ce027f8b08"
+   "s": 3517,
+   "h": "6dbcbfce0b25495d874da60d4910e481195937cff5e9c3d60a8eda6d9b9ab18c"
   },
   {
    "p": "js/lunch-ramona.js",
@@ -3210,6 +3245,36 @@
    "p": "quiet-water/assets/backgrounds/.gitkeep",
    "s": 0,
    "h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-math-chalkboard.webp",
+   "s": 104448,
+   "h": "7046445079dda8d2e86187fd6aad204dc2327ea7062742dc382473c05f2ff954"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-northern-lights.webp",
+   "s": 141650,
+   "h": "a494900cb6a6c8124e5f4d0ca91515df1a5fb5c1c78803546ef74984680e07a9"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-ocean-sunset.webp",
+   "s": 141810,
+   "h": "064762d901d25bd072d879ed11f8946c4efcd14666de2762e7152bb7cbdc46cc"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-old-map.webp",
+   "s": 139914,
+   "h": "b2a950bb67e8d706318769363136658ff0b2a6b92236c30ee4406872cb4070c9"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-reading-room.webp",
+   "s": 162210,
+   "h": "0ce45759c771fdf40aa15da601fddb762c0e14016fb344aac6a20fec3953a304"
+  },
+  {
+   "p": "quiet-water/assets/backgrounds/bg-sunny-hills.webp",
+   "s": 181192,
+   "h": "9c668d563d592378029cc2a844e2b9fe8df4e43b19f7e12264142874599eae2a"
   },
   {
    "p": "quiet-water/assets/backgrounds/g3-helping-others.webp",
@@ -4038,8 +4103,8 @@
   },
   {
    "p": "quiet-water/css/style.css",
-   "s": 47613,
-   "h": "14ad08964b41caf6f03bf4337f937022292448a792f608e47ee56817888c42a7"
+   "s": 48748,
+   "h": "4f9d2f983446a04d809aab86de1f92ee5791f9a24f3066e6e65350db6203848d"
   },
   {
    "p": "quiet-water/icon.svg",
@@ -4058,13 +4123,18 @@
   },
   {
    "p": "quiet-water/js/balloons.js",
-   "s": 63678,
-   "h": "f2dc8f3ffc14e63d7ac12766ea68e63356f3f783f077e280121e498d188fd1fc"
+   "s": 63648,
+   "h": "be13d0d7c47186cfbbdb19fd42fee92eb2ec4268d1d72aa3c13ff17888a277e5"
   },
   {
    "p": "quiet-water/js/bounce-pics.js",
-   "s": 29855,
-   "h": "4b05e0a5bd659e21c879456c4ff3ebfb3e4775955bf93e83c8cc125771b7bb59"
+   "s": 29967,
+   "h": "3ff6b222bdacb61f1569b6772c1c67dc65a6dc7f0219c1a3fe9e8267470254a0"
+  },
+  {
+   "p": "quiet-water/js/constellations.js",
+   "s": 42001,
+   "h": "a62a33b16f79699c338f5bc5311fa48af30cd380994e3d51abd216eb89f1099f"
   },
   {
    "p": "quiet-water/js/custom-unit-look.js",
@@ -4103,8 +4173,8 @@
   },
   {
    "p": "quiet-water/js/main.js",
-   "s": 20306,
-   "h": "d97ded7a89fc62d433ac74349dd247e0b08809950621a137368b198f8444cdf6"
+   "s": 22064,
+   "h": "32f52c42a9d0da67185b7c2b3b27444b6f9cdcae37bc8b25c7a886796b073d27"
   },
   {
    "p": "quiet-water/js/monkeys.js",
@@ -4113,8 +4183,8 @@
   },
   {
    "p": "quiet-water/js/pics.js",
-   "s": 10864,
-   "h": "f2288227f45f2ab29cf1204d9d6bf3519f5234c467fd02367d007a61b4cfce22"
+   "s": 10976,
+   "h": "4c754c1cbe6d0aadb14ce6904c90e23299106b53513637c3e2cd2027796ffffc"
   },
   {
    "p": "quiet-water/js/qt-theme.js",
@@ -4123,13 +4193,13 @@
   },
   {
    "p": "quiet-water/js/scenes.js",
-   "s": 46259,
-   "h": "cd36be10aafdf61dc37e30349b64c9ae3d51a6854f43dfd2b9aa40254f436567"
+   "s": 47605,
+   "h": "4761866bdf3a622effe85c5354d276cd220309975056c94c7aa5f451a576138f"
   },
   {
    "p": "quiet-water/js/solar-system.js",
-   "s": 48488,
-   "h": "901e3f15bcae72ded8eda23be4c2a49eeaa6aa1ebc49e75844e172ee586837f8"
+   "s": 48600,
+   "h": "76614f85642754dec71e584e018649d01ca9ae78040577c07afc5dc1aa220c3d"
   },
   {
    "p": "quiet-water/js/state-symbols.js",
@@ -4153,13 +4223,13 @@
   },
   {
    "p": "quiet-water/js/ui.js",
-   "s": 32681,
-   "h": "a14569b8d23cf1d59805b0340c662f5b822d6e9d0cc35b6c630c0f2aef8c4aa7"
+   "s": 32786,
+   "h": "ec9ae133ff65f612eb5ffeb01250366df2fac52032c749a43ae141e9d0d8ef88"
   },
   {
    "p": "quiet-water/js/ui2.js",
-   "s": 40695,
-   "h": "6daba6b669cf28aed5675f2f1ebddbaa9a4d7165d9dc7feddc64ccd5440143bc"
+   "s": 41323,
+   "h": "b2acac1c07ab39c286169172f544aa073cbcccb6442a4a4d635e096c0d46f604"
   },
   {
    "p": "quiet-water/js/units-data.js",
@@ -4168,8 +4238,8 @@
   },
   {
    "p": "quiet-water/js/units-tab.js",
-   "s": 58889,
-   "h": "b6fe5200798b12d5720d034ca99eff7206a75ee752b6c8b1fec93eb380f789b0"
+   "s": 60228,
+   "h": "f323b0ed342b227767a92599f19c1750b0364f534afc21cd736eb4199330acab"
   },
   {
    "p": "quiet-water/js/water-bg.js",
@@ -4259,382 +4329,382 @@
   {
    "p": "_test-accounts/site/404.html",
    "s": 103771,
-   "h": "b0c974de98ac412c00a6e647a59ab72fd101a51679a143b5c1a7ee9e28589a4f"
+   "h": "8d650fca5e07310dae361727f4b001a5bd88d2248d19ae24b4e132a6f10398f2"
   },
   {
    "p": "_test-accounts/site/accessibility.html",
    "s": 6698,
-   "h": "ad3df256293047c3087234adb6bfcd72e1113ff2e09252ee53f4f6ae3cfeab4d"
+   "h": "e4a405611929dec66c61cabb3883a511a3efad177a1db9929ea1b3bd00f47bde"
   },
   {
    "p": "_test-accounts/site/billing/cancel/index.html",
    "s": 3543,
-   "h": "1fab87556d23ca811227caf06d2f2af35714077ecddf49ca1312d07ed20224db"
+   "h": "c24b87e41cf33eac72c8a1917f2b7ba3bd8717951ff5b100c44cc3bcd5e0c494"
   },
   {
    "p": "_test-accounts/site/billing/success/index.html",
    "s": 4466,
-   "h": "62e493b4d064febd5d7eaa99a5286a592d020efcee272b9f80ff1aaea28da701"
+   "h": "d1c78fd185b18fa29409037fcd18e453b040935f3f7e56e09f5288fa46a73621"
   },
   {
    "p": "_test-accounts/site/classroom-tools/base-ten/index.html",
    "s": 6173,
-   "h": "6eef398f8d16345e1467e056cfe47e75e6e1ccee41a13be8ea82b5d66efcc9d4"
+   "h": "0d760ced914e34c7a253129744914f030de85e12d0ac44e23e83f3488d01bfbe"
   },
   {
    "p": "_test-accounts/site/classroom-tools/dice/index.html",
    "s": 8400,
-   "h": "f88af0d28fa0b39cd5c8164e73edf54f9d322153fb66ed146daa70eb3d27bb71"
+   "h": "03d9db7b79455b4ab4f0f8ef83bac9767886a48d1819b06c04ed25e57579ba98"
   },
   {
    "p": "_test-accounts/site/classroom-tools/document/index.html",
    "s": 7812,
-   "h": "dff9947dcb88924b621e8cdedd8921c53c598e4193c1ac64884787321d40bb54"
+   "h": "84f388aada0689231f7d8b22489cbde84d69415f870786eb1024e3ccc85bdea8"
   },
   {
    "p": "_test-accounts/site/classroom-tools/fractions/index.html",
    "s": 5675,
-   "h": "ad079d54ab1faf5b1b2a497904c702709bc8cbf6357fd604b2c10e0cb48deb27"
+   "h": "11398bda889c3f939143da521e3ac2a37457d1af00feb3609436d9b88e62bbde"
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
    "s": 19218,
-   "h": "6ee146a9dcec48def23349ab385644ca16ed6641a05f413a29c8b7b6cdac5ba1"
+   "h": "fbe56ba6aaa967f41a08b6899d4d9c5a130e2b8f1f3bba0c71cfd8934b9c3732"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
    "s": 5032,
-   "h": "3a07bf7c7e105f2eac5010a2fec8a7075abda1d0880e8ad93a0ff0d4ef48a543"
+   "h": "4fcdc58dde2d8b63e95eb1c74a96722cc07f0af3b54bae15a2a7455c69296fbd"
   },
   {
    "p": "_test-accounts/site/classroom-tools/index.html",
    "s": 13065,
-   "h": "aefe21fb96fd74d7cc7ca643d56b839c3a2e7dde124de10b0737cb1030a9217d"
+   "h": "4057a92140496bbc02fbe5066ea95a4fc571c2cb3a1fa4d6d10cb23750773751"
   },
   {
    "p": "_test-accounts/site/classroom-tools/manipulatives/index.html",
    "s": 11527,
-   "h": "be2fcde58425696fdfc60a8e3d6f560b440128af29c03bfd8f5c53cc875c38dc"
+   "h": "5353885b8309553b1f44dc9f5ef795cef899e2498f62ce29f5b09e68c9b98a11"
   },
   {
    "p": "_test-accounts/site/classroom-tools/number-line/index.html",
    "s": 7136,
-   "h": "083e1a6c41280f36a1b9287093fe58de1ecde28db9b85cf3a1e19fb3c5e75b6a"
+   "h": "d56aad0dd3832507d42331a1d5906711f42b9a764d7e64cde646e5b239fbf226"
   },
   {
    "p": "_test-accounts/site/classroom-tools/phonics/index.html",
    "s": 7433,
-   "h": "449233028f6d50626e48da418fb8425f15998faf1327c1b33289d2b34328fbc7"
+   "h": "4ffa0c523c68f9f7c6f380cc96f39f6aaf5e5f701ac42ee648c109ddab4996b3"
   },
   {
    "p": "_test-accounts/site/classroom-tools/pie-chart/index.html",
    "s": 8495,
-   "h": "005ee71e998558b6d6caa9222c6d872dfe8fe5858f6bbc15ab70d660183322ec"
+   "h": "fea2c5072008c5bc682691c0e76f0f24a43eef1edf7815933765c9874776c95d"
   },
   {
    "p": "_test-accounts/site/classroom-tools/scoreboard/index.html",
    "s": 6576,
-   "h": "9a9bb93ddff6b62d72c70823373474a4f5959a490f6e82ddeedfdd6eda5e80b6"
+   "h": "61d0f8b3e28b959958813c9ae320a8fa2da6efd5d486cebf3ff582ce790c7a0a"
   },
   {
    "p": "_test-accounts/site/classroom-tools/spinner/index.html",
    "s": 7653,
-   "h": "7a113b7808f6616967020f5d04e452ae95ba12f73bd95c47a848f21f336a0dd5"
+   "h": "d437dd6c29df4db81c261a80f6f535611e8f6bb3559901902f61fd3d4fa51139"
   },
   {
    "p": "_test-accounts/site/classroom-tools/ten-frame/index.html",
    "s": 5787,
-   "h": "b7e6e68b648d63b55552b1103ca10b8163fe50336816e1717b2548e45532e08b"
+   "h": "e541a97460d2f1d4bddbc41dadc7fe45059a9b17f23cc27f42df8bc6f2380608"
   },
   {
    "p": "_test-accounts/site/classroom-tools/whiteboard/index.html",
    "s": 6482,
-   "h": "c34a08a24c08de1a106a37e732ad52a758352c0d277e44ef9ed6294bd03c451c"
+   "h": "b7624eefc3ad10809362767790d633b09e6979dc41791adfc4de9fe75fcb1ed8"
   },
   {
    "p": "_test-accounts/site/classroom-tools/xy-axis/index.html",
    "s": 6093,
-   "h": "83cf04ef299fd06eeda990177e2e4524ffc23403fa94b19f7b7ec4cac3e4743e"
+   "h": "fbe2a4342169ab6ff089d43b9534d73de0bc9c63425deef5c45657b5214d7a50"
   },
   {
    "p": "_test-accounts/site/contact.html",
    "s": 6998,
-   "h": "7b34d8ea1591102c44605e8bf4186765a417ac46f1c593d6a137e4257b4337b0"
+   "h": "f6c83c8ce72dc1174379b57f97baff7250f062146e34cb2501c59524891e95ce"
   },
   {
    "p": "_test-accounts/site/countdown/index.html",
    "s": 8167,
-   "h": "61ac37bb94cea22565fd977ea7cebc9e0f30b7dc301351bc61e7032daedaf32a"
+   "h": "255bdb344ce6667bb5f21787989b78b119a8516613211491a5c98219a0706be1"
   },
   {
    "p": "_test-accounts/site/games/cactus-garden/index.html",
    "s": 9129,
-   "h": "be58fcd749f573d24999789d30e058255c6a84fd806a40236715cd85396c3bde"
+   "h": "f42fa2f6e723cd0b7becf26dab178ea96f223a3e7025216496c92cf0776f3b2c"
   },
   {
    "p": "_test-accounts/site/games/clock-tower/index.html",
    "s": 8336,
-   "h": "e6078711021840cf981ed745ed04900f262a815001d77cfd1b6ab366e39fab15"
+   "h": "bfdb1ad15ffb15665a9b4edd919f67e3835143a93601cb85d958c61b38732eeb"
   },
   {
    "p": "_test-accounts/site/games/hangman/index.html",
    "s": 7416,
-   "h": "5e754f8c98105b805f8be6c4cd783aed3f21376438cbd81983c27c5f4e288ec9"
+   "h": "59068e38aa201bb5887069341bb17b5349dff6fdbd0f45ad2d4cb45b6a9a2f0f"
   },
   {
    "p": "_test-accounts/site/games/index.html",
    "s": 14722,
-   "h": "8af178e4e531a5763e9db4a5119f4bdad76529e599ac41ccc7c1b94029cf9c41"
+   "h": "613cc61d9cae8b4738893bf9ff6bef652c6e5972331de49869c2b4be772f5b4a"
   },
   {
    "p": "_test-accounts/site/games/matching/index.html",
    "s": 9941,
-   "h": "aadfc32f78d2bc718ce45eed95824220d4bf417735502bbcb1e358d7b4487a33"
+   "h": "aa02455487514f5eb5f6dc1504da9fa86a94e6f7fc002077c145572a78b3ead4"
   },
   {
    "p": "_test-accounts/site/games/number-line-jump/index.html",
    "s": 8415,
-   "h": "814f7eefd9d62a342c3e3a27103edcd775660c64ecef4c9643478b0926b9aeb2"
+   "h": "274a02ce2f35bff654965e176726ad4d57da9efcbfeb087035d8d134cf790670"
   },
   {
    "p": "_test-accounts/site/games/password/index.html",
    "s": 8307,
-   "h": "ebf84bdfbf506b897021ccc40a3f8e3b1dd9ed9be9b516159b4f2dfce8479c26"
+   "h": "46f2845c29d7671c222c988722c2796ba4c34d5c966995a48ffacc260097042c"
   },
   {
    "p": "_test-accounts/site/games/pizza-pick/index.html",
    "s": 9289,
-   "h": "68280c565a8243e3878e162748ac0e60256c33021460f3cb17845aa034dfc46c"
+   "h": "d59945c228dc3ef453f53dad3ea8dfcd852da1d875dc6a8fd80a7c7e3c9eb7a8"
   },
   {
    "p": "_test-accounts/site/games/pizza-shop/index.html",
    "s": 8341,
-   "h": "529059559691ba760eb24edbbdd191f453994bfcd86757c03c4028450374c93f"
+   "h": "0704f2bee03a734556aa3fe38097d844acef207517a69c4bcdcf0f999e43f7b3"
   },
   {
    "p": "_test-accounts/site/games/scramble/index.html",
    "s": 7495,
-   "h": "8a9dffba4634961ee389e532b5e0354e9bb7fe8c99066af4a66a90a473aa7b41"
+   "h": "63788b270c2fe7ec1c6b1257781009b258a11001f0fc9cad2242d3a8c2f618d3"
   },
   {
    "p": "_test-accounts/site/games/tug-of-war/index.html",
    "s": 7815,
-   "h": "f37748151d3a46e342ac16ce3094e2a45f07e99607a698162a3e81cb6b98c1bf"
+   "h": "10d8159b3d0b5235bb0c98fad6ca3ca6b06f6455de0a992709d5e6a5ffc93571"
   },
   {
    "p": "_test-accounts/site/index.html",
-   "s": 8347,
-   "h": "21a5203a4e25dd2b9ad65e1cb7239891706b482db8cda999fef937418f14d205"
+   "s": 9960,
+   "h": "60264fd8e4ddecc53ed59da9f1aafe4843ba50755e230b087c24ab8c0612bb0c"
   },
   {
    "p": "_test-accounts/site/privacy.html",
-   "s": 39165,
-   "h": "6d8151da7c447a5fa5f8110484318d76d1fedb23182f0f3f8da44c5e1ee35e1c"
+   "s": 39441,
+   "h": "f0f8b29209c1496ee15dd41c1527bbffccbb2f181db3692916504f1d59da6764"
   },
   {
    "p": "_test-accounts/site/quiet-water/index.html",
-   "s": 5912,
-   "h": "260cfb8740ed07d0caf522a38c5cbfa71f68b8f28074b8a024b8e1b86768d52f"
+   "s": 5962,
+   "h": "7be516eddcfe64f48069458c4f05fb789941a4b1594197509753a2df262d11d3"
   },
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 11256,
-   "h": "8e16f2907e919ee1ea941bb08510fffafac819fee1244d05cd35f5bdda593ff2"
+   "h": "9c383eda5250d7219762ba6613481132f723c88f3f341e21a4518d8309362460"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
    "s": 1355,
-   "h": "eb51e12faf901f90ece461199f28208d0e48e437ca749c5b4155e6b66cc8385b"
+   "h": "229e463edb36ad54543b17da207daa1ce973aa3ea36ff04e1532c9b44143ee77"
   },
   {
    "p": "_test-accounts/site/terms.html",
-   "s": 10759,
-   "h": "290725f94388a4a5c19e4ca3c0b47a67fc0703fe53140ea738d7a3ee212b232b"
+   "s": 11031,
+   "h": "e518b26dd34b5defd6b3b8ab6cd38d34648535512288d1c5541ac2f7445cdd2d"
   },
   {
    "p": "_test-accounts/site/welcome/index.html",
    "s": 22225,
-   "h": "f741b356975aa48d70921e96b5f1bb6ad497cfde8f82bb056c86b742ad202d7e"
+   "h": "7d03dffc82189964ef7651f7ca7f663f353f8e451fea5442c87060a397a17b54"
   },
   {
    "p": "accessibility.html",
    "s": 6424,
-   "h": "959383580b97bd7f838dda7566edddd081862376b5d029405664519c4e1ac7d9"
+   "h": "ad300136346e652f92291d5a6fcb4eb46073ecae7a66524ad1ca194255948d67"
   },
   {
    "p": "billing/cancel/index.html",
    "s": 3543,
-   "h": "4fe7a745b113567ebc5a03e76bad9493577ab8720ff4a7fdc3581b4b3409e08e"
+   "h": "634ce05d5453028afb3fbb53c96d0f0470d4ca5881c305834ba1e47bf50e4ec8"
   },
   {
    "p": "billing/success/index.html",
    "s": 4466,
-   "h": "548340f5468b045a741edeba377dde7237b2fcba9b9ca236588d7399ef43d7b7"
+   "h": "cb85e8e0d334c9e4800499a525354da6abf713a4129332f9a60f9a62cc257836"
   },
   {
    "p": "classroom-tools/base-ten/index.html",
    "s": 6125,
-   "h": "e808a85339ddac25e294628dea91ca4404d66395d69cfebed4f26a4e1f818e79"
+   "h": "48dc25389c7ba4e258e0f467262bae110c4c5e4704a14c7ff25fde56053a018b"
   },
   {
    "p": "classroom-tools/dice/index.html",
    "s": 8352,
-   "h": "87c031ad5a700531c49c00db1debc008a360197518672816493013dade1f54bf"
+   "h": "74253be4d61534010cbdb1f0501b2760540634e7b2fccb7df7c50785a9f754bb"
   },
   {
    "p": "classroom-tools/document/index.html",
    "s": 7764,
-   "h": "8037025818844d0cec7afb5fac92fc7b163b322ffe3b29e6ebc2a4fef02561e8"
+   "h": "3450d830f5e0440206e3deefba6ec58de967f86b9ae55075c8889327e1bb98d2"
   },
   {
    "p": "classroom-tools/fractions/index.html",
    "s": 5627,
-   "h": "1ca9ce878c27d41122402f136e46bfc7bc515fbfbc4cb0cdb0ef330455dc5214"
+   "h": "0d972858a5eb7357218840d82b88012a763dc07f553971d929234ecbaccf9b1b"
   },
   {
    "p": "classroom-tools/group-maker/index.html",
    "s": 19170,
-   "h": "d3f962a471eca48430edc4802040441fdecc2eea512d828eb0953b3e998d3c9f"
+   "h": "81f95e342a664d6ae70612cd22f0018aef157887d937030c431a2aa4ce486466"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
    "s": 4984,
-   "h": "241c8f482333d61b4cc056f4b17600bee3ad735c4e020865ac9b9605ea5f8b36"
+   "h": "b61a9eb888551f50350941ebb5f7d23846399045195850b65676de94060218a4"
   },
   {
    "p": "classroom-tools/index.html",
    "s": 13017,
-   "h": "18b73dc706b4672c2fb203c0418b67a83984a249df92e245b99474e91ff4179f"
+   "h": "bdce68f33d030a7a498fd1a271d853ad15b78036cc4c1deb194af770f2164135"
   },
   {
    "p": "classroom-tools/manipulatives/index.html",
    "s": 11479,
-   "h": "0f5cd3b15c859a7f16346d8aa313f24540836416a6627b1d069759e219a44da8"
+   "h": "2804488a0b2a7c95b6e4ac307754654d60bfc2fd57ecdb6f6778c1b91f1e0438"
   },
   {
    "p": "classroom-tools/number-line/index.html",
    "s": 7088,
-   "h": "0aaaa7d8df57dd4fbb5d1fa3d91ac6efd8068d303f64e9600516ef5bffa57491"
+   "h": "1f3f21c4a0d607d04292721784f76f480d878261305f4fd8eb75f9c1295ab7c4"
   },
   {
    "p": "classroom-tools/phonics/index.html",
    "s": 7385,
-   "h": "6657e0e2e2d79362b744c257638df992fc99d6461272406a719a33e2c8fa38fa"
+   "h": "d40256dd431ce7c9c9a1d60df1f16b2f98f5fae336cb9311a98fd99bea5d756a"
   },
   {
    "p": "classroom-tools/pie-chart/index.html",
    "s": 8447,
-   "h": "c20d7027cb2cde0b180b37d53b489407df9bde60df88430cdc8db1d98bb86906"
+   "h": "3f592bf2fb1066116b545f6811ad7a5c31fc31db80b8098fca3d103ab7f5fa54"
   },
   {
    "p": "classroom-tools/scoreboard/index.html",
    "s": 6528,
-   "h": "ec7a1882ecaafdb2df9ddba53a20df9d59321af9cca9f9977f7e2a10f51a1991"
+   "h": "eefb0c9a499fe06b6d624c5a6834ae6674a1268d8db1794e131cd0e2af342ba0"
   },
   {
    "p": "classroom-tools/spinner/index.html",
    "s": 7605,
-   "h": "949de314c47866d29d122e7ac419b4076550932245de69fc709c1f666584d62d"
+   "h": "b820c7944751efd7be0f2c917d102f95381e99d21a6893f073940d0dfe055470"
   },
   {
    "p": "classroom-tools/ten-frame/index.html",
    "s": 5739,
-   "h": "d9c55618d822d910069473ec1b2de8c1011784b9f2d20dab595746d3176a0124"
+   "h": "cd2a4f064a5bc28ab5f328d34f0621faad988326dab419eac4b6f613ed0c76d1"
   },
   {
    "p": "classroom-tools/whiteboard/index.html",
    "s": 6434,
-   "h": "e605838fe204c586cb566e1ae151b863dcd71b2297d3717a9010b980da12f56f"
+   "h": "557944f6dad9e8a65b3925c3a1602d5215864a193b506a76d2376ab55afecc17"
   },
   {
    "p": "classroom-tools/xy-axis/index.html",
    "s": 6045,
-   "h": "012d292f353c8d328be3afbacf155bb0665c224766294c0bf79f07c233dfa1e3"
+   "h": "62a4c3b5bdf3da153a22796682a82140d3df583a8da8da2b8aac11de45498b86"
   },
   {
    "p": "contact.html",
    "s": 6978,
-   "h": "fa6467d1c09a71e65b2bb03fb7ecc50519552f8e9424715d2fa26bf5e50c49e7"
+   "h": "f5e5f9f9423a4437557340fede104e63a16f1d56b9e6bb458c1018e6111c55da"
   },
   {
    "p": "countdown/index.html",
    "s": 8119,
-   "h": "3ea2ea730c424d98eb9079029d80de8c511bd3a0bf38b3fe277476ea72c9dc65"
+   "h": "da4c38dbffb123aa1056bd900519b1d517c8e010cf3d4ffabb0641fdcee6e8ad"
   },
   {
    "p": "games/cactus-garden/index.html",
    "s": 9081,
-   "h": "d24f8e2025c838c214bb8701e9a9e47e8cbda66c43ebacf17ec67b93add5a674"
+   "h": "40119098fba94440a41fc321b3a3704cd16eef4d92257bc725c2651ab46f7e5d"
   },
   {
    "p": "games/clock-tower/index.html",
    "s": 8288,
-   "h": "4a81f5fc46d4ff3cb540a8be78e43bef0f925c96f5369f06cb15c4b78aa67788"
+   "h": "e162eb9ec3698ea52e0b620245f1c485c3c7f17f77736fcdb3291a9d7ef4fd7d"
   },
   {
    "p": "games/hangman/index.html",
    "s": 7368,
-   "h": "611f563be500e720c8def05ea968c9eca454c6cf4612c630686163f016bd6193"
+   "h": "6929f9d039b518309aa4dea9088009e06742fb617b7ea2a776418961f9d49c9f"
   },
   {
    "p": "games/index.html",
    "s": 14674,
-   "h": "b37a7e4f5f0ee6b59161abb6a042b9154b0e5c5c09f6e1eb3e5028600392a933"
+   "h": "2119a3d9bfe274bda11b7a6025b695d099a7bb759450ee2ae1d36ad9e66d3de0"
   },
   {
    "p": "games/matching/index.html",
    "s": 9893,
-   "h": "f1e0e7bc93c8f53d25f035a858bf306f5688a359343809ba36d9fee1c40cc896"
+   "h": "f388303be40134d0e7ae22c58d562e1cd715f01ecc4d066ada3b0ab5bb4893e1"
   },
   {
    "p": "games/number-line-jump/index.html",
    "s": 8367,
-   "h": "0868822429112001670a7485de5b299d4157ec5b4b3b7b17a954390e38ae00d5"
+   "h": "c158fdb6920f8c41bc63c263a0f3f95ce7e2afc0d0e45f8e4589ff608497db52"
   },
   {
    "p": "games/password/index.html",
    "s": 8259,
-   "h": "e43b3fad88423d1bdb872d42d4e65def5442210341acbc2112ff4cc9f42d053b"
+   "h": "6fbfa7588a5535a80afc678b4c426ef9e4427b9edddc1c4eb99f5a1016e17ba5"
   },
   {
    "p": "games/pizza-pick/index.html",
    "s": 9241,
-   "h": "f848b0b6f6be4ed716341d9cd145b45f4bbd85b6c212e56843125af06ec56896"
+   "h": "e1042f40bf06919ede4321b317e1b1213b68d89953ae336867f30bcdfb0927ff"
   },
   {
    "p": "games/pizza-shop/index.html",
    "s": 8293,
-   "h": "35cbe5596eb647a88bcc1145b4a15ea009f3bc8a042783a8c979f19e5c50338a"
+   "h": "7dd7fcb19c242af528d576630100ce80c2946124f2d2f640c5ec33810b5c3dd6"
   },
   {
    "p": "games/scramble/index.html",
    "s": 7447,
-   "h": "4243022974d40d81c854bd317109bbe97ff2e6ef2e68110fc3dc4275a0b8369f"
+   "h": "7e0754461d139f7c12d451e7ad6b00e4bd07ba2310a84d06c179dc05de34804f"
   },
   {
    "p": "games/tug-of-war/index.html",
    "s": 7767,
-   "h": "3ea826b7469d5c3a9b5f4148aa82ef5a1b20ed0ea820ddfb0d2a72f975b081a5"
+   "h": "3fca30ff97667b72e00074d6ae76898574bc619a0d2530b9174c1847885fa243"
   },
   {
    "p": "index.html",
-   "s": 8389,
-   "h": "8e9b2ce74f0f65b9139ff000630e3821560ab2233d9d105c6e3de5d46fc01bfa"
+   "s": 10002,
+   "h": "23ee169645358a2becd6426be1087e2b919fd741a0edd7a0f7d9837c165f8eb7"
   },
   {
    "p": "privacy.html",
-   "s": 38891,
-   "h": "3cdf8a950ce40149269edd35c3b867f595d4ad86bdea323d67df27ddc1159d37"
+   "s": 39167,
+   "h": "99b6d96d4660ccfd00bcd9bb861832da82c560bb80ae9344ed6689c38db28b88"
   },
   {
    "p": "quiet-water/index.html",
-   "s": 5864,
-   "h": "81ced0422a81deb291252121f95231275c97b82f6f153243963511e85c51a121"
+   "s": 5914,
+   "h": "f7d97fc0c1b94f061a03c436eaefc08d7664d25e91e0ccf8043fd8ac0d396ff5"
   },
   {
    "p": "settings/index.html",
    "s": 11208,
-   "h": "99edd0f25f0ed15c796d1b227141193b0c4e18c30eabe1a94081df1fa8eaed97"
+   "h": "fb34e30fc7edd7427bd5ceb87c81dcad3a7815372f5de7641e5529ae80a2ec2c"
   },
   {
    "p": "student-privacy.html",
@@ -4643,43 +4713,43 @@
   },
   {
    "p": "terms.html",
-   "s": 10485,
-   "h": "e9124e70a73376728f9200b35a4482043c109a620f060627121057a7471f6947"
+   "s": 10757,
+   "h": "0a45b64f15f59cf136ae0ab57b75387da74b47279480c9171f827de4ebfd55f8"
   },
   {
    "p": "welcome/index.html",
    "s": 22177,
-   "h": "6283fc9b29101c4538e699e97dce7410da8341430259ee66a0c5f21fb519a7b3"
+   "h": "71ab1723066ae25b223b81c5c6d32aa58185131bea5e755f63517905020b8255"
   },
   {
    "p": "_test-accounts/site/quiet-water/sw.js",
-   "s": 4660,
-   "h": "959f9a5c31692bc28a925d7d8b4d9e82a01188a60825628e617f607193c6c7bb"
+   "s": 4684,
+   "h": "3ef4e10d0eaac5724faa6dd13a9c4ac1529f30a71a12b2890d819d9bc9870f9a"
   },
   {
    "p": "_test-accounts/site/sw.js",
    "s": 8360,
-   "h": "463d0f2bc12c5b733f47362615f51fdfae7fb1498f92d43ec133457b01bda6f5"
+   "h": "77c5b42e81365ceeb60427f2a964c441cf745b2035a9d9609fbcf11772449d57"
   },
   {
    "p": "quiet-water/sw.js",
-   "s": 4660,
-   "h": "959f9a5c31692bc28a925d7d8b4d9e82a01188a60825628e617f607193c6c7bb"
+   "s": 4684,
+   "h": "3ef4e10d0eaac5724faa6dd13a9c4ac1529f30a71a12b2890d819d9bc9870f9a"
   },
   {
    "p": "sw.js",
    "s": 8320,
-   "h": "c93d6cb7031807a64b18fd18f5fb09ea4968481efe3f23670122285a6a75b62e"
+   "h": "3355f4cff20102eec2439425f3ba759ab6c160ada90e047ed607be01142b6d1c"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v144",
+ "site_version": "v146",
  "sw_cache": {
-  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v74",
-  "_test-accounts/site/sw.js": "ma-site-v145",
-  "quiet-water/sw.js": "quiet-water-site-v74",
-  "sw.js": "ma-site-v144"
+  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v75",
+  "_test-accounts/site/sw.js": "ma-site-v147",
+  "quiet-water/sw.js": "quiet-water-site-v75",
+  "sw.js": "ma-site-v146"
  },
- "smoke_marker": "cb-release:bf663de68648abe47f1c1726983102647b328615:20",
- "index_nomarker_sha256": "b3343330b685621d13c743a1a59eebc9c559a4fc550961d2a259659c15ab301b"
+ "smoke_marker": "cb-release:e96fad955d44c411cd989f255a78d47344d1f070:21",
+ "index_nomarker_sha256": "b9fef701d76eb9c789f08f3a53df199c7fed96d71be44b720c8b05b9d4e32ea3"
 }
