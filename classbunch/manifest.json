@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 30,
- "commit": "7f6491974dfbc5b9cc016fb42904953bc9e0ff6e",
+ "seq": 31,
+ "commit": "406d2d4d122eee6a9767d912f1ca218867fd8d22",
  "target": "launch",
- "version": "r30-2026-12-28",
- "created": "2026-12-28 12:57:39 PST",
- "bundle": "bundles/7f6491974dfbc5b9cc016fb42904953bc9e0ff6e-30.bin",
- "sha256": "9b79ea4bccd63eb5f6f2159f100dd6fbe298a055fa3559da57a2a64bd647dd6b",
- "size": 25640012,
- "note": "Dec 28 2026 12:36 PM PT: Release 30 - Class Points (claude/class-points 7dcd323) + Monkey Chain 2 swap (judge/monkey-chain-swap-1228 4b73341); Zach okayed shipping both live on the 12:36 PM PT call; tool-class-points stays Free and Off, qt-monkeys untouched",
+ "version": "r31-2026-12-28",
+ "created": "2026-12-28 13:15:31 PST",
+ "bundle": "bundles/406d2d4d122eee6a9767d912f1ca218867fd8d22-31.bin",
+ "sha256": "5adfae296b53dfc01e1bc2c2fa27b8ae90314cc2e5613b6c6d03dd92ea907b0c",
+ "size": 25640635,
+ "note": "Dec 28 2026 12:58 PM PT: Release 31 - Stripe Managed Payments + 7.1%+30c Processing fee pass-through + $70 fallback (judge/stripe-ready-1228 8b7f4d29); Zach okayed merge and deploy; all Billing switches stay Off",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -58,8 +58,8 @@
   },
   {
    "p": "_test-accounts/api/billing.php",
-   "s": 32673,
-   "h": "262aa6322980c826f87e25d400c69c33903eb80d5c5d2a4910810145ebad62ed"
+   "s": 40557,
+   "h": "d02d556a0dcf144ba90c77ba4af4a9ffb148a94b575109e43e36f81c101689b2"
   },
   {
    "p": "_test-accounts/api/bugs.php",
@@ -98,8 +98,8 @@
   },
   {
    "p": "_test-accounts/api/index.php",
-   "s": 57987,
-   "h": "ac72c465d55c6e1f8391db42105fc5eee41073f5a0e38b0c68cc557504401cab"
+   "s": 58773,
+   "h": "6a56c3885980ca5954d223c273ea848941a9ee82ac64bb423b05e05a2c511c9f"
   },
   {
    "p": "_test-accounts/api/lib.php",
@@ -6139,7 +6139,7 @@
   {
    "p": "index.html",
    "s": 10342,
-   "h": "77ceda533534ef57fa9360a81010ddbc88d9f828f30ef5e86a6783ca2c377c97"
+   "h": "3f52b6f3a0e7d5520e8d8d9ad27af52cbfa9edb40605ed0f0338fa76711e90d8"
   },
   {
    "p": "privacy.html",
@@ -6178,8 +6178,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 9509,
-   "h": "b39b233b94fa9226e1759cac2cf78441d6a21a993bcac5bf17bc4c7551579ea3"
+   "s": 9664,
+   "h": "173f383a492201d6fc26c3667c2a58d8a7d3c3525c9f19b90a6a3335e0b8b881"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6188,18 +6188,18 @@
   },
   {
    "p": "sw.js",
-   "s": 9469,
-   "h": "b73693a6d4e21b432aa7c0f46db8fc70e1c7e254221cbea289fd16f315d915cb"
+   "s": 9624,
+   "h": "8e8f445c12109ce38635b689759e9907b6b9e734a051f64923d0f95b73fe1291"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v155",
+ "site_version": "v156",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v78",
-  "_test-accounts/site/sw.js": "ma-site-v156",
+  "_test-accounts/site/sw.js": "ma-site-v157",
   "quiet-water/sw.js": "quiet-water-site-v78",
-  "sw.js": "ma-site-v155"
+  "sw.js": "ma-site-v156"
  },
- "smoke_marker": "cb-release:7f6491974dfbc5b9cc016fb42904953bc9e0ff6e:30",
+ "smoke_marker": "cb-release:406d2d4d122eee6a9767d912f1ca218867fd8d22:31",
  "index_nomarker_sha256": "8eb142afdf28ebbc73b654a8a9bf4e779abeed0cb8985efbc71eabc6e6a6433e"
 }
