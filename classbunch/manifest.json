@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 21,
- "commit": "e96fad955d44c411cd989f255a78d47344d1f070",
+ "seq": 22,
+ "commit": "00d41ec98403b2a91527dce4020f6f6b681776f1",
  "target": "launch",
- "version": "r21-2026-12-27",
- "created": "2026-12-27 15:18:56 PST",
- "bundle": "bundles/e96fad955d44c411cd989f255a78d47344d1f070-21.bin",
- "sha256": "f8e30f7d38a0d940a8267420f7d33e0054adff5d0195654f1c4d1504b647a2c3",
- "size": 17619587,
- "note": "Dec 27 3:09 PM PT: Zach approved deploying the finished ClassBunch changes (Quiet Time Float fix, noise meter across pages, two-device sign-in limit, Constellations + default backgrounds, no-refund wording, Edit dashboard cleanup, BunchMaker refresh); Phonics later",
+ "version": "r22-2026-12-27",
+ "created": "2026-12-27 16:14:14 PST",
+ "bundle": "bundles/00d41ec98403b2a91527dce4020f6f6b681776f1-22.bin",
+ "sha256": "4c602da138a122184c0fd5526b37ecda50821b2201e437b743134d0a1714de96",
+ "size": 17619695,
+ "note": "Dec 27 4:07 PM PT: Zach approved deploying the two analytics fixes (Sales months counted in UTC; Sales note shows subscriptions cancelled but still paid until the year ends); Premium sales stays closed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -48,8 +48,8 @@
   },
   {
    "p": "_test-accounts/api/admin.php",
-   "s": 44490,
-   "h": "6b98e8fc6918c8227e1acfdcf5f2224d4969651f63f87fa21eafef88777e246d"
+   "s": 44565,
+   "h": "0f0c3ea412d2e15fcc78f7976ba3e57bea6315717ded777e7021319cc0e29627"
   },
   {
    "p": "_test-accounts/api/banner.php",
@@ -4689,7 +4689,7 @@
   {
    "p": "index.html",
    "s": 10002,
-   "h": "23ee169645358a2becd6426be1087e2b919fd741a0edd7a0f7d9837c165f8eb7"
+   "h": "5f6b777174644c7cfe26c5af932fe4e903e6da021a752df929dfc62a25273b1c"
   },
   {
    "p": "privacy.html",
@@ -4728,8 +4728,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 8360,
-   "h": "77c5b42e81365ceeb60427f2a964c441cf745b2035a9d9609fbcf11772449d57"
+   "s": 8430,
+   "h": "7e2279de9055f4f291eaac550583a94a9fde7def77807b3ae13e5f9800643060"
   },
   {
    "p": "quiet-water/sw.js",
@@ -4738,18 +4738,18 @@
   },
   {
    "p": "sw.js",
-   "s": 8320,
-   "h": "3355f4cff20102eec2439425f3ba759ab6c160ada90e047ed607be01142b6d1c"
+   "s": 8390,
+   "h": "703ba6dcb52bb759b718a11d21fc7e8834047524b15c66ea562c04ac56035134"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v146",
+ "site_version": "v147",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v75",
-  "_test-accounts/site/sw.js": "ma-site-v147",
+  "_test-accounts/site/sw.js": "ma-site-v148",
   "quiet-water/sw.js": "quiet-water-site-v75",
-  "sw.js": "ma-site-v146"
+  "sw.js": "ma-site-v147"
  },
- "smoke_marker": "cb-release:e96fad955d44c411cd989f255a78d47344d1f070:21",
+ "smoke_marker": "cb-release:00d41ec98403b2a91527dce4020f6f6b681776f1:22",
  "index_nomarker_sha256": "b9fef701d76eb9c789f08f3a53df199c7fed96d71be44b720c8b05b9d4e32ea3"
 }
