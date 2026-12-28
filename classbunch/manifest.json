@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 25,
- "commit": "17ff30ff0605d5d6a158c4f50aefe14d4f3968f4",
+ "seq": 26,
+ "commit": "994331052560fb088eb625e12dc356d172b28925",
  "target": "launch",
- "version": "r25-2026-12-27",
- "created": "2026-12-27 22:15:19 PST",
- "bundle": "bundles/17ff30ff0605d5d6a158c4f50aefe14d4f3968f4-25.bin",
- "sha256": "f86079f03b98486c304fbc74a056008a38976a4cccbcf5d58b17a55b5bb5899b",
- "size": 17622521,
- "note": "Dec 27 2026 PT: smaller, even game unit cards on the Pick a unit screen (judge/games-unit-cards-1227, b0684fbe), deployed under Zach's 6:07 PM PT rule to deploy fixes right away; Premium sales stays closed",
+ "version": "r26-2026-12-27",
+ "created": "2026-12-27 23:17:39 PST",
+ "bundle": "bundles/994331052560fb088eb625e12dc356d172b28925-26.bin",
+ "sha256": "2c6d7266c1931245b5b1e539ad0809e6939cedd1eaef1566f8fd650e9a36dfcc",
+ "size": 17623114,
+ "note": "Dec 27 2026 PT: game unit cards even when signed out (Premium badge beside the pair count) and one shared card height from 940px (judge/games-unit-cards-even-1227, 45c8897d), deployed under Zach's 6:07 PM PT rule to deploy fixes right away; Premium sales stays closed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -368,8 +368,8 @@
   },
   {
    "p": "_test-accounts/site/css/games.css",
-   "s": 24247,
-   "h": "de759bf569e9dd00e6ceb54390ca237e474e0fd3cbd165a31551009ae348dcb3"
+   "s": 25088,
+   "h": "4e4f58bb1e5c87b3bea5508c2d4c5e80bb2dac1d17cb628ea8cb1f3bc38abd56"
   },
   {
    "p": "_test-accounts/site/css/home.css",
@@ -2448,8 +2448,8 @@
   },
   {
    "p": "css/games.css",
-   "s": 24247,
-   "h": "de759bf569e9dd00e6ceb54390ca237e474e0fd3cbd165a31551009ae348dcb3"
+   "s": 25088,
+   "h": "4e4f58bb1e5c87b3bea5508c2d4c5e80bb2dac1d17cb628ea8cb1f3bc38abd56"
   },
   {
    "p": "css/home.css",
@@ -4439,57 +4439,57 @@
   {
    "p": "_test-accounts/site/games/cactus-garden/index.html",
    "s": 9129,
-   "h": "dcabb78f13236fa33a85465268ee0ac30f2c394c467e6340942fa2e4c1219cde"
+   "h": "ed501335102a152bbdf913d242625b1d604fabc5250f2b6264e5482788ddadbb"
   },
   {
    "p": "_test-accounts/site/games/clock-tower/index.html",
    "s": 8336,
-   "h": "2c33888519592174d5d9aa09d1af879ea07a5906b1eeac4c3c93e5d9bfe6e5e6"
+   "h": "ccb497e3650b3721e64d6a34b50d38b86d97ae4c76b39d7da40672d52629e4ca"
   },
   {
    "p": "_test-accounts/site/games/hangman/index.html",
    "s": 7416,
-   "h": "bfb281b598bcbd4d3f193940d2cd299b36adf1a180e0e5796d1860ef27320720"
+   "h": "5f6474317eb70f7197734eacac2b2d7a2e5a6021dcb0632b413e2b54ea2e534b"
   },
   {
    "p": "_test-accounts/site/games/index.html",
    "s": 14722,
-   "h": "fd526aa1338aa5c7c317f3f893dbfd068897aadc010024a5709fb29daec451a3"
+   "h": "63eb381868e72bf73035564dbf64d1d4f63f996555f53274c3bf6aafdf91aa14"
   },
   {
    "p": "_test-accounts/site/games/matching/index.html",
    "s": 9941,
-   "h": "72e4def91fd2aaa75fb9c924c7ca5ef28f8fd075fa75ceea1d273e095cedbe27"
+   "h": "6bfff263eb0db4a30f9d09dd06eab21bdcac122a576710ebfc7cd263c60f8207"
   },
   {
    "p": "_test-accounts/site/games/number-line-jump/index.html",
    "s": 8415,
-   "h": "c2a62132fa2934d4d8bda876e5404ba8f842c3276accef6020d157bc466fd0b9"
+   "h": "0c28286246d14e9f991fdff31f4fffc44823296c84349df3cc855b6576fb423a"
   },
   {
    "p": "_test-accounts/site/games/password/index.html",
    "s": 8307,
-   "h": "037c54c24c55d097366d80d68e7b0bc6299fc49c4330b2e10c7139ea99ecb9aa"
+   "h": "14a4700fa719ffbab6bc8d123ff6e75d26193ebde9a41c6a5e7c08c47903e588"
   },
   {
    "p": "_test-accounts/site/games/pizza-pick/index.html",
    "s": 9289,
-   "h": "473c8ffc775283f81a37968933ca6e08185989721bf60870c77b767c42318218"
+   "h": "837b24e439581032a4166e95d3d1b8f60938a980876263759aea08b9000a7d40"
   },
   {
    "p": "_test-accounts/site/games/pizza-shop/index.html",
    "s": 8341,
-   "h": "ae870864a3612ffd9195db1eacb073bcfe932be565723aa8340ff295e0ab28cb"
+   "h": "1477c603b973fcd8db2c014349be60249b759357a10cd08df4de0f965dcde230"
   },
   {
    "p": "_test-accounts/site/games/scramble/index.html",
    "s": 7495,
-   "h": "1927e8c4d4d5de3b511a5585222a3007ad844ed33d92c35be3987992d37b1319"
+   "h": "44fe4e53b30eba0b575bee6efd39c383d7388bb6ddeaea8c04fdddb5cee30999"
   },
   {
    "p": "_test-accounts/site/games/tug-of-war/index.html",
    "s": 7815,
-   "h": "84c4a9fe231325b20246700bcec8a5cf3e288bba0e85c202739e981e5296dc60"
+   "h": "d1f73b699ffdcc9db90d78c052ab82d655a670b136abfdfa3c7d0452a2f2e174"
   },
   {
    "p": "_test-accounts/site/index.html",
@@ -4634,62 +4634,62 @@
   {
    "p": "games/cactus-garden/index.html",
    "s": 9081,
-   "h": "b97ad4e734c59a2e04172563edb4ceeb580e225241e6b208ccd297a5489d308c"
+   "h": "19c9889a1ed9192008e79dde92eca2735aa5df402a9b738626550163dc0a405e"
   },
   {
    "p": "games/clock-tower/index.html",
    "s": 8288,
-   "h": "9296bbf7aa87d09d098eb4235aa50021057b1599de924b05c8db4aa10332ff37"
+   "h": "3e5ae19148981a5a5201aee879a01e41d44d59c3cf9da22881946e90cdf1347b"
   },
   {
    "p": "games/hangman/index.html",
    "s": 7368,
-   "h": "bf49fde603eba1d2c703b3e824f92de2f60f1320a57bef0d1fdb16996de568d1"
+   "h": "6382bad220f156b373885015f954014ab35216008a03f5325b4d717c843f4f49"
   },
   {
    "p": "games/index.html",
    "s": 14674,
-   "h": "6eb60d5607d7f103904ffe1776320b1e1c32a0cee70b342d8815de4acfa39608"
+   "h": "fefcfeb3545eb45024c2704e2179b6cb0882525137ea0d5afdd3ec1e238e015b"
   },
   {
    "p": "games/matching/index.html",
    "s": 9893,
-   "h": "7b7b28bced1966d17ba4ded864accea0bee8ab2c0417ed4c7d93da6b6f986a82"
+   "h": "9c7da2682a0f194a5b35a29b2270da7cf838d2f986e4818d0249ba08edc3a132"
   },
   {
    "p": "games/number-line-jump/index.html",
    "s": 8367,
-   "h": "2d49740f75ce378bde7415d28680ecaad0ce47eeb99df9ca875029846cfc3856"
+   "h": "c032415a590c22c4a2dd8e17dfa864e09ee47be85bac057c0e80abec111fae75"
   },
   {
    "p": "games/password/index.html",
    "s": 8259,
-   "h": "8437c53ede1b4d9b2466ea9a3fcb10fe116feb987c8083224c746157c92d019d"
+   "h": "ff51888f1380b8f890320bde95e4f0d962d30b63be1d1c15e42f887919af8afe"
   },
   {
    "p": "games/pizza-pick/index.html",
    "s": 9241,
-   "h": "da47ea1e384ec65ff177d83a082c90e264172972769bd22802b288bca4b38640"
+   "h": "95a9445ffa2311363cc8a4ee35116b2e79a682de1bbea542b8e17b4bf5c79db8"
   },
   {
    "p": "games/pizza-shop/index.html",
    "s": 8293,
-   "h": "afd8f408b298921c169bdcdcd9ba09c3986221ad7d7959477df69aae7ebdd2c9"
+   "h": "a317453144e49b7e2223421c1c91bde9c42d739515ec4a379a6ac4a635f10d8c"
   },
   {
    "p": "games/scramble/index.html",
    "s": 7447,
-   "h": "db188e12fa3bccea7107882d674ac12cf66d1bbea57185b428d80a8484d2700b"
+   "h": "0c86d91f7e42730685f18f63573604fbe24a0b206e74d223223091a2da1ec7fd"
   },
   {
    "p": "games/tug-of-war/index.html",
    "s": 7767,
-   "h": "c6e47a07712b136fdaeabac14030cc51d7d9b4c8db4284c8fc320407757a2421"
+   "h": "d881d40051f0b255937a484e239f1329f5a251145a8564b671e9e029f44d69df"
   },
   {
    "p": "index.html",
    "s": 10002,
-   "h": "027c5c69503c03c5ac487370e4272058b713b64d425a264ec3c374acf1b30827"
+   "h": "aecfcf113b840d371d04e88b663c3c4868a249d63c2904fe82e536b6399c966e"
   },
   {
    "p": "privacy.html",
@@ -4728,8 +4728,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 8676,
-   "h": "6510e5f9f5e7989422da89378af2dda308bf06f69ad189f8afe665498147b96f"
+   "s": 8792,
+   "h": "7a5acf042bb5f8ac395b41c3c4006e9887d7216ea24a68f2024adc6f920caa37"
   },
   {
    "p": "quiet-water/sw.js",
@@ -4738,18 +4738,18 @@
   },
   {
    "p": "sw.js",
-   "s": 8636,
-   "h": "df4174e571dde5a4b867ae0a16be821e9618036b74963093746725a9eab00720"
+   "s": 8752,
+   "h": "efe9a626c2eccd73b92152b31a0510f98b953d175a12336b4f1bdfe2a7a479b1"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v150",
+ "site_version": "v151",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v75",
-  "_test-accounts/site/sw.js": "ma-site-v151",
+  "_test-accounts/site/sw.js": "ma-site-v152",
   "quiet-water/sw.js": "quiet-water-site-v75",
-  "sw.js": "ma-site-v150"
+  "sw.js": "ma-site-v151"
  },
- "smoke_marker": "cb-release:17ff30ff0605d5d6a158c4f50aefe14d4f3968f4:25",
+ "smoke_marker": "cb-release:994331052560fb088eb625e12dc356d172b28925:26",
  "index_nomarker_sha256": "b9fef701d76eb9c789f08f3a53df199c7fed96d71be44b720c8b05b9d4e32ea3"
 }
