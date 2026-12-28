@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 23,
+ "seq": 24,
  "commit": "3e81e2ac7252e9a4eaa8873f3f384b854b4cac83",
  "target": "launch",
- "version": "r23-2026-12-27",
- "created": "2026-12-27 18:15:26 PST",
- "bundle": "bundles/3e81e2ac7252e9a4eaa8873f3f384b854b4cac83-23.bin",
- "sha256": "1d7ba520512d352e8193179ba932b5923f6f9ea3e5d97fdc50019dc1b7354781",
- "size": 17622014,
- "note": "Dec 27 6:06 PM PT: Zach said Deploy for the BunchMaker alignment fix, centered group-count number, and longer lined Groups page (judge/bunchmaker-align-1227, a87171b5)",
+ "version": "r24-2026-12-27",
+ "created": "2026-12-27 22:10:28 PST",
+ "bundle": "bundles/3e81e2ac7252e9a4eaa8873f3f384b854b4cac83-24.bin",
+ "sha256": "12ca4e424e2eaebac14a2a480e16ba07628a1dee77ddfa453477b35e322d776a",
+ "size": 17622010,
+ "note": "Dec 27 2026 PT: smaller, even game unit cards on the Pick a unit screen (judge/games-unit-cards-1227, b0684fbe), deployed under Zach's 6:07 PM PT rule to deploy fixes right away; Premium sales stays closed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -4689,7 +4689,7 @@
   {
    "p": "index.html",
    "s": 10002,
-   "h": "3ed64064d262a46b60fb98bf63afc06ff33ab8dfd21edb426fc3ff2606dda709"
+   "h": "3d352d411cd4cb09c9f87e71da3f527d34cefd4f5c858741dbdde40dd5af8fab"
   },
   {
    "p": "privacy.html",
@@ -4750,6 +4750,6 @@
   "quiet-water/sw.js": "quiet-water-site-v75",
   "sw.js": "ma-site-v149"
  },
- "smoke_marker": "cb-release:3e81e2ac7252e9a4eaa8873f3f384b854b4cac83:23",
+ "smoke_marker": "cb-release:3e81e2ac7252e9a4eaa8873f3f384b854b4cac83:24",
  "index_nomarker_sha256": "b9fef701d76eb9c789f08f3a53df199c7fed96d71be44b720c8b05b9d4e32ea3"
 }
