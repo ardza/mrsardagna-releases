@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 22,
- "commit": "00d41ec98403b2a91527dce4020f6f6b681776f1",
+ "seq": 23,
+ "commit": "3e81e2ac7252e9a4eaa8873f3f384b854b4cac83",
  "target": "launch",
- "version": "r22-2026-12-27",
- "created": "2026-12-27 16:14:14 PST",
- "bundle": "bundles/00d41ec98403b2a91527dce4020f6f6b681776f1-22.bin",
- "sha256": "4c602da138a122184c0fd5526b37ecda50821b2201e437b743134d0a1714de96",
- "size": 17619695,
- "note": "Dec 27 4:07 PM PT: Zach approved deploying the two analytics fixes (Sales months counted in UTC; Sales note shows subscriptions cancelled but still paid until the year ends); Premium sales stays closed",
+ "version": "r23-2026-12-27",
+ "created": "2026-12-27 18:15:26 PST",
+ "bundle": "bundles/3e81e2ac7252e9a4eaa8873f3f384b854b4cac83-23.bin",
+ "sha256": "1d7ba520512d352e8193179ba932b5923f6f9ea3e5d97fdc50019dc1b7354781",
+ "size": 17622014,
+ "note": "Dec 27 6:06 PM PT: Zach said Deploy for the BunchMaker alignment fix, centered group-count number, and longer lined Groups page (judge/bunchmaker-align-1227, a87171b5)",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -293,8 +293,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker.css",
-   "s": 67761,
-   "h": "16491d1d7e38891a41859ac3dcf4481e5f13db78742deb2adefb02a19f4f6a65"
+   "s": 72064,
+   "h": "200553a1e705b2910925fca9ef1c354c3b89cc871ea3a139f1d12f98bc6d35d8"
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker.js",
@@ -2373,8 +2373,8 @@
   },
   {
    "p": "classroom-tools/group-maker/group-maker.css",
-   "s": 67761,
-   "h": "16491d1d7e38891a41859ac3dcf4481e5f13db78742deb2adefb02a19f4f6a65"
+   "s": 72064,
+   "h": "200553a1e705b2910925fca9ef1c354c3b89cc871ea3a139f1d12f98bc6d35d8"
   },
   {
    "p": "classroom-tools/group-maker/group-maker.js",
@@ -4368,8 +4368,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
-   "s": 19218,
-   "h": "fbe56ba6aaa967f41a08b6899d4d9c5a130e2b8f1f3bba0c71cfd8934b9c3732"
+   "s": 19219,
+   "h": "310a1971d0b62e6b6d317a5516565c612597960b9a83c3d17cfdc81fdaf1fff4"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
@@ -4563,8 +4563,8 @@
   },
   {
    "p": "classroom-tools/group-maker/index.html",
-   "s": 19170,
-   "h": "81f95e342a664d6ae70612cd22f0018aef157887d937030c431a2aa4ce486466"
+   "s": 19171,
+   "h": "3511ac58a6bdda06d2b388fa5569bd80dd9839da4af45199616034cd6e21a1cc"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
@@ -4689,7 +4689,7 @@
   {
    "p": "index.html",
    "s": 10002,
-   "h": "5f6b777174644c7cfe26c5af932fe4e903e6da021a752df929dfc62a25273b1c"
+   "h": "3ed64064d262a46b60fb98bf63afc06ff33ab8dfd21edb426fc3ff2606dda709"
   },
   {
    "p": "privacy.html",
@@ -4728,8 +4728,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 8430,
-   "h": "7e2279de9055f4f291eaac550583a94a9fde7def77807b3ae13e5f9800643060"
+   "s": 8598,
+   "h": "3ef45f1ec0d31d49a309b75270d6fe37e95f8f236d265dceeb064b9b13efb4ab"
   },
   {
    "p": "quiet-water/sw.js",
@@ -4738,18 +4738,18 @@
   },
   {
    "p": "sw.js",
-   "s": 8390,
-   "h": "703ba6dcb52bb759b718a11d21fc7e8834047524b15c66ea562c04ac56035134"
+   "s": 8558,
+   "h": "7e7ac1f25f2aa6e4079a62394beccdd33e196145ce183476fb787d56daadc136"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v147",
+ "site_version": "v149",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v75",
-  "_test-accounts/site/sw.js": "ma-site-v148",
+  "_test-accounts/site/sw.js": "ma-site-v150",
   "quiet-water/sw.js": "quiet-water-site-v75",
-  "sw.js": "ma-site-v147"
+  "sw.js": "ma-site-v149"
  },
- "smoke_marker": "cb-release:00d41ec98403b2a91527dce4020f6f6b681776f1:22",
+ "smoke_marker": "cb-release:3e81e2ac7252e9a4eaa8873f3f384b854b4cac83:23",
  "index_nomarker_sha256": "b9fef701d76eb9c789f08f3a53df199c7fed96d71be44b720c8b05b9d4e32ea3"
 }
