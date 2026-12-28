@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 27,
- "commit": "c0d3fd9d02b0c996029d425873a6ef43243e34b5",
+ "seq": 28,
+ "commit": "16b75572143fbb01ebedac97d43394f1b60b1d1b",
  "target": "launch",
- "version": "r27-2026-12-27",
- "created": "2026-12-27 23:25:13 PST",
- "bundle": "bundles/c0d3fd9d02b0c996029d425873a6ef43243e34b5-27.bin",
- "sha256": "b1bae6c390b5c37f9114022094b0edb59cb3137f9c231b091219a4c37007a68c",
- "size": 17626804,
- "note": "Dec 27 2026 PT: dashboard Present fits tall boards with the Poster Board (judge/present-fit-1227, 6e2d7130), deployed under Zach's 6:07 PM PT rule to deploy fixes right away; Premium sales stays closed",
+ "version": "r28-2026-12-28",
+ "created": "2026-12-28 00:29:27 PST",
+ "bundle": "bundles/16b75572143fbb01ebedac97d43394f1b60b1d1b-28.bin",
+ "sha256": "d15eba867ccd804d5a12f45eb758260f82eed36041323098a4ac6cf6a613213b",
+ "size": 25539046,
+ "note": "Dec 28 2026 PT: Quiet Time Egg scene (claude/egg-scene cfd7ad0, merge 106a8627, pins a6330c9a, sw cache 16b75572), Zach okayed via Sparky; qt-egg stays Free and Off",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -23,18 +23,18 @@
   },
   {
    "p": "_test-accounts/accounts-features.js",
-   "s": 54711,
-   "h": "16c59f33d1632a0d4189d21870501c4a9a4bf0152ea394a630738ccd7dae4194"
+   "s": 54745,
+   "h": "802ca43f92bfd78af0a8daae0f7254e5ea8ee5bb629c974c94c554549f867acb"
   },
   {
    "p": "_test-accounts/accounts-switches.js",
-   "s": 32382,
-   "h": "631f8536ade6edc5bd2b91058199030dc326511948aa75e08ded9846fd095f10"
+   "s": 32411,
+   "h": "2eb12ee2bf5e5d0464a53b47afb304935c606bf7c2fda91551818d0e64b72859"
   },
   {
    "p": "_test-accounts/accounts-sync.js",
-   "s": 225308,
-   "h": "0c407ba84ce3f2843c6873a4976bf2aa7becdec845d0a53511d5d91429f80b90"
+   "s": 228251,
+   "h": "2090a872046ff64fa2c16c3c3f4e90c5d8d6583cab39857a0fab757ee05a68a4"
   },
   {
    "p": "_test-accounts/accounts-trial.js",
@@ -88,8 +88,8 @@
   },
   {
    "p": "_test-accounts/api/features.php",
-   "s": 49168,
-   "h": "e83fb3dd1c8749e462321f0be50d731ad7d63f53f24503eded627433ec2c471e"
+   "s": 53370,
+   "h": "8bb33af75e25b29d28f5309613fa6ee776e39ced8399e05d0691f648e4f49227"
   },
   {
    "p": "_test-accounts/api/google.php",
@@ -98,8 +98,8 @@
   },
   {
    "p": "_test-accounts/api/index.php",
-   "s": 54938,
-   "h": "fdef67384895c033f526b8330c429af3f6dc521fc8e6c168a7e698fb401e4d44"
+   "s": 55658,
+   "h": "3cabdb539ea72df444f8b89fe32c04d5300b03c601d16b10234d434a603335ac"
   },
   {
    "p": "_test-accounts/api/lib.php",
@@ -1292,6 +1292,701 @@
    "h": "bd35ee10e162a24b309af4b414542549267242a078fbf7d083ef6f1e4145e6bd"
   },
   {
+   "p": "_test-accounts/site/quiet-water/assets/egg/acorn-card.webp",
+   "s": 16326,
+   "h": "6826e1a364ac0b0867b02442a4b4aba6e7b04091230e3fc80d518833ea9c8602"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/acorn-shy.webp",
+   "s": 25548,
+   "h": "136079930ab4ec63e57c63be8176f2a2ce7520d2454095c39986fa57b20af0ea"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/acorn.webp",
+   "s": 29286,
+   "h": "0de0dfaffc7e3209bc81e9c601f5484e3853c4e33f3190fd8cf082edbf7a4484"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/agate-card.webp",
+   "s": 25390,
+   "h": "3755bb2ff06f9108b426637be8560fdfd393695382abe3fc93297ba8c3dfa800"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/agate-shy.webp",
+   "s": 43614,
+   "h": "a2e684d3ebcc103e4b74fb4481d2f4941a37cebb092bb53630d258c9f271bd68"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/agate.webp",
+   "s": 52540,
+   "h": "ac22a7560ec2d9658bba4ed537f4d5f622c83af2884d6c23351622e9e5afda4f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/amethyst-card.webp",
+   "s": 25772,
+   "h": "49744d16ae0a1af79c3896cd21ad770bb2d510975d976fb217786dba800993a1"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/amethyst-shy.webp",
+   "s": 58936,
+   "h": "41e01908fc05471f63830b47f101a404e88bd6d4d47b167649e4c02c9dc32682"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/amethyst.webp",
+   "s": 66868,
+   "h": "69b9a1024fcac65a8c14140772701244c95bfb39f0b3bcce8691aa95abd89f4c"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bramble-card.webp",
+   "s": 15908,
+   "h": "85b54edc3e196beb18ca1a34bcd6c9efa56de1c0cc57abb40d017f84a2e03955"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bramble-shy.webp",
+   "s": 22332,
+   "h": "c14a836aec8efea90d41b7c3571459356c6f84940341505157d3331a5800dfe4"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bramble.webp",
+   "s": 26834,
+   "h": "52adb2880933e9254edbb5e1cb75e42ca9f0c9110fe09f98f9cbdf8747f4d20f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bubble-card.webp",
+   "s": 19744,
+   "h": "9354d63d5d3e35586a216b1c3870773218dcc5b7031d5bd259de30a9c309d4a6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bubble-shy.webp",
+   "s": 32430,
+   "h": "6b930f2ed7f7d3249efba90db9fbe9e4b308d8434cfe1fc79d1e9038cf8777d9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/bubble.webp",
+   "s": 33090,
+   "h": "5cbdb7b298d0db4e78522935a79a6c4898e99e3e7a145fd67ff8a7a9223cef54"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/cloud-snow-1.webp",
+   "s": 5562,
+   "h": "77b408749cb72364662d17c6e3c864827948967d966169036d7342f7b41f1531"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/cloud-snow-2.webp",
+   "s": 5030,
+   "h": "c76a19d8667b8956bbf0ee0e4bd91a483c7453b912405f22553a99acf8d254ef"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/cloud-treetop-1.webp",
+   "s": 6414,
+   "h": "30b245507f2a448f0dc8a2d6754def163eff9d5bdde2ac60dfa1efb0bd0d99f4"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/cloud-treetop-2.webp",
+   "s": 5820,
+   "h": "7089270b9e2c2276524e780f7f64d2e3a4dd9116dd81ab8bd2fdcf31da910336"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/clover-card.webp",
+   "s": 13320,
+   "h": "a48cdcabe19093c66b5838be05d6802390e4d9425ee4c9eb516d8e9380156123"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/clover-shy.webp",
+   "s": 20682,
+   "h": "401eedc8eafc4c0bb0715e0a2447ef585a4408eb82b33cf7db5928d8a6c82cb3"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/clover.webp",
+   "s": 27422,
+   "h": "836619e8dbd5f6c2283a39039b2cb4ac5d5fd2a0e5990078c0e34b83deea79d4"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/comet-card.webp",
+   "s": 22014,
+   "h": "04a1a97d0b6f3a428e15d0e298146058c4ababaf8b420d955eeddacbb0d05354"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/comet-shy.webp",
+   "s": 39416,
+   "h": "45ee09402eb27420a2c55a9ba95768a4bd15071316edbb1daabfd9b6dbaeab6d"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/comet.webp",
+   "s": 45438,
+   "h": "22c28da167d715da467c7ff23cfeab55a199196ac416ef493167e1c6c66eefef"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/coral-card.webp",
+   "s": 18726,
+   "h": "57a3b31b06b837990c5ccdaa35310ae485b0697c0114faacdfb36a864809c962"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/coral-shy.webp",
+   "s": 31048,
+   "h": "edfe034327e8f7ff1d2ec4e7b1bafdc55b502dbd3c739af43f4506adeb01d737"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/coral.webp",
+   "s": 36458,
+   "h": "0202a08a211e366740e3aa515ce020095ca21410b85d3f5885294b18ed0b80af"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/crystal-card.webp",
+   "s": 24784,
+   "h": "699a6673df4f770ff43ab2e00725ddce34a00cf316988cabc3b81fc09edc9af6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/crystal-shy.webp",
+   "s": 43144,
+   "h": "b88eaa03e103b399ac487b09ae00593d9a40fe47a88b8d75c2242b625de96c2e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/crystal.webp",
+   "s": 51038,
+   "h": "7ef6406f64c8969eb26698572ff3caf3edcd44a7e720a28a2dd9aba4759f65a9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/dusk-card.webp",
+   "s": 17238,
+   "h": "4344ac5f5405bf2bbdc4cf2689e993c1d428cdb53dd8858aea4033c941b1f9d8"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/dusk-shy.webp",
+   "s": 24228,
+   "h": "b82b9bec43487d8da910d48c9afdf4fcf352f5ca26cb10c69b3204a8b6598636"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/dusk.webp",
+   "s": 29284,
+   "h": "9b7cc07b7281fb9413717255b9bce87acde66823a2fbaa1305c2ad5a61c3963f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/eclipse-card.webp",
+   "s": 26316,
+   "h": "3c330cadcf1313bb117c8952fd4bc9cefe93f79b99458e4ab3b86fa3fc5e4ae6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/eclipse-shy.webp",
+   "s": 52616,
+   "h": "00119b8a4672a3e8f21d8ba0b022dca63737ede291c46f1623689a104a608fb3"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/eclipse.webp",
+   "s": 69358,
+   "h": "1da20a53dee3dc54442dcf5e463a255982188321941375a9ddde335c2d0e1bae"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-cave-tall.webp",
+   "s": 63616,
+   "h": "06edc7e5b0e8e3e605c335467aeba91c5ca6cadc67dcbbf6bb33ab30d4cf1beb"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-cave.webp",
+   "s": 67380,
+   "h": "a32c89d7f8e6c0d9875c0199e37cfe930a78ad3e9919423bdb433d9605b9bdd9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-snow-tall.webp",
+   "s": 103584,
+   "h": "4383e3398a8ba57f253e702cf6cbb39f3d6525006ceebf39bd452eb899f218c2"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-snow.webp",
+   "s": 154770,
+   "h": "7c5ac49cf7006c1e6d952bb5353dfb81b93ab707ae3ad98ff2ea3b801c05797e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-treetop-tall.webp",
+   "s": 64334,
+   "h": "27421f6d0a5e2006b788d9d36d45a604920546002158d36ad9315edea3c9883b"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/front-treetop.webp",
+   "s": 72600,
+   "h": "9caae6bc4ad488f740cd286590c8a19b3d2e987476e3827b0d4add7b38819618"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-0.webp",
+   "s": 32384,
+   "h": "920a65dd0c3a38fcff23702322fc22dc03493a3124d3c323cb08e0c269e1ffd2"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-1.webp",
+   "s": 33016,
+   "h": "b2945522506755ed9586049cd377dab26a3fa37ee7e962b131b4b31edf0bc841"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-2.webp",
+   "s": 35114,
+   "h": "5213cc2ebc2cfc76aeabdefae7eca10f5849b379845edb674a462ad77c89b36a"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-3.webp",
+   "s": 36984,
+   "h": "2101a16a3906760a8307acedd4274dbb0010b07d41f782d4642c16c60c84cf5f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-back.webp",
+   "s": 10504,
+   "h": "49a381dfc3b4689ca15c80d2073e304d0d7ef051d14b2fa4a8d7b42d5d50b834"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-cap.webp",
+   "s": 18644,
+   "h": "a17f8565cd64ebb10e5c8309c94a3f7d897c38ec23a021c2ae6fadb697480a72"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-card.webp",
+   "s": 13078,
+   "h": "40ecdb4b6a9c03684714ce4cd5df82a02494c230e950f558f7041ffab34af8c8"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/geode-low.webp",
+   "s": 25950,
+   "h": "8290bf760cae7de6f6541faee2ae5ed5790f76ef373615aee431dfbbdac171c5"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-0.webp",
+   "s": 30834,
+   "h": "d9daec8d9cc03f8376ffa4023c24a560e821624c6a86189fa219edda0998be5f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-1.webp",
+   "s": 32392,
+   "h": "7ebee3f12874f615e375736d094ac0134decfe390f6b5e6140a817b66c2f6864"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-2.webp",
+   "s": 34798,
+   "h": "e7a084723eda1aec85fa6bf296145e554290aa9af0b4345c91d351ad3ebff247"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-3.webp",
+   "s": 36540,
+   "h": "c593df5460fd45438c36829f5d3c2954fa01b421aac4bfc70243cdef4675be14"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-back.webp",
+   "s": 9582,
+   "h": "21434eca619ffa3428193e94538f697cc78be8ad81a7d0831ff6e7fbadb802f9"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-cap.webp",
+   "s": 16240,
+   "h": "209fe1ffc182e6e53597e0991c418c25e770d38b32151b77ac7d4f80371b840c"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-card.webp",
+   "s": 12938,
+   "h": "1225b326f28fc875a8e13d5551960e1bf17a8540c0dfd2164b5b347edfd567e0"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/lagoon-low.webp",
+   "s": 23448,
+   "h": "5ecc4b905177087cc9057515c6876f4ee18d22b5658acab646684aaf71267957"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/maple-card.webp",
+   "s": 16688,
+   "h": "170fc9630b2f5343c627c3dcc3ba788abffbbff227a8d275c532344ce20eba24"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/maple-shy.webp",
+   "s": 26966,
+   "h": "fc5cf21d4c390967a9aeaf53bb7b9077f6f54cd291884fe328d6bf462149fa01"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/maple.webp",
+   "s": 30696,
+   "h": "12b78b416a0d1e2452a7eab115322714c5b123822d1eaed4469819c9b536dbcf"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-0.webp",
+   "s": 25658,
+   "h": "4d581da43c76597493f8da52379ad2482f4c6b53805535f4a59a69fd10188d71"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-1.webp",
+   "s": 27168,
+   "h": "1518b6a2836cefb444c2f49cf63f572b0386cfb203757c7ef7d5974130b38a60"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-2.webp",
+   "s": 30258,
+   "h": "2e0ea0a3f19e233c8ddd3c96216e340b71dd932a8c20457be35a5ecf95eaa058"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-3.webp",
+   "s": 32580,
+   "h": "3127a61467d6d08f133bff759578ddcdf8c792cade4ea4f4a5e5fdd1e48bc5f0"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-back.webp",
+   "s": 9510,
+   "h": "652d16d9ed95710c4aff656091a87d5c334558893cadbcfb343a9ca2e9e338c2"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-cap.webp",
+   "s": 15172,
+   "h": "eae8e3d3bf8d6f86ec95b7f4cdfdd86e7c333d4e4a1f9f83e394b5ccf0573369"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-card.webp",
+   "s": 11360,
+   "h": "26dae42af83ccb64f644824a085879cd1778a923fb04a359bc3cdb7301dc86ff"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/meadow-low.webp",
+   "s": 20968,
+   "h": "a033c0aadb438a649bd83c667ce847588629ef750c050ad482e6ee1cfc1b9e28"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/mooncub-card.webp",
+   "s": 16196,
+   "h": "5a839983a6f16ace259091bd9197ca63e07017e9176977f471943d1c44d5497f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/mooncub-shy.webp",
+   "s": 22590,
+   "h": "4df0128266a6949726f14fde32001466ca0031edfcbe70763a2ac8ae289cdeb6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/mooncub.webp",
+   "s": 28752,
+   "h": "2758a32766011bafb5cf35bce0e31a0f630ef8dc9940fea391cc513c0db1d480"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nest-cave.webp",
+   "s": 52890,
+   "h": "b42a5d5ace265f9dd13dd6d79892183805edd176e494c2b87b7bf573f7fca1f7"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nest-snow.webp",
+   "s": 36212,
+   "h": "6aa878703308f26d151b8f22894b8a8f04249b273415abe319a2c716338b7e25"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nest-treetop.webp",
+   "s": 47726,
+   "h": "1706de43e5a096e9ed60a961ecb5da41a9e96e48680ebba3aae92c872c32a339"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nimbus-card.webp",
+   "s": 16878,
+   "h": "9553cb89f2a312a9d13880e9802d5faf54f7a1e04c6f739157caf0241c27f002"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nimbus-shy.webp",
+   "s": 25902,
+   "h": "8c4879cfb80836b7e6e3d69584789b6afdb38338cace7e976a28dfb08882faf6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/nimbus.webp",
+   "s": 29400,
+   "h": "37afa38784837e55798c2ade7883853e94720430eb5cf42260b63d6e1022aa9f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/orbit-card.webp",
+   "s": 17462,
+   "h": "744ae5176a15651fb17506c32719fd406801ecd41a2e03cdd02264eea235254d"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/orbit-shy.webp",
+   "s": 30388,
+   "h": "540f31d91c4a5a5f17d1a1602fc8e1b9f75cae16ecb72598914bd76ff340018a"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/orbit.webp",
+   "s": 36150,
+   "h": "4f7e8123e1a157e48ee0ba58b3994dd5d0ec4c6e833e64d27808b04837d9477d"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/paddle-card.webp",
+   "s": 15080,
+   "h": "601e310d1c29643fe4d6c294b94cfbba6699597c33e00d0e7cb95009b88bdcc3"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/paddle-shy.webp",
+   "s": 20372,
+   "h": "026fcc0e5da12836d463f2c5b52fbb658a2627e3ab74be2033b7ec74634101db"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/paddle.webp",
+   "s": 25246,
+   "h": "24fffdc1f0402ed0c6f02866947502a53e8f0701d74ddab6e4c901cf85dad5ba"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/pearl-card.webp",
+   "s": 15534,
+   "h": "fb11452ab4ff22596a0d53fdcb78ff84c8c1cebb06bfdd7ab11ff0ded069610b"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/pearl-shy.webp",
+   "s": 21918,
+   "h": "12c8c1fc20b5eed153f62967ad8276c4b1a70798321cb6f34fe2583d5a19e744"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/pearl.webp",
+   "s": 26540,
+   "h": "ac294cb558273a50c5aac2560bdd468e11b0f06c0f29e4fe8f64f185d3c2b026"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/petal-card.webp",
+   "s": 16570,
+   "h": "bd87af93ae816f192eef41f10e440deec55ad7d57a57fb13d38c586eb9145fff"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/petal-shy.webp",
+   "s": 22476,
+   "h": "ded0a1cbe13bed6af5a65bde28f3de625e8c3b12e9f5b40b8e3896880abfeede"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/petal.webp",
+   "s": 27830,
+   "h": "8e7fa1727fba32def1097f8e0a889a64a909d15249bfe0136ee287acb07d3474"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/quartz-card.webp",
+   "s": 23296,
+   "h": "57bba380f704a7e80ec4fe175e4b89439dc354c52a9dbd24d5670ac17be11d5e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/quartz-shy.webp",
+   "s": 43422,
+   "h": "38e44a344d0fb62dea87de260b5f7e19d31874602a1f49a924acdc7e20669a98"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/quartz.webp",
+   "s": 48158,
+   "h": "7fa72586c805c0ced904efb11f69bc3be5c0ced8295847b2b7f80199dc61abdc"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/ripple-card.webp",
+   "s": 14966,
+   "h": "7f98ea21437b04aa2a123a04cd790388cc41af0e6e2272010890024491757747"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/ripple-shy.webp",
+   "s": 21544,
+   "h": "b1beaaa110ca7be30ae218854e92da2a35b9c901a91fb8811593ab0c5ca27436"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/ripple.webp",
+   "s": 25850,
+   "h": "4dd16dfe8ac693ab4d29173796da153db14f91d532ae4e4fddc7f6de047962d1"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sky-snow-tall.webp",
+   "s": 11172,
+   "h": "2bdfbbdd403d45d839366e3f29e34b9a8fc0e69ac6b0318f76f747e60479731f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sky-snow.webp",
+   "s": 11342,
+   "h": "01b5ee60dca87d082b448be89d393135a366e396ccc44d39d7383e0b7f82a29f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sky-treetop-tall.webp",
+   "s": 13276,
+   "h": "e91f0d9bea2dc7b45cbeeb114caac5f7bcdc4982587f8c092511ed640a2fd4ff"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sky-treetop.webp",
+   "s": 15302,
+   "h": "ab849c5622307adea114700219917b048af452a8d3ffb175b5cb8fb6cf2a0922"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/smoky-card.webp",
+   "s": 31988,
+   "h": "30a45cb969995b7bba92aa3c88561ad73d7efb463fc5d02901aa5919c2e9071e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/smoky-shy.webp",
+   "s": 64016,
+   "h": "0df500bb23eee07380e6df17969d58fa325a9eaf13877972c5d4db91ebe13c1b"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/smoky.webp",
+   "s": 78452,
+   "h": "084e268486a4592660a43d0a3b61a38b823ec0a2c562885a6344f6c821b40cb8"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sparkle-card.webp",
+   "s": 22702,
+   "h": "27ef3270669a23ac21f51563feeb1326d0e46e4f542b0f06977fbbb60f2c1dee"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sparkle-shy.webp",
+   "s": 44470,
+   "h": "0f3c32d3d15336fdac88f6c76d4bd9276c7de325b685cc65cf9796ffd1435e63"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sparkle.webp",
+   "s": 50672,
+   "h": "8544fac7b8a1273f0f9c565d79613651cdd9138ad6039d6179d5c7a9c5ae5586"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/splash-card.webp",
+   "s": 15140,
+   "h": "1653c5c1421d43bb23b2a9f896d4d338d9c7c46bc03618a5054e3e94b835e4b2"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/splash-shy.webp",
+   "s": 21444,
+   "h": "5f75e1b6cfcaf0d07bd33352885006d3cc030ecdd8ed526924b2e4983606d7c1"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/splash.webp",
+   "s": 25926,
+   "h": "aa65dccf4e88c178b20b2c450edb166d886ec6abe869af60a0431b72a94623d7"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sprout-card.webp",
+   "s": 13710,
+   "h": "60fa5fffc6e04fd28a5480d14ec151e905f78319c68347cfea81a1e023483070"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sprout-shy.webp",
+   "s": 19446,
+   "h": "b4c20688cdd5ae8515e209f3d3298b05893293582af5a10ca2d86a56ca722505"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/sprout.webp",
+   "s": 23236,
+   "h": "6fbc7908fca1a9f6cdcfad06d4f2f9b47d74c4301186d9e59daf3b0cbe00fd34"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-0.webp",
+   "s": 22760,
+   "h": "8ea7f83f7d30fcd3ebc681dceab107803a3757e668799114165f4a1a004c4044"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-1.webp",
+   "s": 24288,
+   "h": "418f080a76a0c72d85c54c6429bf9f68b7fb4cdb774facd0a95e42dda6f31469"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-2.webp",
+   "s": 27176,
+   "h": "a927ad9cf086570c57e8e777da322afecdeaaf902bf5ccdd9280c058aefcb4ba"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-3.webp",
+   "s": 29136,
+   "h": "3a356797d31ff855c2a0df3981bf35cccd797cfc647a9e71e6bb6caa19a661b4"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-back.webp",
+   "s": 9528,
+   "h": "2070408125f66348cc6da43f2885c7a3c4d9568c9aa401c96c8c76d7be46905a"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-cap.webp",
+   "s": 14364,
+   "h": "9fb83c785a6429ae629ef32a6c78dae0780f329885204c002e121ec8b13372d7"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-card.webp",
+   "s": 9432,
+   "h": "c1caed896d1a7f7fb30198e2f9aa30c76ed8822db5acda983a2feefa2533ba90"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/stardust-low.webp",
+   "s": 19050,
+   "h": "ab74593c88ccc716e6ca40d7e76463ea7f0dbaf742538b0b1bf5dd8a3a51f320"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/thistle-card.webp",
+   "s": 17522,
+   "h": "f12b7d7bc1c3a1bf789eb3a33d9c15f0304255ab3ce3f3533446b4d5541aab80"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/thistle-shy.webp",
+   "s": 28450,
+   "h": "b660b2c03f41e672a786a0969a34817298ecb4a9095fcb95af9836e62136dd13"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/thistle.webp",
+   "s": 29674,
+   "h": "c253e2e3584d5b73bc12020167afc7c8b186dd53591ab33ce7db01bd1827fd9a"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/tide-card.webp",
+   "s": 19246,
+   "h": "aed285d88abc695ab648f941802f54686a294724f571c70d3e61df30394c43f3"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/tide-shy.webp",
+   "s": 28682,
+   "h": "2ba0ea1a648e502e9051c8201907fa0ad9b365eaba50ded7cd13df6132cbee3e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/tide.webp",
+   "s": 32980,
+   "h": "8b4caf81a59f204e93c29005a3494db32c25a9fc4f75ecf8cbc2036f65a23bce"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/truffle-card.webp",
+   "s": 16456,
+   "h": "2ff288121d11e38fc83d0df45532991eb61a7178d3192697d7896d9f56d19e30"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/truffle-shy.webp",
+   "s": 22154,
+   "h": "0dae9c599b0db7425ab453adf443c86ceb1844f67c08e041bbf0cbd832b0fec1"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/truffle.webp",
+   "s": 26650,
+   "h": "a9d7da6ea68fcb9c2230c6f12a27852d40a9176e7feecf98defe43dd0c4b1cca"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/twinkle-card.webp",
+   "s": 19810,
+   "h": "051d225ff6a36425e6e05f2c5c4cbaf1f16c47412acb38d83ca9a6d34253e52a"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/twinkle-shy.webp",
+   "s": 32650,
+   "h": "69b60a3fa8c5d95ab1689fc72ba96c62365de719fd34e25823ed2cc449aa6a6f"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/twinkle.webp",
+   "s": 37678,
+   "h": "1a56cfc72b5afb64646cbe7848f99167b379ac4d11bb4668d50f7cb8adeae380"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/wiggle-card.webp",
+   "s": 17806,
+   "h": "4aea4b5822ca4cf8ed0fb2c7898a7f405c819ce6fd46f2470465f3651ef8a50c"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/wiggle-shy.webp",
+   "s": 28418,
+   "h": "96b650f5a504291b115b9fc51b02515ce537824a7c7ca3b4c20b9149de777009"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/wiggle.webp",
+   "s": 32218,
+   "h": "5b085ec34eda90ef35d9de182eb67a7d9bca4b081af1ece3901d42c38cefcce7"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/zephyr-card.webp",
+   "s": 16722,
+   "h": "eb7d170de6e7d3c4fff293ed30e26ac1a654b26c581e32bb79fe6fafbcb07762"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/zephyr-shy.webp",
+   "s": 25382,
+   "h": "d06e5fa549d9a4afa46e7903d397fe240b9fb5ba1ccd724f77ef997012d14b23"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/egg/zephyr.webp",
+   "s": 29368,
+   "h": "397cbb6bc0fd3b9649e83c01c64c19b0246a635cba89b6064142de841e98179d"
+  },
+  {
    "p": "_test-accounts/site/quiet-water/assets/solar-system/earth-silhouette.webp",
    "s": 15252,
    "h": "6eb171636a2779b142cf97141ea9c83b97365e59a93c696db6f300ceb76085b1"
@@ -2008,8 +2703,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/css/style.css",
-   "s": 48748,
-   "h": "4f9d2f983446a04d809aab86de1f92ee5791f9a24f3066e6e65350db6203848d"
+   "s": 56358,
+   "h": "2da7b197f3bfce8f6095b8f121e280573da5540f03b09667a3638ab1328e9711"
   },
   {
    "p": "_test-accounts/site/quiet-water/icon.svg",
@@ -2047,6 +2742,11 @@
    "h": "22611bf4dbc9a18824ce18d13bea6c3fed07364f864c881b45fb1a2d3a3e4fab"
   },
   {
+   "p": "_test-accounts/site/quiet-water/js/egg.js",
+   "s": 42563,
+   "h": "a35ab28588e68b2534dbdaacea96f0e18b4cf6b47bacf40a94f88e470d748979"
+  },
+  {
    "p": "_test-accounts/site/quiet-water/js/engine.js",
    "s": 7731,
    "h": "12b3e0b74ecfb760360075b2d24e4fb259d270d7073873c9cf7a0a749ac7b827"
@@ -2078,8 +2778,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/main.js",
-   "s": 22064,
-   "h": "32f52c42a9d0da67185b7c2b3b27444b6f9cdcae37bc8b25c7a886796b073d27"
+   "s": 22672,
+   "h": "2fdda82772c59dc5eda69b42f7d4f754ff5b2817322e577a5288f0219c37055f"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/monkeys.js",
@@ -2128,8 +2828,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/ui.js",
-   "s": 32786,
-   "h": "ec9ae133ff65f612eb5ffeb01250366df2fac52032c749a43ae141e9d0d8ef88"
+   "s": 33012,
+   "h": "63ad1e56a528ba46bf3e0f394c19bd0c24ba359282e9c8859a0df7630d5a55ab"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/ui2.js",
@@ -2843,18 +3543,18 @@
   },
   {
    "p": "js/accounts-features.js",
-   "s": 54711,
-   "h": "16c59f33d1632a0d4189d21870501c4a9a4bf0152ea394a630738ccd7dae4194"
+   "s": 54745,
+   "h": "802ca43f92bfd78af0a8daae0f7254e5ea8ee5bb629c974c94c554549f867acb"
   },
   {
    "p": "js/accounts-switches.js",
-   "s": 32382,
-   "h": "631f8536ade6edc5bd2b91058199030dc326511948aa75e08ded9846fd095f10"
+   "s": 32411,
+   "h": "2eb12ee2bf5e5d0464a53b47afb304935c606bf7c2fda91551818d0e64b72859"
   },
   {
    "p": "js/accounts-sync.js",
-   "s": 225308,
-   "h": "0c407ba84ce3f2843c6873a4976bf2aa7becdec845d0a53511d5d91429f80b90"
+   "s": 228251,
+   "h": "2090a872046ff64fa2c16c3c3f4e90c5d8d6583cab39857a0fab757ee05a68a4"
   },
   {
    "p": "js/calendar-data.js",
@@ -3385,6 +4085,701 @@
    "p": "quiet-water/assets/backgrounds/water.webp",
    "s": 138042,
    "h": "bd35ee10e162a24b309af4b414542549267242a078fbf7d083ef6f1e4145e6bd"
+  },
+  {
+   "p": "quiet-water/assets/egg/acorn-card.webp",
+   "s": 16326,
+   "h": "6826e1a364ac0b0867b02442a4b4aba6e7b04091230e3fc80d518833ea9c8602"
+  },
+  {
+   "p": "quiet-water/assets/egg/acorn-shy.webp",
+   "s": 25548,
+   "h": "136079930ab4ec63e57c63be8176f2a2ce7520d2454095c39986fa57b20af0ea"
+  },
+  {
+   "p": "quiet-water/assets/egg/acorn.webp",
+   "s": 29286,
+   "h": "0de0dfaffc7e3209bc81e9c601f5484e3853c4e33f3190fd8cf082edbf7a4484"
+  },
+  {
+   "p": "quiet-water/assets/egg/agate-card.webp",
+   "s": 25390,
+   "h": "3755bb2ff06f9108b426637be8560fdfd393695382abe3fc93297ba8c3dfa800"
+  },
+  {
+   "p": "quiet-water/assets/egg/agate-shy.webp",
+   "s": 43614,
+   "h": "a2e684d3ebcc103e4b74fb4481d2f4941a37cebb092bb53630d258c9f271bd68"
+  },
+  {
+   "p": "quiet-water/assets/egg/agate.webp",
+   "s": 52540,
+   "h": "ac22a7560ec2d9658bba4ed537f4d5f622c83af2884d6c23351622e9e5afda4f"
+  },
+  {
+   "p": "quiet-water/assets/egg/amethyst-card.webp",
+   "s": 25772,
+   "h": "49744d16ae0a1af79c3896cd21ad770bb2d510975d976fb217786dba800993a1"
+  },
+  {
+   "p": "quiet-water/assets/egg/amethyst-shy.webp",
+   "s": 58936,
+   "h": "41e01908fc05471f63830b47f101a404e88bd6d4d47b167649e4c02c9dc32682"
+  },
+  {
+   "p": "quiet-water/assets/egg/amethyst.webp",
+   "s": 66868,
+   "h": "69b9a1024fcac65a8c14140772701244c95bfb39f0b3bcce8691aa95abd89f4c"
+  },
+  {
+   "p": "quiet-water/assets/egg/bramble-card.webp",
+   "s": 15908,
+   "h": "85b54edc3e196beb18ca1a34bcd6c9efa56de1c0cc57abb40d017f84a2e03955"
+  },
+  {
+   "p": "quiet-water/assets/egg/bramble-shy.webp",
+   "s": 22332,
+   "h": "c14a836aec8efea90d41b7c3571459356c6f84940341505157d3331a5800dfe4"
+  },
+  {
+   "p": "quiet-water/assets/egg/bramble.webp",
+   "s": 26834,
+   "h": "52adb2880933e9254edbb5e1cb75e42ca9f0c9110fe09f98f9cbdf8747f4d20f"
+  },
+  {
+   "p": "quiet-water/assets/egg/bubble-card.webp",
+   "s": 19744,
+   "h": "9354d63d5d3e35586a216b1c3870773218dcc5b7031d5bd259de30a9c309d4a6"
+  },
+  {
+   "p": "quiet-water/assets/egg/bubble-shy.webp",
+   "s": 32430,
+   "h": "6b930f2ed7f7d3249efba90db9fbe9e4b308d8434cfe1fc79d1e9038cf8777d9"
+  },
+  {
+   "p": "quiet-water/assets/egg/bubble.webp",
+   "s": 33090,
+   "h": "5cbdb7b298d0db4e78522935a79a6c4898e99e3e7a145fd67ff8a7a9223cef54"
+  },
+  {
+   "p": "quiet-water/assets/egg/cloud-snow-1.webp",
+   "s": 5562,
+   "h": "77b408749cb72364662d17c6e3c864827948967d966169036d7342f7b41f1531"
+  },
+  {
+   "p": "quiet-water/assets/egg/cloud-snow-2.webp",
+   "s": 5030,
+   "h": "c76a19d8667b8956bbf0ee0e4bd91a483c7453b912405f22553a99acf8d254ef"
+  },
+  {
+   "p": "quiet-water/assets/egg/cloud-treetop-1.webp",
+   "s": 6414,
+   "h": "30b245507f2a448f0dc8a2d6754def163eff9d5bdde2ac60dfa1efb0bd0d99f4"
+  },
+  {
+   "p": "quiet-water/assets/egg/cloud-treetop-2.webp",
+   "s": 5820,
+   "h": "7089270b9e2c2276524e780f7f64d2e3a4dd9116dd81ab8bd2fdcf31da910336"
+  },
+  {
+   "p": "quiet-water/assets/egg/clover-card.webp",
+   "s": 13320,
+   "h": "a48cdcabe19093c66b5838be05d6802390e4d9425ee4c9eb516d8e9380156123"
+  },
+  {
+   "p": "quiet-water/assets/egg/clover-shy.webp",
+   "s": 20682,
+   "h": "401eedc8eafc4c0bb0715e0a2447ef585a4408eb82b33cf7db5928d8a6c82cb3"
+  },
+  {
+   "p": "quiet-water/assets/egg/clover.webp",
+   "s": 27422,
+   "h": "836619e8dbd5f6c2283a39039b2cb4ac5d5fd2a0e5990078c0e34b83deea79d4"
+  },
+  {
+   "p": "quiet-water/assets/egg/comet-card.webp",
+   "s": 22014,
+   "h": "04a1a97d0b6f3a428e15d0e298146058c4ababaf8b420d955eeddacbb0d05354"
+  },
+  {
+   "p": "quiet-water/assets/egg/comet-shy.webp",
+   "s": 39416,
+   "h": "45ee09402eb27420a2c55a9ba95768a4bd15071316edbb1daabfd9b6dbaeab6d"
+  },
+  {
+   "p": "quiet-water/assets/egg/comet.webp",
+   "s": 45438,
+   "h": "22c28da167d715da467c7ff23cfeab55a199196ac416ef493167e1c6c66eefef"
+  },
+  {
+   "p": "quiet-water/assets/egg/coral-card.webp",
+   "s": 18726,
+   "h": "57a3b31b06b837990c5ccdaa35310ae485b0697c0114faacdfb36a864809c962"
+  },
+  {
+   "p": "quiet-water/assets/egg/coral-shy.webp",
+   "s": 31048,
+   "h": "edfe034327e8f7ff1d2ec4e7b1bafdc55b502dbd3c739af43f4506adeb01d737"
+  },
+  {
+   "p": "quiet-water/assets/egg/coral.webp",
+   "s": 36458,
+   "h": "0202a08a211e366740e3aa515ce020095ca21410b85d3f5885294b18ed0b80af"
+  },
+  {
+   "p": "quiet-water/assets/egg/crystal-card.webp",
+   "s": 24784,
+   "h": "699a6673df4f770ff43ab2e00725ddce34a00cf316988cabc3b81fc09edc9af6"
+  },
+  {
+   "p": "quiet-water/assets/egg/crystal-shy.webp",
+   "s": 43144,
+   "h": "b88eaa03e103b399ac487b09ae00593d9a40fe47a88b8d75c2242b625de96c2e"
+  },
+  {
+   "p": "quiet-water/assets/egg/crystal.webp",
+   "s": 51038,
+   "h": "7ef6406f64c8969eb26698572ff3caf3edcd44a7e720a28a2dd9aba4759f65a9"
+  },
+  {
+   "p": "quiet-water/assets/egg/dusk-card.webp",
+   "s": 17238,
+   "h": "4344ac5f5405bf2bbdc4cf2689e993c1d428cdb53dd8858aea4033c941b1f9d8"
+  },
+  {
+   "p": "quiet-water/assets/egg/dusk-shy.webp",
+   "s": 24228,
+   "h": "b82b9bec43487d8da910d48c9afdf4fcf352f5ca26cb10c69b3204a8b6598636"
+  },
+  {
+   "p": "quiet-water/assets/egg/dusk.webp",
+   "s": 29284,
+   "h": "9b7cc07b7281fb9413717255b9bce87acde66823a2fbaa1305c2ad5a61c3963f"
+  },
+  {
+   "p": "quiet-water/assets/egg/eclipse-card.webp",
+   "s": 26316,
+   "h": "3c330cadcf1313bb117c8952fd4bc9cefe93f79b99458e4ab3b86fa3fc5e4ae6"
+  },
+  {
+   "p": "quiet-water/assets/egg/eclipse-shy.webp",
+   "s": 52616,
+   "h": "00119b8a4672a3e8f21d8ba0b022dca63737ede291c46f1623689a104a608fb3"
+  },
+  {
+   "p": "quiet-water/assets/egg/eclipse.webp",
+   "s": 69358,
+   "h": "1da20a53dee3dc54442dcf5e463a255982188321941375a9ddde335c2d0e1bae"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-cave-tall.webp",
+   "s": 63616,
+   "h": "06edc7e5b0e8e3e605c335467aeba91c5ca6cadc67dcbbf6bb33ab30d4cf1beb"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-cave.webp",
+   "s": 67380,
+   "h": "a32c89d7f8e6c0d9875c0199e37cfe930a78ad3e9919423bdb433d9605b9bdd9"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-snow-tall.webp",
+   "s": 103584,
+   "h": "4383e3398a8ba57f253e702cf6cbb39f3d6525006ceebf39bd452eb899f218c2"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-snow.webp",
+   "s": 154770,
+   "h": "7c5ac49cf7006c1e6d952bb5353dfb81b93ab707ae3ad98ff2ea3b801c05797e"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-treetop-tall.webp",
+   "s": 64334,
+   "h": "27421f6d0a5e2006b788d9d36d45a604920546002158d36ad9315edea3c9883b"
+  },
+  {
+   "p": "quiet-water/assets/egg/front-treetop.webp",
+   "s": 72600,
+   "h": "9caae6bc4ad488f740cd286590c8a19b3d2e987476e3827b0d4add7b38819618"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-0.webp",
+   "s": 32384,
+   "h": "920a65dd0c3a38fcff23702322fc22dc03493a3124d3c323cb08e0c269e1ffd2"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-1.webp",
+   "s": 33016,
+   "h": "b2945522506755ed9586049cd377dab26a3fa37ee7e962b131b4b31edf0bc841"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-2.webp",
+   "s": 35114,
+   "h": "5213cc2ebc2cfc76aeabdefae7eca10f5849b379845edb674a462ad77c89b36a"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-3.webp",
+   "s": 36984,
+   "h": "2101a16a3906760a8307acedd4274dbb0010b07d41f782d4642c16c60c84cf5f"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-back.webp",
+   "s": 10504,
+   "h": "49a381dfc3b4689ca15c80d2073e304d0d7ef051d14b2fa4a8d7b42d5d50b834"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-cap.webp",
+   "s": 18644,
+   "h": "a17f8565cd64ebb10e5c8309c94a3f7d897c38ec23a021c2ae6fadb697480a72"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-card.webp",
+   "s": 13078,
+   "h": "40ecdb4b6a9c03684714ce4cd5df82a02494c230e950f558f7041ffab34af8c8"
+  },
+  {
+   "p": "quiet-water/assets/egg/geode-low.webp",
+   "s": 25950,
+   "h": "8290bf760cae7de6f6541faee2ae5ed5790f76ef373615aee431dfbbdac171c5"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-0.webp",
+   "s": 30834,
+   "h": "d9daec8d9cc03f8376ffa4023c24a560e821624c6a86189fa219edda0998be5f"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-1.webp",
+   "s": 32392,
+   "h": "7ebee3f12874f615e375736d094ac0134decfe390f6b5e6140a817b66c2f6864"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-2.webp",
+   "s": 34798,
+   "h": "e7a084723eda1aec85fa6bf296145e554290aa9af0b4345c91d351ad3ebff247"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-3.webp",
+   "s": 36540,
+   "h": "c593df5460fd45438c36829f5d3c2954fa01b421aac4bfc70243cdef4675be14"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-back.webp",
+   "s": 9582,
+   "h": "21434eca619ffa3428193e94538f697cc78be8ad81a7d0831ff6e7fbadb802f9"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-cap.webp",
+   "s": 16240,
+   "h": "209fe1ffc182e6e53597e0991c418c25e770d38b32151b77ac7d4f80371b840c"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-card.webp",
+   "s": 12938,
+   "h": "1225b326f28fc875a8e13d5551960e1bf17a8540c0dfd2164b5b347edfd567e0"
+  },
+  {
+   "p": "quiet-water/assets/egg/lagoon-low.webp",
+   "s": 23448,
+   "h": "5ecc4b905177087cc9057515c6876f4ee18d22b5658acab646684aaf71267957"
+  },
+  {
+   "p": "quiet-water/assets/egg/maple-card.webp",
+   "s": 16688,
+   "h": "170fc9630b2f5343c627c3dcc3ba788abffbbff227a8d275c532344ce20eba24"
+  },
+  {
+   "p": "quiet-water/assets/egg/maple-shy.webp",
+   "s": 26966,
+   "h": "fc5cf21d4c390967a9aeaf53bb7b9077f6f54cd291884fe328d6bf462149fa01"
+  },
+  {
+   "p": "quiet-water/assets/egg/maple.webp",
+   "s": 30696,
+   "h": "12b78b416a0d1e2452a7eab115322714c5b123822d1eaed4469819c9b536dbcf"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-0.webp",
+   "s": 25658,
+   "h": "4d581da43c76597493f8da52379ad2482f4c6b53805535f4a59a69fd10188d71"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-1.webp",
+   "s": 27168,
+   "h": "1518b6a2836cefb444c2f49cf63f572b0386cfb203757c7ef7d5974130b38a60"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-2.webp",
+   "s": 30258,
+   "h": "2e0ea0a3f19e233c8ddd3c96216e340b71dd932a8c20457be35a5ecf95eaa058"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-3.webp",
+   "s": 32580,
+   "h": "3127a61467d6d08f133bff759578ddcdf8c792cade4ea4f4a5e5fdd1e48bc5f0"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-back.webp",
+   "s": 9510,
+   "h": "652d16d9ed95710c4aff656091a87d5c334558893cadbcfb343a9ca2e9e338c2"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-cap.webp",
+   "s": 15172,
+   "h": "eae8e3d3bf8d6f86ec95b7f4cdfdd86e7c333d4e4a1f9f83e394b5ccf0573369"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-card.webp",
+   "s": 11360,
+   "h": "26dae42af83ccb64f644824a085879cd1778a923fb04a359bc3cdb7301dc86ff"
+  },
+  {
+   "p": "quiet-water/assets/egg/meadow-low.webp",
+   "s": 20968,
+   "h": "a033c0aadb438a649bd83c667ce847588629ef750c050ad482e6ee1cfc1b9e28"
+  },
+  {
+   "p": "quiet-water/assets/egg/mooncub-card.webp",
+   "s": 16196,
+   "h": "5a839983a6f16ace259091bd9197ca63e07017e9176977f471943d1c44d5497f"
+  },
+  {
+   "p": "quiet-water/assets/egg/mooncub-shy.webp",
+   "s": 22590,
+   "h": "4df0128266a6949726f14fde32001466ca0031edfcbe70763a2ac8ae289cdeb6"
+  },
+  {
+   "p": "quiet-water/assets/egg/mooncub.webp",
+   "s": 28752,
+   "h": "2758a32766011bafb5cf35bce0e31a0f630ef8dc9940fea391cc513c0db1d480"
+  },
+  {
+   "p": "quiet-water/assets/egg/nest-cave.webp",
+   "s": 52890,
+   "h": "b42a5d5ace265f9dd13dd6d79892183805edd176e494c2b87b7bf573f7fca1f7"
+  },
+  {
+   "p": "quiet-water/assets/egg/nest-snow.webp",
+   "s": 36212,
+   "h": "6aa878703308f26d151b8f22894b8a8f04249b273415abe319a2c716338b7e25"
+  },
+  {
+   "p": "quiet-water/assets/egg/nest-treetop.webp",
+   "s": 47726,
+   "h": "1706de43e5a096e9ed60a961ecb5da41a9e96e48680ebba3aae92c872c32a339"
+  },
+  {
+   "p": "quiet-water/assets/egg/nimbus-card.webp",
+   "s": 16878,
+   "h": "9553cb89f2a312a9d13880e9802d5faf54f7a1e04c6f739157caf0241c27f002"
+  },
+  {
+   "p": "quiet-water/assets/egg/nimbus-shy.webp",
+   "s": 25902,
+   "h": "8c4879cfb80836b7e6e3d69584789b6afdb38338cace7e976a28dfb08882faf6"
+  },
+  {
+   "p": "quiet-water/assets/egg/nimbus.webp",
+   "s": 29400,
+   "h": "37afa38784837e55798c2ade7883853e94720430eb5cf42260b63d6e1022aa9f"
+  },
+  {
+   "p": "quiet-water/assets/egg/orbit-card.webp",
+   "s": 17462,
+   "h": "744ae5176a15651fb17506c32719fd406801ecd41a2e03cdd02264eea235254d"
+  },
+  {
+   "p": "quiet-water/assets/egg/orbit-shy.webp",
+   "s": 30388,
+   "h": "540f31d91c4a5a5f17d1a1602fc8e1b9f75cae16ecb72598914bd76ff340018a"
+  },
+  {
+   "p": "quiet-water/assets/egg/orbit.webp",
+   "s": 36150,
+   "h": "4f7e8123e1a157e48ee0ba58b3994dd5d0ec4c6e833e64d27808b04837d9477d"
+  },
+  {
+   "p": "quiet-water/assets/egg/paddle-card.webp",
+   "s": 15080,
+   "h": "601e310d1c29643fe4d6c294b94cfbba6699597c33e00d0e7cb95009b88bdcc3"
+  },
+  {
+   "p": "quiet-water/assets/egg/paddle-shy.webp",
+   "s": 20372,
+   "h": "026fcc0e5da12836d463f2c5b52fbb658a2627e3ab74be2033b7ec74634101db"
+  },
+  {
+   "p": "quiet-water/assets/egg/paddle.webp",
+   "s": 25246,
+   "h": "24fffdc1f0402ed0c6f02866947502a53e8f0701d74ddab6e4c901cf85dad5ba"
+  },
+  {
+   "p": "quiet-water/assets/egg/pearl-card.webp",
+   "s": 15534,
+   "h": "fb11452ab4ff22596a0d53fdcb78ff84c8c1cebb06bfdd7ab11ff0ded069610b"
+  },
+  {
+   "p": "quiet-water/assets/egg/pearl-shy.webp",
+   "s": 21918,
+   "h": "12c8c1fc20b5eed153f62967ad8276c4b1a70798321cb6f34fe2583d5a19e744"
+  },
+  {
+   "p": "quiet-water/assets/egg/pearl.webp",
+   "s": 26540,
+   "h": "ac294cb558273a50c5aac2560bdd468e11b0f06c0f29e4fe8f64f185d3c2b026"
+  },
+  {
+   "p": "quiet-water/assets/egg/petal-card.webp",
+   "s": 16570,
+   "h": "bd87af93ae816f192eef41f10e440deec55ad7d57a57fb13d38c586eb9145fff"
+  },
+  {
+   "p": "quiet-water/assets/egg/petal-shy.webp",
+   "s": 22476,
+   "h": "ded0a1cbe13bed6af5a65bde28f3de625e8c3b12e9f5b40b8e3896880abfeede"
+  },
+  {
+   "p": "quiet-water/assets/egg/petal.webp",
+   "s": 27830,
+   "h": "8e7fa1727fba32def1097f8e0a889a64a909d15249bfe0136ee287acb07d3474"
+  },
+  {
+   "p": "quiet-water/assets/egg/quartz-card.webp",
+   "s": 23296,
+   "h": "57bba380f704a7e80ec4fe175e4b89439dc354c52a9dbd24d5670ac17be11d5e"
+  },
+  {
+   "p": "quiet-water/assets/egg/quartz-shy.webp",
+   "s": 43422,
+   "h": "38e44a344d0fb62dea87de260b5f7e19d31874602a1f49a924acdc7e20669a98"
+  },
+  {
+   "p": "quiet-water/assets/egg/quartz.webp",
+   "s": 48158,
+   "h": "7fa72586c805c0ced904efb11f69bc3be5c0ced8295847b2b7f80199dc61abdc"
+  },
+  {
+   "p": "quiet-water/assets/egg/ripple-card.webp",
+   "s": 14966,
+   "h": "7f98ea21437b04aa2a123a04cd790388cc41af0e6e2272010890024491757747"
+  },
+  {
+   "p": "quiet-water/assets/egg/ripple-shy.webp",
+   "s": 21544,
+   "h": "b1beaaa110ca7be30ae218854e92da2a35b9c901a91fb8811593ab0c5ca27436"
+  },
+  {
+   "p": "quiet-water/assets/egg/ripple.webp",
+   "s": 25850,
+   "h": "4dd16dfe8ac693ab4d29173796da153db14f91d532ae4e4fddc7f6de047962d1"
+  },
+  {
+   "p": "quiet-water/assets/egg/sky-snow-tall.webp",
+   "s": 11172,
+   "h": "2bdfbbdd403d45d839366e3f29e34b9a8fc0e69ac6b0318f76f747e60479731f"
+  },
+  {
+   "p": "quiet-water/assets/egg/sky-snow.webp",
+   "s": 11342,
+   "h": "01b5ee60dca87d082b448be89d393135a366e396ccc44d39d7383e0b7f82a29f"
+  },
+  {
+   "p": "quiet-water/assets/egg/sky-treetop-tall.webp",
+   "s": 13276,
+   "h": "e91f0d9bea2dc7b45cbeeb114caac5f7bcdc4982587f8c092511ed640a2fd4ff"
+  },
+  {
+   "p": "quiet-water/assets/egg/sky-treetop.webp",
+   "s": 15302,
+   "h": "ab849c5622307adea114700219917b048af452a8d3ffb175b5cb8fb6cf2a0922"
+  },
+  {
+   "p": "quiet-water/assets/egg/smoky-card.webp",
+   "s": 31988,
+   "h": "30a45cb969995b7bba92aa3c88561ad73d7efb463fc5d02901aa5919c2e9071e"
+  },
+  {
+   "p": "quiet-water/assets/egg/smoky-shy.webp",
+   "s": 64016,
+   "h": "0df500bb23eee07380e6df17969d58fa325a9eaf13877972c5d4db91ebe13c1b"
+  },
+  {
+   "p": "quiet-water/assets/egg/smoky.webp",
+   "s": 78452,
+   "h": "084e268486a4592660a43d0a3b61a38b823ec0a2c562885a6344f6c821b40cb8"
+  },
+  {
+   "p": "quiet-water/assets/egg/sparkle-card.webp",
+   "s": 22702,
+   "h": "27ef3270669a23ac21f51563feeb1326d0e46e4f542b0f06977fbbb60f2c1dee"
+  },
+  {
+   "p": "quiet-water/assets/egg/sparkle-shy.webp",
+   "s": 44470,
+   "h": "0f3c32d3d15336fdac88f6c76d4bd9276c7de325b685cc65cf9796ffd1435e63"
+  },
+  {
+   "p": "quiet-water/assets/egg/sparkle.webp",
+   "s": 50672,
+   "h": "8544fac7b8a1273f0f9c565d79613651cdd9138ad6039d6179d5c7a9c5ae5586"
+  },
+  {
+   "p": "quiet-water/assets/egg/splash-card.webp",
+   "s": 15140,
+   "h": "1653c5c1421d43bb23b2a9f896d4d338d9c7c46bc03618a5054e3e94b835e4b2"
+  },
+  {
+   "p": "quiet-water/assets/egg/splash-shy.webp",
+   "s": 21444,
+   "h": "5f75e1b6cfcaf0d07bd33352885006d3cc030ecdd8ed526924b2e4983606d7c1"
+  },
+  {
+   "p": "quiet-water/assets/egg/splash.webp",
+   "s": 25926,
+   "h": "aa65dccf4e88c178b20b2c450edb166d886ec6abe869af60a0431b72a94623d7"
+  },
+  {
+   "p": "quiet-water/assets/egg/sprout-card.webp",
+   "s": 13710,
+   "h": "60fa5fffc6e04fd28a5480d14ec151e905f78319c68347cfea81a1e023483070"
+  },
+  {
+   "p": "quiet-water/assets/egg/sprout-shy.webp",
+   "s": 19446,
+   "h": "b4c20688cdd5ae8515e209f3d3298b05893293582af5a10ca2d86a56ca722505"
+  },
+  {
+   "p": "quiet-water/assets/egg/sprout.webp",
+   "s": 23236,
+   "h": "6fbc7908fca1a9f6cdcfad06d4f2f9b47d74c4301186d9e59daf3b0cbe00fd34"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-0.webp",
+   "s": 22760,
+   "h": "8ea7f83f7d30fcd3ebc681dceab107803a3757e668799114165f4a1a004c4044"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-1.webp",
+   "s": 24288,
+   "h": "418f080a76a0c72d85c54c6429bf9f68b7fb4cdb774facd0a95e42dda6f31469"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-2.webp",
+   "s": 27176,
+   "h": "a927ad9cf086570c57e8e777da322afecdeaaf902bf5ccdd9280c058aefcb4ba"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-3.webp",
+   "s": 29136,
+   "h": "3a356797d31ff855c2a0df3981bf35cccd797cfc647a9e71e6bb6caa19a661b4"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-back.webp",
+   "s": 9528,
+   "h": "2070408125f66348cc6da43f2885c7a3c4d9568c9aa401c96c8c76d7be46905a"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-cap.webp",
+   "s": 14364,
+   "h": "9fb83c785a6429ae629ef32a6c78dae0780f329885204c002e121ec8b13372d7"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-card.webp",
+   "s": 9432,
+   "h": "c1caed896d1a7f7fb30198e2f9aa30c76ed8822db5acda983a2feefa2533ba90"
+  },
+  {
+   "p": "quiet-water/assets/egg/stardust-low.webp",
+   "s": 19050,
+   "h": "ab74593c88ccc716e6ca40d7e76463ea7f0dbaf742538b0b1bf5dd8a3a51f320"
+  },
+  {
+   "p": "quiet-water/assets/egg/thistle-card.webp",
+   "s": 17522,
+   "h": "f12b7d7bc1c3a1bf789eb3a33d9c15f0304255ab3ce3f3533446b4d5541aab80"
+  },
+  {
+   "p": "quiet-water/assets/egg/thistle-shy.webp",
+   "s": 28450,
+   "h": "b660b2c03f41e672a786a0969a34817298ecb4a9095fcb95af9836e62136dd13"
+  },
+  {
+   "p": "quiet-water/assets/egg/thistle.webp",
+   "s": 29674,
+   "h": "c253e2e3584d5b73bc12020167afc7c8b186dd53591ab33ce7db01bd1827fd9a"
+  },
+  {
+   "p": "quiet-water/assets/egg/tide-card.webp",
+   "s": 19246,
+   "h": "aed285d88abc695ab648f941802f54686a294724f571c70d3e61df30394c43f3"
+  },
+  {
+   "p": "quiet-water/assets/egg/tide-shy.webp",
+   "s": 28682,
+   "h": "2ba0ea1a648e502e9051c8201907fa0ad9b365eaba50ded7cd13df6132cbee3e"
+  },
+  {
+   "p": "quiet-water/assets/egg/tide.webp",
+   "s": 32980,
+   "h": "8b4caf81a59f204e93c29005a3494db32c25a9fc4f75ecf8cbc2036f65a23bce"
+  },
+  {
+   "p": "quiet-water/assets/egg/truffle-card.webp",
+   "s": 16456,
+   "h": "2ff288121d11e38fc83d0df45532991eb61a7178d3192697d7896d9f56d19e30"
+  },
+  {
+   "p": "quiet-water/assets/egg/truffle-shy.webp",
+   "s": 22154,
+   "h": "0dae9c599b0db7425ab453adf443c86ceb1844f67c08e041bbf0cbd832b0fec1"
+  },
+  {
+   "p": "quiet-water/assets/egg/truffle.webp",
+   "s": 26650,
+   "h": "a9d7da6ea68fcb9c2230c6f12a27852d40a9176e7feecf98defe43dd0c4b1cca"
+  },
+  {
+   "p": "quiet-water/assets/egg/twinkle-card.webp",
+   "s": 19810,
+   "h": "051d225ff6a36425e6e05f2c5c4cbaf1f16c47412acb38d83ca9a6d34253e52a"
+  },
+  {
+   "p": "quiet-water/assets/egg/twinkle-shy.webp",
+   "s": 32650,
+   "h": "69b60a3fa8c5d95ab1689fc72ba96c62365de719fd34e25823ed2cc449aa6a6f"
+  },
+  {
+   "p": "quiet-water/assets/egg/twinkle.webp",
+   "s": 37678,
+   "h": "1a56cfc72b5afb64646cbe7848f99167b379ac4d11bb4668d50f7cb8adeae380"
+  },
+  {
+   "p": "quiet-water/assets/egg/wiggle-card.webp",
+   "s": 17806,
+   "h": "4aea4b5822ca4cf8ed0fb2c7898a7f405c819ce6fd46f2470465f3651ef8a50c"
+  },
+  {
+   "p": "quiet-water/assets/egg/wiggle-shy.webp",
+   "s": 28418,
+   "h": "96b650f5a504291b115b9fc51b02515ce537824a7c7ca3b4c20b9149de777009"
+  },
+  {
+   "p": "quiet-water/assets/egg/wiggle.webp",
+   "s": 32218,
+   "h": "5b085ec34eda90ef35d9de182eb67a7d9bca4b081af1ece3901d42c38cefcce7"
+  },
+  {
+   "p": "quiet-water/assets/egg/zephyr-card.webp",
+   "s": 16722,
+   "h": "eb7d170de6e7d3c4fff293ed30e26ac1a654b26c581e32bb79fe6fafbcb07762"
+  },
+  {
+   "p": "quiet-water/assets/egg/zephyr-shy.webp",
+   "s": 25382,
+   "h": "d06e5fa549d9a4afa46e7903d397fe240b9fb5ba1ccd724f77ef997012d14b23"
+  },
+  {
+   "p": "quiet-water/assets/egg/zephyr.webp",
+   "s": 29368,
+   "h": "397cbb6bc0fd3b9649e83c01c64c19b0246a635cba89b6064142de841e98179d"
   },
   {
    "p": "quiet-water/assets/solar-system/earth-silhouette.webp",
@@ -4103,8 +5498,8 @@
   },
   {
    "p": "quiet-water/css/style.css",
-   "s": 48748,
-   "h": "4f9d2f983446a04d809aab86de1f92ee5791f9a24f3066e6e65350db6203848d"
+   "s": 56358,
+   "h": "2da7b197f3bfce8f6095b8f121e280573da5540f03b09667a3638ab1328e9711"
   },
   {
    "p": "quiet-water/icon.svg",
@@ -4142,6 +5537,11 @@
    "h": "22611bf4dbc9a18824ce18d13bea6c3fed07364f864c881b45fb1a2d3a3e4fab"
   },
   {
+   "p": "quiet-water/js/egg.js",
+   "s": 42563,
+   "h": "a35ab28588e68b2534dbdaacea96f0e18b4cf6b47bacf40a94f88e470d748979"
+  },
+  {
    "p": "quiet-water/js/engine.js",
    "s": 7731,
    "h": "12b3e0b74ecfb760360075b2d24e4fb259d270d7073873c9cf7a0a749ac7b827"
@@ -4173,8 +5573,8 @@
   },
   {
    "p": "quiet-water/js/main.js",
-   "s": 22064,
-   "h": "32f52c42a9d0da67185b7c2b3b27444b6f9cdcae37bc8b25c7a886796b073d27"
+   "s": 22672,
+   "h": "2fdda82772c59dc5eda69b42f7d4f754ff5b2817322e577a5288f0219c37055f"
   },
   {
    "p": "quiet-water/js/monkeys.js",
@@ -4223,8 +5623,8 @@
   },
   {
    "p": "quiet-water/js/ui.js",
-   "s": 32786,
-   "h": "ec9ae133ff65f612eb5ffeb01250366df2fac52032c749a43ae141e9d0d8ef88"
+   "s": 33012,
+   "h": "63ad1e56a528ba46bf3e0f394c19bd0c24ba359282e9c8859a0df7630d5a55ab"
   },
   {
    "p": "quiet-water/js/ui2.js",
@@ -4329,202 +5729,202 @@
   {
    "p": "_test-accounts/site/404.html",
    "s": 103771,
-   "h": "8d650fca5e07310dae361727f4b001a5bd88d2248d19ae24b4e132a6f10398f2"
+   "h": "3b05733233fe3867f16c84266714bb7f64244cb0798174c2f27afa94779070f0"
   },
   {
    "p": "_test-accounts/site/accessibility.html",
    "s": 6698,
-   "h": "ee75ccffa7bd55447bfee73337d0be92a53699198123c498c12245bfe38144e7"
+   "h": "d0036c5bb545bcdfaece7106eec186199bbd0b33693be98292800a13bc5b2325"
   },
   {
    "p": "_test-accounts/site/billing/cancel/index.html",
    "s": 3543,
-   "h": "c57788efd68eee680812e4d093c09a5ba0746b2936b3631b71ce2835b463441e"
+   "h": "225658b8a20283ad4c0b9b51d495073797ceb074436ce60dfaf810827320b6e0"
   },
   {
    "p": "_test-accounts/site/billing/success/index.html",
    "s": 4466,
-   "h": "83181d54d6afd862b7f7782a8dfc13e4984cec79c01d62e0e01ad18e16ad4c72"
+   "h": "66bd7cfb782296a7613db7718271c4b4e5af0b50c9681a9316036bc450f19b4b"
   },
   {
    "p": "_test-accounts/site/classroom-tools/base-ten/index.html",
    "s": 6173,
-   "h": "1720c87a2d8a3f3bd40c7b805b8b6d4d201a5c765d5b1e9ce3d1fade738435b9"
+   "h": "689a70a8528808d96e46749f5055e631f3e1a0f8ef110616ab831a2866b8adb5"
   },
   {
    "p": "_test-accounts/site/classroom-tools/dice/index.html",
    "s": 8400,
-   "h": "911ba08a947b8ee3d4933cddb091c66f292f5566cc508b1c2082887d3e7b3eaa"
+   "h": "7c1db464f1fab330d43901c2a9fea3feadff7e21fb86a65623ad87dc39ca9a29"
   },
   {
    "p": "_test-accounts/site/classroom-tools/document/index.html",
    "s": 7812,
-   "h": "dd6cc96e075d10c1032efa070f056fcb5c44c70cba69fff902478db3617644a5"
+   "h": "47f01922ff3b939117be0345ce64b0b095871adc72ff22ca6ff78a78cfb45651"
   },
   {
    "p": "_test-accounts/site/classroom-tools/fractions/index.html",
    "s": 5675,
-   "h": "f80d4fbd8b7c90187173b7d693716d1f7754d006a3d313a8d24367772e2cc562"
+   "h": "2815fe2567cd98be177211315a84268fad8a2bac87596274c3a06325bfe35da0"
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
    "s": 19219,
-   "h": "27ff9b127c2535f934e8bb4f05ac58897b0ffa1949e3faf32aceba58d5a4b1c2"
+   "h": "b667b0917aee7b2f4f6503f0cde65caad43cb07b7760e76934de59d484fbe8e9"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
    "s": 5032,
-   "h": "1d4d5d9ffa9ac74067666aa49aef9a8c32fd8401f0dbd92497e2af80bbcbe633"
+   "h": "419e4bf9b0fb7c08f171c7b03f47961b91ac1f8b65252c21f542381be53a2ea2"
   },
   {
    "p": "_test-accounts/site/classroom-tools/index.html",
    "s": 13065,
-   "h": "ce66cf8b43dbdfa8381556d4dde204e0b7b42bd8f20d7165129acaf213b89f2b"
+   "h": "1f890f99468a5c78066d57052670a9fcd74e593e249a815be6ea9381af2dd9a3"
   },
   {
    "p": "_test-accounts/site/classroom-tools/manipulatives/index.html",
    "s": 11527,
-   "h": "6fd0e84c2f307222dcdadcec5e7569e62008d38e55331eb507313fb986c3276d"
+   "h": "f2f17e5b5e97164c24b47c18e7a441e4b2939270571dac27905b8b8c350d4f72"
   },
   {
    "p": "_test-accounts/site/classroom-tools/number-line/index.html",
    "s": 7136,
-   "h": "5eac1137e4e57eac727a254a676a8747178992c982a1e27a349cff53fc1e6752"
+   "h": "dcb2e2d5de266ce4b824343f384ec3cc4ee11fcdd951a090c4728a5f05e89989"
   },
   {
    "p": "_test-accounts/site/classroom-tools/phonics/index.html",
    "s": 7433,
-   "h": "77911c72f1dea887166e423b76d5e5dabf14aae7b211038f168d0fd0a8139167"
+   "h": "5ec4a3278ec0d3faec6a3372102687205bcaa4a51225d6db26de3c71ecdbcf53"
   },
   {
    "p": "_test-accounts/site/classroom-tools/pie-chart/index.html",
    "s": 8495,
-   "h": "906f02dbcd07db52d1dcac3d499849063f43daaaa5ba774bf0f2f2ffe3194963"
+   "h": "37ed7b75fbcbe7f727bed67c2d636a902403401d1b7dfc1e464188ac3914675f"
   },
   {
    "p": "_test-accounts/site/classroom-tools/scoreboard/index.html",
    "s": 6576,
-   "h": "2976c572371f1e2632b97c60720fc843c01deb79771919086aba785b479d4f3f"
+   "h": "f501550d0f75aa89711c790a2a600f639119b540410188273dc7f23a792b154b"
   },
   {
    "p": "_test-accounts/site/classroom-tools/spinner/index.html",
    "s": 7653,
-   "h": "85d1ddb7b7713c5e8d5a1d795955f7a8b5445ea05ba2f2e5bca59197e792257b"
+   "h": "53352d95261d77f2e375bb744b1f0b39c674576ea1e75a786d633cfc1e2db24e"
   },
   {
    "p": "_test-accounts/site/classroom-tools/ten-frame/index.html",
    "s": 5787,
-   "h": "b6f25959e975f1b01e768ce6f1913b2d12f5edcb014761b715a9fe456a6eff11"
+   "h": "3a22cf15d5d34b42ebf8a56c62a1866b43ac2eb0d65497cfc6de6ceecc3e5abf"
   },
   {
    "p": "_test-accounts/site/classroom-tools/whiteboard/index.html",
    "s": 6482,
-   "h": "69ca3c60f029b7cc74c4eb79f53318f0471c7656eb64134815d8649d0032e83b"
+   "h": "f187128ba39221d2c28ee4d5ee4bec60203c5f952471f7428b7ff34a4e8c7e23"
   },
   {
    "p": "_test-accounts/site/classroom-tools/xy-axis/index.html",
    "s": 6093,
-   "h": "60958f005dc9fb2e188138539de8747ee9759c1cb8a991e6a1c78733ffc7ef81"
+   "h": "7ee55cba2ec2ede15a92f7e40b3e8b0aa6f00c57fe28362b45d8bfd74645a12f"
   },
   {
    "p": "_test-accounts/site/contact.html",
    "s": 6998,
-   "h": "f843e35052b98a77c52a888ccc3f3f35bdf078777db8c21c90ea2c7ba103e721"
+   "h": "e69426a5c78c7e3f4b7718fe650516e1d4153314f58fd8820fcec26f7f7890c4"
   },
   {
    "p": "_test-accounts/site/countdown/index.html",
    "s": 8167,
-   "h": "78fdc2d6f4529fd46bd778617059a1482791adc84c85fb86cf83497ec29e2696"
+   "h": "3eb997a915392c953867a414ef2ea3cf1452e574fcd9b9b962395f3d537207e2"
   },
   {
    "p": "_test-accounts/site/games/cactus-garden/index.html",
    "s": 9129,
-   "h": "236eef3dd67f4a80f6b726ab71d30a58c61d9626c06427959076fa46112ebcca"
+   "h": "79c823e7cd5a8433d2e4b6b8a1af1208581070f72daab8fa244d48c926a38c58"
   },
   {
    "p": "_test-accounts/site/games/clock-tower/index.html",
    "s": 8336,
-   "h": "c8a3755a7815ec8424163d67abde0582e8ea665ff78566ad864a03190aad1f5d"
+   "h": "c90f28750d46166a1c58dd74f825f5d52737a4c09092316154ab740e263a38f8"
   },
   {
    "p": "_test-accounts/site/games/hangman/index.html",
    "s": 7416,
-   "h": "2bfe3b8d637f41262082e28c3663738875eb222c05677ca1dc8675f2e71708cf"
+   "h": "33d91952763961ea0e990ad7c5d4d3b5cc64e2bc7467320eb01d965ffc41fd8a"
   },
   {
    "p": "_test-accounts/site/games/index.html",
    "s": 14722,
-   "h": "b6cac197318a189a9221618458fb7c8fb99d7a7e66776d5656faa84ae8754984"
+   "h": "f97484f79357f5682f15144d0ca3e26bfe495f4a87e769f435344629bdfe195e"
   },
   {
    "p": "_test-accounts/site/games/matching/index.html",
    "s": 9941,
-   "h": "ce510f43664acd40a22816ec33b76185504f9756ab1bd05dfe24b21eb6ae0e65"
+   "h": "9fe1a100d939c5d57229145c688889284cc13242c80fb8b3a1143cbdb2359538"
   },
   {
    "p": "_test-accounts/site/games/number-line-jump/index.html",
    "s": 8415,
-   "h": "49b16a0579c9953b6b14c5e12894ae70a4ca35067472f8e2d80d9338d0bbb20c"
+   "h": "c1937b46641224fd480bb43ac795db2d523860a6a00066a89d6b404f8fb127a8"
   },
   {
    "p": "_test-accounts/site/games/password/index.html",
    "s": 8307,
-   "h": "d80fe8c686214572bc3be54936b2ea51f955e6e5d1ff4df38dc89fff2ff32386"
+   "h": "c3c05596429e206a93a88b8cf0735c201a92a040a2d06cd33cb3aeaa3637a790"
   },
   {
    "p": "_test-accounts/site/games/pizza-pick/index.html",
    "s": 9289,
-   "h": "2e5fb4e72b7ae59fa2df6bd9cbb104ae087737f1f90a1017e1ca20a1e1961fe5"
+   "h": "f692b98c4c9d1de7e884299174723c38a0fd379a9faa8acdb8076daad32b23ab"
   },
   {
    "p": "_test-accounts/site/games/pizza-shop/index.html",
    "s": 8341,
-   "h": "3e164c2df909aa0484797040736845964563f300fd22a63cecf37207ad8ae4b3"
+   "h": "59922d0d4e3b7b6f7ac2e2db12974b4f9baf52efb6a020976fd3502e1e6c71b8"
   },
   {
    "p": "_test-accounts/site/games/scramble/index.html",
    "s": 7495,
-   "h": "be070ff644855d2d0536dfdc2668bc614fd6f59a0d0ff080ddb69f030b5c636c"
+   "h": "f98d82f4623e97fba0692f246c8baf79548cbc8d5fc8b18937160ee59f0d9459"
   },
   {
    "p": "_test-accounts/site/games/tug-of-war/index.html",
    "s": 7815,
-   "h": "3fc20ea3131ee30798a713f3593ebe1cd5d044772214bc191bd38675cf6afe24"
+   "h": "da04dcace336e4e163664a6ed2b56a40a56bc0d8c8d702756d887cc9fca499a2"
   },
   {
    "p": "_test-accounts/site/index.html",
    "s": 9960,
-   "h": "d08fbcfd6f77ad55600d9efc767d8141be229e107b67a7e702c139052d6b1b99"
+   "h": "efcedbbc8a9ebd39702c36b468455919665d208ac22fdfa9b39d4e3340f4504e"
   },
   {
    "p": "_test-accounts/site/privacy.html",
    "s": 39441,
-   "h": "0a86eeda5e64ad9e5b62053ee03fd85d9eee74c0b34cf5e69e13759a28232dbc"
+   "h": "6425e53dbb48e50181296f4e0848029535a1db01a8f08df560e6f40d5f2af9ad"
   },
   {
    "p": "_test-accounts/site/quiet-water/index.html",
-   "s": 5962,
-   "h": "7be516eddcfe64f48069458c4f05fb789941a4b1594197509753a2df262d11d3"
+   "s": 6001,
+   "h": "500b1a58981b1287210fc3c9e818e74fee731c9cfd484957dd6fd5990845c23c"
   },
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 11256,
-   "h": "96970c117d54638d232de3e8b9911ebfdc0d7d7bb6fe23f9278d2159003dbeea"
+   "h": "cdebbe5c046caa986b93154b4b899db1b7a3e6844414959818d26c184be9f1ba"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
    "s": 1355,
-   "h": "7d42692937197b113403c1718229aa82fa3c8d41f0f25814b8c35235aa23f6d7"
+   "h": "4af6352d77713f022573781bd9183f16b833b1df1071f0fc37dba02dbf8d052b"
   },
   {
    "p": "_test-accounts/site/terms.html",
    "s": 11031,
-   "h": "34755bb8042fdb08a190bd5454865a1ac95b8fa54c2ed44e8fe89bd288f3e334"
+   "h": "45e08ef1dbcf53e0c261c6a24cacd7817655e4adeddbe9c80a18adbe6aba122f"
   },
   {
    "p": "_test-accounts/site/welcome/index.html",
    "s": 22225,
-   "h": "7d03dffc82189964ef7651f7ca7f663f353f8e451fea5442c87060a397a17b54"
+   "h": "4b4f8b5c030b456fdb3c640dcae8780ae3747c67367ae57a146be7e3f0797fc6"
   },
   {
    "p": "accessibility.html",
@@ -4534,162 +5934,162 @@
   {
    "p": "billing/cancel/index.html",
    "s": 3543,
-   "h": "02492d976221cd75061d6e02a0fdcc9a07ce760d981455c0d3c5b76e6ce8794d"
+   "h": "e2430ddf0ed9ae0ff8efef7fff74ac804d9fc6a4918f03644d1463298c5428b8"
   },
   {
    "p": "billing/success/index.html",
    "s": 4466,
-   "h": "e69c95bda26fdcb2b279c3910be3285151c00912da4b49b305ef07c5554c388a"
+   "h": "b92148a1a1466c3581688a65e10feba64107e4e1510fd713d69f2cbdd82bdcc6"
   },
   {
    "p": "classroom-tools/base-ten/index.html",
    "s": 6125,
-   "h": "c77b2eac7bdf4761df25b4e85b9ad100345881a73c5eecddf840fddda5980cda"
+   "h": "f4de7eb21e3462a00406698016cbbaeffd974bda2d490e9874637b2506e60d62"
   },
   {
    "p": "classroom-tools/dice/index.html",
    "s": 8352,
-   "h": "8ecb64dbfd5d3629faddd0247ba864c243e0d15f7a055720ac5d534ab9a04a91"
+   "h": "8e2d170f583aee30d8abaf9ebcab3c7f2cd76f2fe2986d9b7d9f9981dd9ac53c"
   },
   {
    "p": "classroom-tools/document/index.html",
    "s": 7764,
-   "h": "64b828077100cf0ca36f09db39dfd89ae71fde950771d585e55cea24e338b562"
+   "h": "440d83c223546524ed1a9300b18178acf2f6919f7aae5b86375b5666239cea92"
   },
   {
    "p": "classroom-tools/fractions/index.html",
    "s": 5627,
-   "h": "1459af73f7242c4db4fc22f442ca894434a28b9d85d74670844aab9584531ce6"
+   "h": "d19a5214558f58a526aa9209c2fc288bef3d057edb11fdb9fb7e6dd752d3e248"
   },
   {
    "p": "classroom-tools/group-maker/index.html",
    "s": 19171,
-   "h": "f70955395aea0c72df62fd22e4e930df6c8495772f43bd9cc283b1ae7844fa6a"
+   "h": "10db0f120f308766aa056dada669084a82e88c10a6fbb2fdb33aba1f71aa49eb"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
    "s": 4984,
-   "h": "ec074aa7b1a7f01a2642996e6b9a8ae2111800368d9872cbaba1fdf9d2aeeae5"
+   "h": "6eb12f317927601dbaae67373ebfef3775e6b637c118ca4a0cce43ed970e8964"
   },
   {
    "p": "classroom-tools/index.html",
    "s": 13017,
-   "h": "bc1e2acf55fa4f90bef5ca616755eb35ab191ad60380c27950a622ba6027ada9"
+   "h": "3167f049e074e4647400706637cbf5022e6e9c8862757af7884a8948793b1462"
   },
   {
    "p": "classroom-tools/manipulatives/index.html",
    "s": 11479,
-   "h": "3a9cdd93156df25e59ffc203363fd10b37d69b79cc2208b8796aaf924e3a7853"
+   "h": "229afe448ad6d22a521f720f2d4ffeb707b9bdc4838fdd7d1b141624e923e4d9"
   },
   {
    "p": "classroom-tools/number-line/index.html",
    "s": 7088,
-   "h": "78223788b02b820f5153e93cbda0504511dacef32ec7ed48ce83e4a25f21d995"
+   "h": "08609c415a20cdfcb3c21f740b2faa2c62fabcc1fd37c17a5cd897ec6cb656b0"
   },
   {
    "p": "classroom-tools/phonics/index.html",
    "s": 7385,
-   "h": "468a798c2147d21fd37928814f6ab490bab36c4fe368a3491ea17f9ba367b535"
+   "h": "e1ab756c514384d3b96324ede7e22b4f1927a6e0119abf40172776bd69faa7fb"
   },
   {
    "p": "classroom-tools/pie-chart/index.html",
    "s": 8447,
-   "h": "b8e1b60c0f3cf55974b680785ff418e9726a1060f9e5c2b362fc1f94266298ad"
+   "h": "460386e79f8dbdb5508a1e27674bbe5de4428ee2b8f62713105f06ea53138cb0"
   },
   {
    "p": "classroom-tools/scoreboard/index.html",
    "s": 6528,
-   "h": "89fe2ec02004626e2b33b8c4df5b907dd68a954caeb9e0f6868d6165731fff4d"
+   "h": "0ba7ade61a679fe234e181d2baae13400b84bd8cabdb17615be3ae934d94b635"
   },
   {
    "p": "classroom-tools/spinner/index.html",
    "s": 7605,
-   "h": "aa0a327022f778273981526838efddf270e1f562171f7843d058b5dc90a663cc"
+   "h": "1e36c297a9f71222c28e9394dbac952a057ac545de5af3ecfc80e822ecdec9fb"
   },
   {
    "p": "classroom-tools/ten-frame/index.html",
    "s": 5739,
-   "h": "ce8421b2f60a58345d41e2e3dfdf58919c60528a628b81cf89ae5e7f56af955d"
+   "h": "a2c71ced9a57e68d3e983c930a7e8932dd06f8ac532a1bfefc6eb8ce171835bd"
   },
   {
    "p": "classroom-tools/whiteboard/index.html",
    "s": 6434,
-   "h": "7adcf5f2f8f24d8416279fb96060f4ca2b8f7c46602d858e21907ff10cabe358"
+   "h": "a088de200feb6a550d0533188c7a7c196d087246a4a0e6e1febd4b04a06507e1"
   },
   {
    "p": "classroom-tools/xy-axis/index.html",
    "s": 6045,
-   "h": "8b1f11a03c851db24cfa730c609bdf8b97d27b503842350c0964d9ea09725d2b"
+   "h": "ceefdd14ccf1e99d70993c1ac8c62dadc95ab75066ebe9772b25ee46d18c4d88"
   },
   {
    "p": "contact.html",
    "s": 6978,
-   "h": "4ce52a63080e349072754b927b780dd6dec0f416cd0a1875630d13457d804e18"
+   "h": "d785d1f83ca93732e9be05609a87b9f94b8aa2d85a68618fc6d6a6cdbd2a8a84"
   },
   {
    "p": "countdown/index.html",
    "s": 8119,
-   "h": "366ed6dacd3e4d054f5f2b0ba1a8dff1eead4828b699094867edf8a9585713ac"
+   "h": "b83e014709ae005ecca0ce365c2df7b06096f190f5ae670c4a4bc52f01959cac"
   },
   {
    "p": "games/cactus-garden/index.html",
    "s": 9081,
-   "h": "895f68359ceb6fe83ea0fbb8b9ec434df52eda3cd2542c6665da50729ec76954"
+   "h": "870369b5c247c2769ded892cc483f48c878887a93d89d3c9fa566782fd5e88c1"
   },
   {
    "p": "games/clock-tower/index.html",
    "s": 8288,
-   "h": "9ceaf75897799816613670d3f9589ae668ce2bbaea72ac21448be7340146c54e"
+   "h": "e896d00bf9937e15d62a7797a045daff94de16545d4125e8c9c7c5ac5d26b92b"
   },
   {
    "p": "games/hangman/index.html",
    "s": 7368,
-   "h": "63b9eda06963a7359d46ab53d37b93ed8a4f62da5bbca69cb59e5cc51b0f06c8"
+   "h": "9ee7f839156736eaa478cf9e84bfc0bc18adb8db041c0ce70832e31fd83f043d"
   },
   {
    "p": "games/index.html",
    "s": 14674,
-   "h": "bbb2573843648247509b70d65f08e0de12504058bbca05c51d291d4e46f780d6"
+   "h": "0357f81b961f68295f7d97cc161e56422dcfa6753b15afc8fc96d46e98b14d5e"
   },
   {
    "p": "games/matching/index.html",
    "s": 9893,
-   "h": "2891df2dc7dc8e7b8b97b06200401ff876f50440094b75c7f532d8fa799b44cd"
+   "h": "e9ac0eec6ea0a66fea38d0dd9305cb75d4c877d2b59f7e9a5725d9f2a5cbdf7c"
   },
   {
    "p": "games/number-line-jump/index.html",
    "s": 8367,
-   "h": "7718c54bda80ae2a4c0b90d3f3b5823b542f9517b2db382814af1c4996bde9a4"
+   "h": "49cbbe9f72859c026eb8e4e1d4fed1bc436fd43af29f1826d3671eaccd7c3301"
   },
   {
    "p": "games/password/index.html",
    "s": 8259,
-   "h": "643d7496d6d5a0b762283a103f13bed637ce529a6e921ddef9e9bb7390e69900"
+   "h": "287a165439b9323de5619c8f530e1e8cf8d3fb15e6ca47a5639c700a6ccdcc2b"
   },
   {
    "p": "games/pizza-pick/index.html",
    "s": 9241,
-   "h": "5269927c8f21538a2bcd9bb7d1467c69028d693f314bc9f1a1ffe068568ec5a4"
+   "h": "f84c85d091b0142760a18c3018c4ae808dc7d76b393d2468af2ecaa66c8309c7"
   },
   {
    "p": "games/pizza-shop/index.html",
    "s": 8293,
-   "h": "2cd61322c9feef9cb4293a3edcdaa699238edc46781f478918ab9da953ef95dd"
+   "h": "2977f6d70fd9d9cb9e44515c00b5a44ef4e0ce835b0d451936ced694e6eaf48b"
   },
   {
    "p": "games/scramble/index.html",
    "s": 7447,
-   "h": "250a0bcb4967c4c038f697f45d6160f9e9b2280d2a1f2e50c71c5b852035f28a"
+   "h": "1a1197123910c7dfd4d629a292f5d049d94e5bc720dfae4d47618e6df4f05adc"
   },
   {
    "p": "games/tug-of-war/index.html",
    "s": 7767,
-   "h": "c33adfdfba61c4a894494c93c9bd62a6f24dcefcb6ab074008ca3481a3fa5591"
+   "h": "202f3f067bea68d909ef37804c68cac380b1525f423c1ad0c466a0919dcb1808"
   },
   {
    "p": "index.html",
    "s": 10002,
-   "h": "b5c1966d89d7d0fbf3a09c3249512380265c57ca7c66752a2ee60820b1b5a215"
+   "h": "215bf0d380859880ab4b65fba43966c169cdcf7616de696eceeaec564a2af23c"
   },
   {
    "p": "privacy.html",
@@ -4698,13 +6098,13 @@
   },
   {
    "p": "quiet-water/index.html",
-   "s": 5914,
-   "h": "f7d97fc0c1b94f061a03c436eaefc08d7664d25e91e0ccf8043fd8ac0d396ff5"
+   "s": 5953,
+   "h": "5872138257cd02b74355b4fd4e1c5441e669532d534e049758eaf6b4e7127ea5"
   },
   {
    "p": "settings/index.html",
    "s": 11208,
-   "h": "aad81716fd52fa1d5252ef1597e2c8fb489e4b03041b6c1440e80776f0d27230"
+   "h": "323dbb0b306756a78ca989d636e445ecef1630a7118d74d4df8f5b3dad1b8d27"
   },
   {
    "p": "student-privacy.html",
@@ -4719,37 +6119,37 @@
   {
    "p": "welcome/index.html",
    "s": 22177,
-   "h": "71ab1723066ae25b223b81c5c6d32aa58185131bea5e755f63517905020b8255"
+   "h": "11604562a45aa14abdb96c901aa516abbedcea8dc9b1a3315e49dd6f53d8b7b6"
   },
   {
    "p": "_test-accounts/site/quiet-water/sw.js",
-   "s": 4684,
-   "h": "3ef4e10d0eaac5724faa6dd13a9c4ac1529f30a71a12b2890d819d9bc9870f9a"
+   "s": 4792,
+   "h": "7210213c575152fd0eb28942ef1a7fc861eb1c819266a5a6b3297525bf03db67"
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 8904,
-   "h": "388bded35ed5e806c84363ff0a564ac44a61e9fd0c717988d12b86bb15f61a17"
+   "s": 9017,
+   "h": "367b7604ca71417d262a542b7b751acce00da0ef015087e8d547ce87ed11805e"
   },
   {
    "p": "quiet-water/sw.js",
-   "s": 4684,
-   "h": "3ef4e10d0eaac5724faa6dd13a9c4ac1529f30a71a12b2890d819d9bc9870f9a"
+   "s": 4792,
+   "h": "7210213c575152fd0eb28942ef1a7fc861eb1c819266a5a6b3297525bf03db67"
   },
   {
    "p": "sw.js",
-   "s": 8864,
-   "h": "7d987ae6eae1f22ba12441287f2fe1783a16ba46efe3e10a3b5e7fb24c0987ba"
+   "s": 8977,
+   "h": "5bc222c1074ace8e467df7139dd212ce027df6400dfc77214e1629267fad8cb0"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v152",
+ "site_version": "v153",
  "sw_cache": {
-  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v75",
-  "_test-accounts/site/sw.js": "ma-site-v153",
-  "quiet-water/sw.js": "quiet-water-site-v75",
-  "sw.js": "ma-site-v152"
+  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v76",
+  "_test-accounts/site/sw.js": "ma-site-v154",
+  "quiet-water/sw.js": "quiet-water-site-v76",
+  "sw.js": "ma-site-v153"
  },
- "smoke_marker": "cb-release:c0d3fd9d02b0c996029d425873a6ef43243e34b5:27",
- "index_nomarker_sha256": "83de31e40ea4b72eb4fb25637b9c1c20beea2311e162c4fa7af74e3a45e041a1"
+ "smoke_marker": "cb-release:16b75572143fbb01ebedac97d43394f1b60b1d1b:28",
+ "index_nomarker_sha256": "f58040e847ce64e6680f3fc4c869d74fe8c1116150959c34522263a9c76dda64"
 }
