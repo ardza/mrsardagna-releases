@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 39,
- "commit": "7c49e1e3e7d6174eaa2de0baacd83ef782256935",
+ "seq": 40,
+ "commit": "dc2631df115aa2177f00d48ced8a8be6f544eac8",
  "target": "launch",
- "version": "r39-2026-12-28",
- "created": "2026-12-28 17:20:58 PST",
- "bundle": "bundles/7c49e1e3e7d6174eaa2de0baacd83ef782256935-39.bin",
- "sha256": "91ed989f83b6de76275a9053f49b25268c58eb786fc3ea2ef050330fd98a23ab",
- "size": 25666466,
- "note": "Dec 28 2026 5:03 PM PT: Release 37 - Settings No district option, default when no district is saved; no switches changed",
+ "version": "r40-2026-12-28",
+ "created": "2026-12-28 17:31:38 PST",
+ "bundle": "bundles/dc2631df115aa2177f00d48ced8a8be6f544eac8-40.bin",
+ "sha256": "ad02bc5c331353271c773153b47a6ed1a1e16e34f84db039ac4445294826eb90",
+ "size": 25666593,
+ "note": "Dec 28 2026 5:04 PM PT: Release 38 - Settings Units Back to Units is a noticeable pill button with a left arrow; small fix deployed under Zach's Dec 27 rule; no switches changed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -443,8 +443,8 @@
   },
   {
    "p": "_test-accounts/site/css/settings-units.css",
-   "s": 5031,
-   "h": "a8fd57eb0b2079076861600e80758ec285dbea92b946487f95245d1d4635d257"
+   "s": 5244,
+   "h": "8a454f8d1aeb23f699bff6e1c7fb4d03e3b3fecb49eebdf5db0a1dd714894365"
   },
   {
    "p": "_test-accounts/site/css/shortcut-picker.css",
@@ -1023,8 +1023,8 @@
   },
   {
    "p": "_test-accounts/site/js/settings-units.js",
-   "s": 16675,
-   "h": "aba51df26d1e1d2118e8fc8cafac13a7cad5c01665db8e869ec7286f400e3720"
+   "s": 16691,
+   "h": "4ac4bacd58c148fe2d69f2e4e0eab8a1686f4862c7dabe2b4cd1a7cdbe35acf4"
   },
   {
    "p": "_test-accounts/site/js/site-banner.js",
@@ -3253,8 +3253,8 @@
   },
   {
    "p": "css/settings-units.css",
-   "s": 5031,
-   "h": "a8fd57eb0b2079076861600e80758ec285dbea92b946487f95245d1d4635d257"
+   "s": 5244,
+   "h": "8a454f8d1aeb23f699bff6e1c7fb4d03e3b3fecb49eebdf5db0a1dd714894365"
   },
   {
    "p": "css/shortcut-picker.css",
@@ -3848,8 +3848,8 @@
   },
   {
    "p": "js/settings-units.js",
-   "s": 16675,
-   "h": "aba51df26d1e1d2118e8fc8cafac13a7cad5c01665db8e869ec7286f400e3720"
+   "s": 16691,
+   "h": "4ac4bacd58c148fe2d69f2e4e0eab8a1686f4862c7dabe2b4cd1a7cdbe35acf4"
   },
   {
    "p": "js/site-banner.js",
@@ -5974,7 +5974,7 @@
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 12426,
-   "h": "e95b3f5bf8f4bfbd02f16fae9b8e58b1721d28fb9651e34ee8ae4dee20c4cece"
+   "h": "0ec9c1b7e9d95dabdaa6e9f890c6a17e8a33602334d09292bdc1479d186e52b6"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6159,7 +6159,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "e9a9286baefc72c30fd6de907afc0227d3ea8d407fe046bd0816180a8fef558b"
+   "h": "16fcb8ccfd1a65611ab8effb89b5743f72c4ad401c1c074f9d13d8862459d43c"
   },
   {
    "p": "privacy.html",
@@ -6174,7 +6174,7 @@
   {
    "p": "settings/index.html",
    "s": 12378,
-   "h": "c5003651300542bc746967849ce4f5d25b6f095f64e7dacb4ea5975d68c1486f"
+   "h": "6eec6cae39ef18923ba67e8050210487e1ba5f3baf2ef60b9772190ee0229acd"
   },
   {
    "p": "student-privacy.html",
@@ -6198,8 +6198,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 10519,
-   "h": "57bbe4081a0e373514a8ebed3667836d85d900384455123fe88d40ff9cbfafda"
+   "s": 10621,
+   "h": "8a8d3e0e7595ea346f8f97fe3c6340bc4747fcdbe359336cadf3b3f0bed5d983"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6208,18 +6208,18 @@
   },
   {
    "p": "sw.js",
-   "s": 10479,
-   "h": "ef49fc76b69da88e8d48f5723d264353a1091a7d94dbe0cecdc63ab1bd93b643"
+   "s": 10581,
+   "h": "02529603e81766e08f637ade1f7c2c3e7183c248900472c972c147db1f4cbb12"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v162",
+ "site_version": "v163",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v81",
-  "_test-accounts/site/sw.js": "ma-site-v163",
+  "_test-accounts/site/sw.js": "ma-site-v164",
   "quiet-water/sw.js": "quiet-water-site-v81",
-  "sw.js": "ma-site-v162"
+  "sw.js": "ma-site-v163"
  },
- "smoke_marker": "cb-release:7c49e1e3e7d6174eaa2de0baacd83ef782256935:39",
+ "smoke_marker": "cb-release:dc2631df115aa2177f00d48ced8a8be6f544eac8:40",
  "index_nomarker_sha256": "ddac97449c4b8a0193a521bea5d749df940b4bc205f207dd27d282e7c8b1b3f4"
 }
