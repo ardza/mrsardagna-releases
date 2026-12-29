@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 36,
- "commit": "338506c6fb8b5aebf1cee4150126b1114431c2fb",
+ "seq": 37,
+ "commit": "9268786ff6616d387f5401a01612e035142c0742",
  "target": "launch",
- "version": "r36-2026-12-28",
- "created": "2026-12-28 16:37:08 PST",
- "bundle": "bundles/338506c6fb8b5aebf1cee4150126b1114431c2fb-36.bin",
- "sha256": "7abeaaad609fd293d09d88e6b47cbf2763e3e4232aaaac951fb190e65a1d648b",
- "size": 25657115,
- "note": "Dec 28 2026 4:16 PM PT: Release 34 - BunchMaker No levels option (judge/bunchmaker-no-levels-1228), deployed under Zach's Dec 27 rule to deploy small fixes right away; no switches changed",
+ "version": "r37-2026-12-28",
+ "created": "2026-12-28 16:53:04 PST",
+ "bundle": "bundles/9268786ff6616d387f5401a01612e035142c0742-37.bin",
+ "sha256": "dd7ac8afa61dc093205a108c5bc91b14267b314fef3176c8d59602e097f26db5",
+ "size": 25664865,
+ "note": "Dec 28 2026 4:21 PM PT: Release 35 - Quiet Time constellation pictures (claude/constellation-pictures e3fde121), picture opacity lowered 25% per Zach; no switches changed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -2763,8 +2763,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/constellations.js",
-   "s": 42001,
-   "h": "a62a33b16f79699c338f5bc5311fa48af30cd380994e3d51abd216eb89f1099f"
+   "s": 53792,
+   "h": "e8a30fece113cc1283ab5d2f69fd14e43ce183a76ee15a961d283ee43befc4a3"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/custom-unit-look.js",
@@ -5588,8 +5588,8 @@
   },
   {
    "p": "quiet-water/js/constellations.js",
-   "s": 42001,
-   "h": "a62a33b16f79699c338f5bc5311fa48af30cd380994e3d51abd216eb89f1099f"
+   "s": 53792,
+   "h": "e8a30fece113cc1283ab5d2f69fd14e43ce183a76ee15a961d283ee43befc4a3"
   },
   {
    "p": "quiet-water/js/custom-unit-look.js",
@@ -5914,7 +5914,7 @@
   {
    "p": "_test-accounts/site/games/hangman/index.html",
    "s": 7416,
-   "h": "df32ce435b93cce4cf26ea77de502c3b389b25cbc75c474433486ffcd7bf5069"
+   "h": "d650df647ac857f49013057aba52dfca70321e147406ae50c6f1c0422fc71b25"
   },
   {
    "p": "_test-accounts/site/games/index.html",
@@ -5924,7 +5924,7 @@
   {
    "p": "_test-accounts/site/games/matching/index.html",
    "s": 9941,
-   "h": "cea8d2b8613a3928065b9b4ab23aa17a7cf8e6bfbf7c909ca4d397ab727d45cc"
+   "h": "8b08a6a826f42e35a002be0358465af7e10e2a61c53adb8071cbf651c51d5150"
   },
   {
    "p": "_test-accounts/site/games/number-line-jump/index.html",
@@ -5934,7 +5934,7 @@
   {
    "p": "_test-accounts/site/games/password/index.html",
    "s": 8307,
-   "h": "93e869ff5ff83f7012fe94e8f813427f5d9dad92b414ed90c9df74c743f50308"
+   "h": "f04828ce4fb1ff3843eb05a5269bbc9aad1e0fa05e952ef2877005c7c6a18e56"
   },
   {
    "p": "_test-accounts/site/games/pizza-pick/index.html",
@@ -5949,7 +5949,7 @@
   {
    "p": "_test-accounts/site/games/scramble/index.html",
    "s": 7495,
-   "h": "c9cab1dd6d421337a03ac55a2ce250a188d2ed635219b740e2fbefc87dfee3e3"
+   "h": "69fbc7e1ee6ca125e94d59d8aacb01e7e705db682537d3e3017ddc4a0fc068ea"
   },
   {
    "p": "_test-accounts/site/games/tug-of-war/index.html",
@@ -5969,12 +5969,12 @@
   {
    "p": "_test-accounts/site/quiet-water/index.html",
    "s": 6001,
-   "h": "80cdfb6e4cda0080ab553de0ffc09ad994532c15a96a4ce42124bdf758d41373"
+   "h": "10444d2c6e25de9563aea9ee042a67a85c042a7e020033c3e491c0e652eb836a"
   },
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 12367,
-   "h": "d412397e2c9b90c3ca896da4e9c32a7ac0c7cb26b40060ba3b1a6f8924d7f2ac"
+   "h": "25878880c71c8033a2965297a547c125678edf8c10d9bf3af8220b1dfe5b612f"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6114,7 +6114,7 @@
   {
    "p": "games/hangman/index.html",
    "s": 7368,
-   "h": "cd7922ee7ab31ab082c0248c9f8a81ce2937c678d2a545c7d0e88b430016d204"
+   "h": "babe3c4ab9f2dd87410d10e0ea449886e253570ba05f16fd0a99be3815275a9b"
   },
   {
    "p": "games/index.html",
@@ -6124,7 +6124,7 @@
   {
    "p": "games/matching/index.html",
    "s": 9893,
-   "h": "3abd9fde90ef75853d20e9370116660fa8827196a801a5cddc05e05929ffed75"
+   "h": "d5af2867d32ab06fb265d4452c18608dd5d617a740c0abefce082f6d004dc01c"
   },
   {
    "p": "games/number-line-jump/index.html",
@@ -6134,7 +6134,7 @@
   {
    "p": "games/password/index.html",
    "s": 8259,
-   "h": "6b3bd9bd57be1b342adcf0db9f44abdba97fff2fb97803cd676c264c5fb4ba36"
+   "h": "0c65ab4d721056dab724beac37820be8546df17804064d3686bbfa295cb9562b"
   },
   {
    "p": "games/pizza-pick/index.html",
@@ -6149,7 +6149,7 @@
   {
    "p": "games/scramble/index.html",
    "s": 7447,
-   "h": "c07b22af5f9908673f3663492fe298d52a94385f95e2c076c99e7aecfd2531db"
+   "h": "927a7cf637bd8249c320a534beb4727dd6fcb61bb1afe3d8bbc80c180485a848"
   },
   {
    "p": "games/tug-of-war/index.html",
@@ -6159,7 +6159,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "51c4c274046c4797fd4bce7f4c4ad6e446a4fc8f0e3fe8ccf7f070905fd9c8d7"
+   "h": "62d38b6c0673ea7a399fbc56415f2bd42dc56b7bcf66ef185f5b704015debafc"
   },
   {
    "p": "privacy.html",
@@ -6169,12 +6169,12 @@
   {
    "p": "quiet-water/index.html",
    "s": 5953,
-   "h": "30d73b4994b98d6df7fc6e8b41cd52dea0d6deeeec824a62abf725816e1fb687"
+   "h": "d93640c1ae1bc4c1d245b68d64a3308b210c17096b1e4b8a49c8244a54041fb6"
   },
   {
    "p": "settings/index.html",
    "s": 12319,
-   "h": "216c1a48394e17402c2d94c554ea7d1e65d561e25708ca05a82e5079c571dd3b"
+   "h": "8fd3ce0f076e97731a7934b416b75ba6013667f6c1d37dd9faece3bb461c3a5c"
   },
   {
    "p": "student-privacy.html",
@@ -6193,33 +6193,33 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/sw.js",
-   "s": 5080,
-   "h": "1948ace0dbc7f5f1fc79e14616f6551e278208812103f59e4d2faa08fc7db40a"
+   "s": 5185,
+   "h": "61e16795895c43ddcb308dc30a794aa41e9a565d268f074718e54dd5cdaa4f20"
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 10142,
-   "h": "8c05790b0a823ebe1f2c5127524e8134e4f0b558cf704f79ccd03ad99c33e51d"
+   "s": 10279,
+   "h": "f89663986ec6e95d84f06eab9f48519123d3a57dd3ef92163367d8c530f5f370"
   },
   {
    "p": "quiet-water/sw.js",
-   "s": 5080,
-   "h": "1948ace0dbc7f5f1fc79e14616f6551e278208812103f59e4d2faa08fc7db40a"
+   "s": 5185,
+   "h": "61e16795895c43ddcb308dc30a794aa41e9a565d268f074718e54dd5cdaa4f20"
   },
   {
    "p": "sw.js",
-   "s": 10102,
-   "h": "60fc54c01a6b7afa36dbdd5751f39e8d6f3cc8f7db11a15f62d9e8a530d7b3fe"
+   "s": 10239,
+   "h": "1930b94a69b34373f6ee0d76cbe90948c22a4c1ad56f5bcb2b84adcb3f8a360c"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v159",
+ "site_version": "v160",
  "sw_cache": {
-  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v79",
-  "_test-accounts/site/sw.js": "ma-site-v160",
-  "quiet-water/sw.js": "quiet-water-site-v79",
-  "sw.js": "ma-site-v159"
+  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v80",
+  "_test-accounts/site/sw.js": "ma-site-v161",
+  "quiet-water/sw.js": "quiet-water-site-v80",
+  "sw.js": "ma-site-v160"
  },
- "smoke_marker": "cb-release:338506c6fb8b5aebf1cee4150126b1114431c2fb:36",
+ "smoke_marker": "cb-release:9268786ff6616d387f5401a01612e035142c0742:37",
  "index_nomarker_sha256": "56532b5141b9d95446771572c56d201cb12bb26352c7bc11d97955287ccc5eb3"
 }
