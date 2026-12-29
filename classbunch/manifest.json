@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 47,
- "commit": "6a7c6a4e9294f71722a6428fd79d129f6aa48023",
+ "seq": 48,
+ "commit": "d2e80410af2995236b2ae1e88b85ece74aa5d232",
  "target": "launch",
- "version": "r47-2026-12-28",
- "created": "2026-12-28 20:55:24 PST",
- "bundle": "bundles/6a7c6a4e9294f71722a6428fd79d129f6aa48023-47.bin",
- "sha256": "002b412a6eae253325674701d0017cbfa769412125e10438fff482e9f81b77e0",
- "size": 25711795,
- "note": "Dice moved to the Tools page",
+ "version": "r48-2026-12-28",
+ "created": "2026-12-28 21:06:30 PST",
+ "bundle": "bundles/d2e80410af2995236b2ae1e88b85ece74aa5d232-48.bin",
+ "sha256": "89706e350b3f9d1163d7b9e7af08a446337bdc9266dfa00c0151aacc6330ec11",
+ "size": 25712080,
+ "note": "Settings: Help and extras section",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -913,8 +913,8 @@
   },
   {
    "p": "_test-accounts/site/js/howto-list.js",
-   "s": 2504,
-   "h": "4620506de60d7571211d1a11b533bb13ff860b9896602f51f3e796d35475131d"
+   "s": 2972,
+   "h": "822ec8583146a428dd0b9460a4dfb75755c7c3f254871c24195ac973aceda613"
   },
   {
    "p": "_test-accounts/site/js/howto.js",
@@ -1023,8 +1023,8 @@
   },
   {
    "p": "_test-accounts/site/js/settings-panes.js",
-   "s": 17687,
-   "h": "48500786e19c502994ea1f3835fbcc6e561814f9608637a438d90835ebc20742"
+   "s": 17692,
+   "h": "78cd0f0b8312a72d42ca9afe9dcb47553966ef9bf4cbaf12d30eea0fd4cdb2fe"
   },
   {
    "p": "_test-accounts/site/js/settings-units.js",
@@ -3738,8 +3738,8 @@
   },
   {
    "p": "js/howto-list.js",
-   "s": 2504,
-   "h": "4620506de60d7571211d1a11b533bb13ff860b9896602f51f3e796d35475131d"
+   "s": 2972,
+   "h": "822ec8583146a428dd0b9460a4dfb75755c7c3f254871c24195ac973aceda613"
   },
   {
    "p": "js/howto.js",
@@ -3848,8 +3848,8 @@
   },
   {
    "p": "js/settings-panes.js",
-   "s": 17687,
-   "h": "48500786e19c502994ea1f3835fbcc6e561814f9608637a438d90835ebc20742"
+   "s": 17692,
+   "h": "78cd0f0b8312a72d42ca9afe9dcb47553966ef9bf4cbaf12d30eea0fd4cdb2fe"
   },
   {
    "p": "js/settings-units.js",
@@ -5839,7 +5839,7 @@
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
    "s": 19735,
-   "h": "64b7b611ee429c8c35ee1f915bf692610df8f73c6c3dab193dacd2c5f3ba4d52"
+   "h": "d771e2d8c23bd48c34167b113bf41611fa72eee375d166e908536c321c2f01a6"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
@@ -5979,7 +5979,7 @@
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 12558,
-   "h": "df4e087a7666069d60faff8688c3820fde1f3bd10ec8616c8483ddaabc43189c"
+   "h": "0e8d13bcd104021ef212ebc7a7126962db693c6d23d4c19f2cbf8616a9f8a760"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6039,7 +6039,7 @@
   {
    "p": "classroom-tools/group-maker/index.html",
    "s": 19687,
-   "h": "b721207619e8b3eb9abde788f0f3ce51da63e9a7f7020f8b21c8c02ea1bccf99"
+   "h": "e761923c695393b7dc2a5c74dec90db9a36983a357f17bab335648c6cf95ade8"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
@@ -6164,7 +6164,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "ad3903f8e27dd051bf81e46399ea463b8fdca741477b7957c9f8c75a92a92b2a"
+   "h": "c8bd264e6b016bb3662f08a774d547138fd8d81a55e2cdcf1505b1d81f105c4e"
   },
   {
    "p": "privacy.html",
@@ -6179,7 +6179,7 @@
   {
    "p": "settings/index.html",
    "s": 12510,
-   "h": "9278d6f0aa3fc7468c0388fd467c2493033ce490155a238da4f8c3551ac497c2"
+   "h": "a9a90ac46f3a143212f1d34a26974770c8adfe35f6e4f5acc024e9734a0191c2"
   },
   {
    "p": "student-privacy.html",
@@ -6203,8 +6203,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 11607,
-   "h": "56bdb1744a1c45f4a3318814fe7190ebbc988da498fb539bac512590ee69cfba"
+   "s": 11672,
+   "h": "03d5f0bc4b613c7616b4a7d92d5f6fe3f1ad74530507d410f5e0168c80a19b60"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6213,18 +6213,18 @@
   },
   {
    "p": "sw.js",
-   "s": 11567,
-   "h": "ae83cc4aa083ba369fe6d8e3ba884974483e4c16bdb7a2f1a8ef962bedbc9f5b"
+   "s": 11632,
+   "h": "e302129ce976cc4e84bbc4618ad6c3ebfff296934b8fca6a79a8d4cb22a421c7"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v170",
+ "site_version": "v171",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v84",
-  "_test-accounts/site/sw.js": "ma-site-v171",
+  "_test-accounts/site/sw.js": "ma-site-v172",
   "quiet-water/sw.js": "quiet-water-site-v84",
-  "sw.js": "ma-site-v170"
+  "sw.js": "ma-site-v171"
  },
- "smoke_marker": "cb-release:6a7c6a4e9294f71722a6428fd79d129f6aa48023:47",
+ "smoke_marker": "cb-release:d2e80410af2995236b2ae1e88b85ece74aa5d232:48",
  "index_nomarker_sha256": "78fe0616e57a794b4ebc7708a5f9b21977875df5107fc6518af62d2a4eee48a6"
 }
