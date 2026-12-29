@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 35,
- "commit": "11d9391cf7d144fbc8939e06db7f2f2acca416d9",
+ "seq": 36,
+ "commit": "338506c6fb8b5aebf1cee4150126b1114431c2fb",
  "target": "launch",
- "version": "r35-2026-12-28",
- "created": "2026-12-28 16:25:42 PST",
- "bundle": "bundles/11d9391cf7d144fbc8939e06db7f2f2acca416d9-35.bin",
- "sha256": "1f4204a3f810b26647e8b60dde8dd5c303821d5c1f76b566705fd6fa7524e3f2",
- "size": 25656245,
- "note": "Dec 28 4:05 PM PT: Release 33 Getting started tour in Settings > Tips and tricks, no console toggle (Zach approved). Supersedes r34, which was built from the stale local main ref b44062a by mistake",
+ "version": "r36-2026-12-28",
+ "created": "2026-12-28 16:37:08 PST",
+ "bundle": "bundles/338506c6fb8b5aebf1cee4150126b1114431c2fb-36.bin",
+ "sha256": "7abeaaad609fd293d09d88e6b47cbf2763e3e4232aaaac951fb190e65a1d648b",
+ "size": 25657115,
+ "note": "Dec 28 2026 4:16 PM PT: Release 34 - BunchMaker No levels option (judge/bunchmaker-no-levels-1228), deployed under Zach's Dec 27 rule to deploy small fixes right away; no switches changed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -283,8 +283,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker-core.js",
-   "s": 42579,
-   "h": "5b5077c14c4ff453bf1c3ddedc1acbef59b5a1b3c7df62d909bcdf935f7553b8"
+   "s": 42858,
+   "h": "77b04f1f761053537383bdb007065aef7d56400b5401069259ade4d4001f215e"
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker-stations.js",
@@ -298,8 +298,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/group-maker.js",
-   "s": 87309,
-   "h": "16ba568d5f28029ee92079c2c23041c14122c22c968d2300a07d2060275c68e6"
+   "s": 87940,
+   "h": "d5b776dc3045808055c941093950de94224c21b4e4198220c87a14aa12b87ee0"
   },
   {
    "p": "_test-accounts/site/classroom-tools/phonics/phonics.css",
@@ -3093,8 +3093,8 @@
   },
   {
    "p": "classroom-tools/group-maker/group-maker-core.js",
-   "s": 42579,
-   "h": "5b5077c14c4ff453bf1c3ddedc1acbef59b5a1b3c7df62d909bcdf935f7553b8"
+   "s": 42858,
+   "h": "77b04f1f761053537383bdb007065aef7d56400b5401069259ade4d4001f215e"
   },
   {
    "p": "classroom-tools/group-maker/group-maker-stations.js",
@@ -3108,8 +3108,8 @@
   },
   {
    "p": "classroom-tools/group-maker/group-maker.js",
-   "s": 87309,
-   "h": "16ba568d5f28029ee92079c2c23041c14122c22c968d2300a07d2060275c68e6"
+   "s": 87940,
+   "h": "d5b776dc3045808055c941093950de94224c21b4e4198220c87a14aa12b87ee0"
   },
   {
    "p": "classroom-tools/phonics/phonics.css",
@@ -5833,8 +5833,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
-   "s": 19219,
-   "h": "b79d43051ca1b3cc8b5f13dcb6e7c0460fba8bb7db5e9013660367d39fae8659"
+   "s": 19374,
+   "h": "55559006a0d53762b0fe9b821792ed305cb8241cdcec7ca6355b364c5d22c9de"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
@@ -5974,7 +5974,7 @@
   {
    "p": "_test-accounts/site/settings/index.html",
    "s": 12367,
-   "h": "43439fd43932809affcfaf1e2ffb081ca3feeac01862c8bcf4068e03bb8ad741"
+   "h": "d412397e2c9b90c3ca896da4e9c32a7ac0c7cb26b40060ba3b1a6f8924d7f2ac"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6033,8 +6033,8 @@
   },
   {
    "p": "classroom-tools/group-maker/index.html",
-   "s": 19171,
-   "h": "60ca3c8cd76c961fdb256027c3c14c7f923758234cebe3f543dfdc45ca3bf3d7"
+   "s": 19326,
+   "h": "ff9ff45e1db218bf128e386814aa6602ae015076708c2268dbcf233c94fea08e"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
@@ -6159,7 +6159,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "2820dc42118ca948aebad71a4375688ec7575503ae78dce31a7561019a79b3e8"
+   "h": "51c4c274046c4797fd4bce7f4c4ad6e446a4fc8f0e3fe8ccf7f070905fd9c8d7"
   },
   {
    "p": "privacy.html",
@@ -6174,7 +6174,7 @@
   {
    "p": "settings/index.html",
    "s": 12319,
-   "h": "61d77298d6298afa85309fdf119bb2f8a3afb7d2f976c397159b2f760e100d61"
+   "h": "216c1a48394e17402c2d94c554ea7d1e65d561e25708ca05a82e5079c571dd3b"
   },
   {
    "p": "student-privacy.html",
@@ -6198,8 +6198,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 10024,
-   "h": "1beb8d62826d588df07f06fe664dffc018fad4c87c99c0d517978dc997adff32"
+   "s": 10142,
+   "h": "8c05790b0a823ebe1f2c5127524e8134e4f0b558cf704f79ccd03ad99c33e51d"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6208,18 +6208,18 @@
   },
   {
    "p": "sw.js",
-   "s": 9984,
-   "h": "ec1df2e681f5ed4f703af552c0801cb5ec4b61a8845e9f0fd46a9dd3a2bac3ed"
+   "s": 10102,
+   "h": "60fc54c01a6b7afa36dbdd5751f39e8d6f3cc8f7db11a15f62d9e8a530d7b3fe"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v158",
+ "site_version": "v159",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v79",
-  "_test-accounts/site/sw.js": "ma-site-v159",
+  "_test-accounts/site/sw.js": "ma-site-v160",
   "quiet-water/sw.js": "quiet-water-site-v79",
-  "sw.js": "ma-site-v158"
+  "sw.js": "ma-site-v159"
  },
- "smoke_marker": "cb-release:11d9391cf7d144fbc8939e06db7f2f2acca416d9:35",
+ "smoke_marker": "cb-release:338506c6fb8b5aebf1cee4150126b1114431c2fb:36",
  "index_nomarker_sha256": "56532b5141b9d95446771572c56d201cb12bb26352c7bc11d97955287ccc5eb3"
 }
