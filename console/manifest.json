@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "console",
- "seq": 1,
- "commit": "fa2973ccebae98d02226f01264719011b4d593b0",
+ "seq": 2,
+ "commit": "834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a",
  "target": "launch",
- "version": "c1-2026-12-28",
- "created": "2026-12-28 21:00:58 PST",
- "bundle": "bundles/fa2973ccebae98d02226f01264719011b4d593b0-1.bin",
- "sha256": "c144b266dd7b6eeb90793d3028604f281f82baebc639b46fbe603ad8fc5b2bfa",
- "size": 156149,
- "note": "First console release, Zach okayed: membership emails console-api patch, dash-shortcuts catalog line, pre-launch trials console changes",
+ "version": "c2-2026-12-28",
+ "created": "2026-12-28 21:10:17 PST",
+ "bundle": "bundles/834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a-2.bin",
+ "sha256": "26ef02c1a05cc5e3c5eace19eac6473673c61e7694d0bea4446f237143bb0d8b",
+ "size": 161002,
+ "note": "Console release c2, Zach okayed: membership emails console-api patch, dash-shortcuts catalog line, pre-launch trials console changes; live console API door files kept",
  "files": [
   {
    "p": "_console-patches/10-membership-emails.json",
@@ -53,13 +53,13 @@
   },
   {
    "p": "api/deploy.php",
-   "s": 4157,
-   "h": "d5a93d03dd5b8b6836126aa7f7aaf3ef2814606b611c3e26effe478ab3881858"
+   "s": 17334,
+   "h": "feffa9f23a9a2a48426cefa57c5343771c3638a71d94fcd817a1be4d9a4e6915"
   },
   {
    "p": "api/index.php",
-   "s": 1284,
-   "h": "1d37c478fb0a34aa1fac46cda10cb2fe17fa089f022de536abdab02cb59c5b74"
+   "s": 795,
+   "h": "09aa1770c089c07d6f8d6610fda770a86873a51f252a5c737a58668887d51e23"
   },
   {
    "p": "auth.js",
@@ -174,7 +174,7 @@
   {
    "p": "index.html",
    "s": 42073,
-   "h": "8a7a1818db04025375c515ed10b959a799f17dbb29541ba2a371e78719dee4c5"
+   "h": "7b3096b5439f7de138b8dd958f819ed9084a699376dee8ffcbe583d674b5ecc8"
   },
   {
    "p": "signin.html",
@@ -182,5 +182,5 @@
    "h": "a1edb740009baf15d2a2b672e52ad600bdc1caad0a2a346fb651568d27a091a3"
   }
  ],
- "smoke_marker": "cb-release:fa2973ccebae98d02226f01264719011b4d593b0:1"
+ "smoke_marker": "cb-release:834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a:2"
 }
