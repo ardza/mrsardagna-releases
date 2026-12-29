@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 46,
- "commit": "44784d55cff86a2cba8a498cbfcd455c418423c3",
+ "seq": 47,
+ "commit": "6a7c6a4e9294f71722a6428fd79d129f6aa48023",
  "target": "launch",
- "version": "r46-2026-12-28",
- "created": "2026-12-28 20:44:38 PST",
- "bundle": "bundles/44784d55cff86a2cba8a498cbfcd455c418423c3-46.bin",
- "sha256": "22e6d584135ea6825e1ff4957ab3b83371714466f7c05672111c03f2d11aecad",
- "size": 25711747,
- "note": "Dec 28 2026 8:00 PM PT: Zach okayed own custom units locked without Premium, free Premium trials end for good when Premium sales open (terms and privacy updated), and the Class Points new look",
+ "version": "r47-2026-12-28",
+ "created": "2026-12-28 20:55:24 PST",
+ "bundle": "bundles/6a7c6a4e9294f71722a6428fd79d129f6aa48023-47.bin",
+ "sha256": "002b412a6eae253325674701d0017cbfa769412125e10438fff482e9f81b77e0",
+ "size": 25711795,
+ "note": "Dice moved to the Tools page",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -5823,8 +5823,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/dice/index.html",
-   "s": 8400,
-   "h": "3097c41c61682748d62de0e1f4fd7f5facd4767c94057b80155cd9aaa6052fbc"
+   "s": 8374,
+   "h": "25ae413813311ce1c86eab616d83dd025647df0a335f87ac9c3bdf4319f860e8"
   },
   {
    "p": "_test-accounts/site/classroom-tools/document/index.html",
@@ -5848,13 +5848,13 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/index.html",
-   "s": 14552,
-   "h": "5b821f1275238dd18e7ef7ad28eeeb0ef57099fb1da7566eed4f3471439224ac"
+   "s": 15602,
+   "h": "c460fe6afaaf0cfd517710b64ca3c1f3a6108a53b98cea68e6f06cfb753fd440"
   },
   {
    "p": "_test-accounts/site/classroom-tools/manipulatives/index.html",
-   "s": 11527,
-   "h": "d01b0188e3dc1f1496b5e5d634d4952215176e3ce7d14949331406245038f66d"
+   "s": 10474,
+   "h": "ba25ce9b95e98fe0f3b3a73c83986b7cda41f2abd3be4db377b17b7078ad7d3f"
   },
   {
    "p": "_test-accounts/site/classroom-tools/number-line/index.html",
@@ -6023,8 +6023,8 @@
   },
   {
    "p": "classroom-tools/dice/index.html",
-   "s": 8352,
-   "h": "3c185d8611154d4917ad32383f979674a2e237a12ff3f11b5fcbc389d922e81a"
+   "s": 8326,
+   "h": "8563becff2a0fd0de66d4a8e9f904ede4227eecb3c888668e161bbfd8e8203be"
   },
   {
    "p": "classroom-tools/document/index.html",
@@ -6048,13 +6048,13 @@
   },
   {
    "p": "classroom-tools/index.html",
-   "s": 14504,
-   "h": "44d85fecf5c56caff122613c76ccac5aa01fbf217ba68f660e35ce6310a59809"
+   "s": 15554,
+   "h": "31d90b0cc0581b53aee235fda718ec421ad03144f47e80532adef8b6aa3ab019"
   },
   {
    "p": "classroom-tools/manipulatives/index.html",
-   "s": 11479,
-   "h": "007f2faab0871658dccef5fd788e71d4748407f7114b75774468267465b00ce8"
+   "s": 10426,
+   "h": "99de8f5cfa807024d561a0c4049bb1b8539981bafcd0a9078a39fba5868d9db6"
   },
   {
    "p": "classroom-tools/number-line/index.html",
@@ -6164,7 +6164,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "4cb4f782859248fbda02e59403a77e88ac7fa5922e67850efd4a19ca96316136"
+   "h": "ad3903f8e27dd051bf81e46399ea463b8fdca741477b7957c9f8c75a92a92b2a"
   },
   {
    "p": "privacy.html",
@@ -6203,8 +6203,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 11546,
-   "h": "36ad0c2ca809c4ceb1b515793007711ee8b539fb962b52dc8954971a254bc06c"
+   "s": 11607,
+   "h": "56bdb1744a1c45f4a3318814fe7190ebbc988da498fb539bac512590ee69cfba"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6213,18 +6213,18 @@
   },
   {
    "p": "sw.js",
-   "s": 11506,
-   "h": "a0d67147378cd1650e6122d2089e602c1539c24a75637f6ed74ae21efcb2d780"
+   "s": 11567,
+   "h": "ae83cc4aa083ba369fe6d8e3ba884974483e4c16bdb7a2f1a8ef962bedbc9f5b"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v169",
+ "site_version": "v170",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v84",
-  "_test-accounts/site/sw.js": "ma-site-v170",
+  "_test-accounts/site/sw.js": "ma-site-v171",
   "quiet-water/sw.js": "quiet-water-site-v84",
-  "sw.js": "ma-site-v169"
+  "sw.js": "ma-site-v170"
  },
- "smoke_marker": "cb-release:44784d55cff86a2cba8a498cbfcd455c418423c3:46",
+ "smoke_marker": "cb-release:6a7c6a4e9294f71722a6428fd79d129f6aa48023:47",
  "index_nomarker_sha256": "78fe0616e57a794b4ebc7708a5f9b21977875df5107fc6518af62d2a4eee48a6"
 }
