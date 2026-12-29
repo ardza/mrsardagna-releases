@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 42,
- "commit": "3df2552e6b835aade5274913fb11c830ed231656",
+ "seq": 43,
+ "commit": "dfdf8d52301d53b79b179e9c04b52a5405ad16e7",
  "target": "launch",
- "version": "r42-2026-12-28",
- "created": "2026-12-28 18:29:20 PST",
- "bundle": "bundles/3df2552e6b835aade5274913fb11c830ed231656-42.bin",
- "sha256": "3571763f0ee124e1fc6feb808ad999228c672e9395ed5d84f40a4a5a816d7be7",
- "size": 25666794,
- "note": "Dec 28 2026 PT: Add Settings to Quiet Time menu and remove Lava Lamp theme Heat slider (fixed at 90); small fixes deployed under Zach decision rules; no switches changed",
+ "version": "r43-2026-12-28",
+ "created": "2026-12-28 18:50:08 PST",
+ "bundle": "bundles/dfdf8d52301d53b79b179e9c04b52a5405ad16e7-43.bin",
+ "sha256": "26f415687b21dd3ae14d0e50b9e9c5adb2b0a0fedef64f667e74f3a5c0e72c7f",
+ "size": 25672121,
+ "note": "Dec 28 2026 6:41 PM PT: automatic membership emails for Premium and trials; no switches changed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -48,8 +48,8 @@
   },
   {
    "p": "_test-accounts/api/admin.php",
-   "s": 44565,
-   "h": "0f0c3ea412d2e15fcc78f7976ba3e57bea6315717ded777e7021319cc0e29627"
+   "s": 44900,
+   "h": "7f4f5603ce6a62408cf405b6c99c4e46d98cbffb459caec78237cd019a1c99df"
   },
   {
    "p": "_test-accounts/api/banner.php",
@@ -58,8 +58,8 @@
   },
   {
    "p": "_test-accounts/api/billing.php",
-   "s": 40557,
-   "h": "d02d556a0dcf144ba90c77ba4af4a9ffb148a94b575109e43e36f81c101689b2"
+   "s": 40840,
+   "h": "a23b708c09bc5d1a1b6f73b21deeed460d9ecb00d9a2eccef6e538fb356ee2ed"
   },
   {
    "p": "_test-accounts/api/bugs.php",
@@ -73,8 +73,8 @@
   },
   {
    "p": "_test-accounts/api/delete.php",
-   "s": 11180,
-   "h": "c2687374e3bc42a89533e03d75410cfb9efa70f93de9b2ad82e900a2ad0ea5a6"
+   "s": 11295,
+   "h": "d6cad3b31b744eae5191c81d8d12cdb76e058377250b0002bada8c68f73366dc"
   },
   {
    "p": "_test-accounts/api/districts.php",
@@ -98,13 +98,18 @@
   },
   {
    "p": "_test-accounts/api/index.php",
-   "s": 58773,
-   "h": "6a56c3885980ca5954d223c273ea848941a9ee82ac64bb423b05e05a2c511c9f"
+   "s": 59602,
+   "h": "68a37e78464ebea28f7498cd64ca77c19c9007737329a1b56b0cab84cfbefb0d"
   },
   {
    "p": "_test-accounts/api/lib.php",
-   "s": 39500,
-   "h": "fd81a06195837614a2ad2dc129a7e5132e4803cd3d092b51d3a8fb4e32a96d51"
+   "s": 39803,
+   "h": "107d128875c516d545d81b57bcec4235b1be20f560f419e711d9132d2bda78f3"
+  },
+  {
+   "p": "_test-accounts/api/membership-emails.php",
+   "s": 14607,
+   "h": "b0a11aa2d4d143d8dc091483c241dccff92070d834212e42885d47f3c4050818"
   },
   {
    "p": "_test-accounts/api/mfa.php",
@@ -133,8 +138,8 @@
   },
   {
    "p": "_test-accounts/api/trials.php",
-   "s": 25805,
-   "h": "f82b7ed2e2eea1d773580395c6db6ba8d9e34ef2509255e469ac97a8e7059c8a"
+   "s": 26590,
+   "h": "224ef53c077ef72b815fc0aaaf6f818b1388e190bcdb5a76bb981ac6bf257cc0"
   },
   {
    "p": "_test-accounts/api/wblive.php",
@@ -6159,7 +6164,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "2e1c1b16ef7fba0e44341d47d7699b9964bb7f480eae16b67814ee20e5e84c66"
+   "h": "f07655075942a1f392551fc2a2a5aea970157d5f5382d02a3e2c7064c1fd59ca"
   },
   {
    "p": "privacy.html",
@@ -6198,8 +6203,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 10978,
-   "h": "774de6b227dc27af8cac89c2730b3a5bcb864e0888b4480547be600179d26c56"
+   "s": 11066,
+   "h": "aafc139989f8f02692b5cf59da7b4e95b19a01eea5615ce2b2ba71a2d14dae23"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6208,18 +6213,18 @@
   },
   {
    "p": "sw.js",
-   "s": 10938,
-   "h": "aad8cb03c64c5ea1d8f6b7bccd0d5571c51e69d98251bd02c30792fb7b569a50"
+   "s": 11026,
+   "h": "09a6ea054302f300e44e6b7789e344a585d471b745744ea13509e15f3b064f77"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v165",
+ "site_version": "v166",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v82",
-  "_test-accounts/site/sw.js": "ma-site-v166",
+  "_test-accounts/site/sw.js": "ma-site-v167",
   "quiet-water/sw.js": "quiet-water-site-v82",
-  "sw.js": "ma-site-v165"
+  "sw.js": "ma-site-v166"
  },
- "smoke_marker": "cb-release:3df2552e6b835aade5274913fb11c830ed231656:42",
+ "smoke_marker": "cb-release:dfdf8d52301d53b79b179e9c04b52a5405ad16e7:43",
  "index_nomarker_sha256": "b289ed3abf605dfede3d3c4fe4fd72af148b73fc706b78cbcfb97cad08dddde3"
 }
