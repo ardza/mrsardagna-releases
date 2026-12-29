@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 44,
- "commit": "418d3861c6eec2503e68917b9c25e81efec41ba3",
+ "seq": 45,
+ "commit": "59eb04e9c994a8acfd4bf6494690e891529e190d",
  "target": "launch",
- "version": "r44-2026-12-28",
- "created": "2026-12-28 19:05:55 PST",
- "bundle": "bundles/418d3861c6eec2503e68917b9c25e81efec41ba3-44.bin",
- "sha256": "36869cea46518d0fa3af640bba2df73df71a891bc21e70b20867f967e4f650d7",
- "size": 25673981,
- "note": "Dec 28 2026 6:41 PM PT: dashboard shortcut tiles, Quiet Time and My pages link widgets hidden behind new dash-shortcuts switch, starts Off and Free; no existing switches changed",
+ "version": "r45-2026-12-28",
+ "created": "2026-12-28 19:22:51 PST",
+ "bundle": "bundles/59eb04e9c994a8acfd4bf6494690e891529e190d-45.bin",
+ "sha256": "930c98942e353966b5feaae69cd7f7c8f9a00107e55c46214d4829073183f7a6",
+ "size": 25688534,
+ "note": "BunchMaker and Whiteboard tours, Tips buttons",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -348,8 +348,8 @@
   },
   {
    "p": "_test-accounts/site/css/first-login-guide.css",
-   "s": 3096,
-   "h": "fc35ca31039ee57584407fac0d1abfad833e85e0d47c3947aca31e66162113ce"
+   "s": 7136,
+   "h": "022fd072ad74bf0ba26a9f7f26a4858e171c7139b7e7f1657f19ab37b23a02f2"
   },
   {
    "p": "_test-accounts/site/css/game-cactus-garden.css",
@@ -393,8 +393,8 @@
   },
   {
    "p": "_test-accounts/site/css/howto.css",
-   "s": 4783,
-   "h": "8ec21b99baa27e829394a1e4236590b43ae1a2e5006a9d6ecc31e3649f0fd6b1"
+   "s": 4834,
+   "h": "68e72eebb071a294972cbc27999485e401e7c29e7346fb790a2f1204efe97d59"
   },
   {
    "p": "_test-accounts/site/css/install-app.css",
@@ -833,8 +833,8 @@
   },
   {
    "p": "_test-accounts/site/js/first-login-guide.js",
-   "s": 16024,
-   "h": "6b019b0dcd9585cdc2cc4189faa3818f86a5cf81dbb72ccb2b88b3d32c161cec"
+   "s": 34816,
+   "h": "988981740ecfc012d0b297cb78e4c2038530f70038415d2d88541be0421495da"
   },
   {
    "p": "_test-accounts/site/js/game-cactus-garden.js",
@@ -913,8 +913,8 @@
   },
   {
    "p": "_test-accounts/site/js/howto-list.js",
-   "s": 2330,
-   "h": "2247b004f04dea9e4c724e46461a4515b6cfaab79e9c74e4117145f095979b64"
+   "s": 2504,
+   "h": "4620506de60d7571211d1a11b533bb13ff860b9896602f51f3e796d35475131d"
   },
   {
    "p": "_test-accounts/site/js/howto.js",
@@ -1113,8 +1113,8 @@
   },
   {
    "p": "_test-accounts/site/js/tool-whiteboard.js",
-   "s": 75205,
-   "h": "1bccc013ed3453b5f5bafc5a98e1dec127fb40a7b4198b9ae40457c22cd6ff89"
+   "s": 75946,
+   "h": "c6fcc0122c3020d196086441c04686f0ec1ee89460f4271e9c8537204c2d8354"
   },
   {
    "p": "_test-accounts/site/js/tool-xy-axis.js",
@@ -3158,8 +3158,8 @@
   },
   {
    "p": "css/first-login-guide.css",
-   "s": 3096,
-   "h": "fc35ca31039ee57584407fac0d1abfad833e85e0d47c3947aca31e66162113ce"
+   "s": 7136,
+   "h": "022fd072ad74bf0ba26a9f7f26a4858e171c7139b7e7f1657f19ab37b23a02f2"
   },
   {
    "p": "css/game-cactus-garden.css",
@@ -3203,8 +3203,8 @@
   },
   {
    "p": "css/howto.css",
-   "s": 4783,
-   "h": "8ec21b99baa27e829394a1e4236590b43ae1a2e5006a9d6ecc31e3649f0fd6b1"
+   "s": 4834,
+   "h": "68e72eebb071a294972cbc27999485e401e7c29e7346fb790a2f1204efe97d59"
   },
   {
    "p": "css/install-app.css",
@@ -3658,8 +3658,8 @@
   },
   {
    "p": "js/first-login-guide.js",
-   "s": 16024,
-   "h": "6b019b0dcd9585cdc2cc4189faa3818f86a5cf81dbb72ccb2b88b3d32c161cec"
+   "s": 34816,
+   "h": "988981740ecfc012d0b297cb78e4c2038530f70038415d2d88541be0421495da"
   },
   {
    "p": "js/game-cactus-garden.js",
@@ -3738,8 +3738,8 @@
   },
   {
    "p": "js/howto-list.js",
-   "s": 2330,
-   "h": "2247b004f04dea9e4c724e46461a4515b6cfaab79e9c74e4117145f095979b64"
+   "s": 2504,
+   "h": "4620506de60d7571211d1a11b533bb13ff860b9896602f51f3e796d35475131d"
   },
   {
    "p": "js/howto.js",
@@ -3938,8 +3938,8 @@
   },
   {
    "p": "js/tool-whiteboard.js",
-   "s": 75205,
-   "h": "1bccc013ed3453b5f5bafc5a98e1dec127fb40a7b4198b9ae40457c22cd6ff89"
+   "s": 75946,
+   "h": "c6fcc0122c3020d196086441c04686f0ec1ee89460f4271e9c8537204c2d8354"
   },
   {
    "p": "js/tool-xy-axis.js",
@@ -5838,8 +5838,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/group-maker/index.html",
-   "s": 19374,
-   "h": "462207e07f6ff22ff30d22bebc9f2667d9b4f25280f3b849d85a821fe2da2bdb"
+   "s": 19735,
+   "h": "ff4a42188386b6fa7ccd99c47543834f347bc85c4985f2b090dd21f06f0f8fca"
   },
   {
    "p": "_test-accounts/site/classroom-tools/hundred-chart/index.html",
@@ -5888,8 +5888,8 @@
   },
   {
    "p": "_test-accounts/site/classroom-tools/whiteboard/index.html",
-   "s": 6482,
-   "h": "eadecfcc345559abf56f00a673ccd1940afa08e8379700d2f39d1c0eee9b6515"
+   "s": 6911,
+   "h": "bef06cd2e0a607262fc9e24f2fbede06b2098a07cd77572269e22c4b1e2f20a4"
   },
   {
    "p": "_test-accounts/site/classroom-tools/xy-axis/index.html",
@@ -5964,7 +5964,7 @@
   {
    "p": "_test-accounts/site/index.html",
    "s": 10643,
-   "h": "5da64ea2edd3729f0bacddd48669b908c09f16c1ce392fef929eff0b4f178fea"
+   "h": "64b49e71b2048b4f6635c17881020e086bc0660713d45c26c6d424dbb5da2bfd"
   },
   {
    "p": "_test-accounts/site/privacy.html",
@@ -5978,8 +5978,8 @@
   },
   {
    "p": "_test-accounts/site/settings/index.html",
-   "s": 12426,
-   "h": "54049d50b1050670c891413c92209b58980473e4ee792a1d1ebe5f3f900025c7"
+   "s": 12558,
+   "h": "cdb8d27b78f8e4d0bdb0e2fd2ea0e2c30984fa69603272baf42ede9f429551a6"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6038,8 +6038,8 @@
   },
   {
    "p": "classroom-tools/group-maker/index.html",
-   "s": 19326,
-   "h": "0f04a2295dc85222c21bf56021b75130ac0ee82b9dfff4f3b8bf5e8fbaa4701e"
+   "s": 19687,
+   "h": "325971fdc96d519b40aff26f56cbe2a8739711029f2103a26fbbe84493b2c153"
   },
   {
    "p": "classroom-tools/hundred-chart/index.html",
@@ -6088,8 +6088,8 @@
   },
   {
    "p": "classroom-tools/whiteboard/index.html",
-   "s": 6434,
-   "h": "85e0548363a52e1fe24e0e6e3a5ad1bf497b080aa9fa913fca5c84321b2d2bc3"
+   "s": 6863,
+   "h": "eb64b1b8d4ad33b2e6434d1533d7c195beae53681fd3d95a09a3402216393457"
   },
   {
    "p": "classroom-tools/xy-axis/index.html",
@@ -6164,7 +6164,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "5b43aa21326865dd0abe1348fde0f12cfa351e7bf4b3d0e6d14f576b14b5bd84"
+   "h": "5966b2991a8ecf2c4d22ffe885b2c80d392a0b5fe146bee56d961c9937f6ddec"
   },
   {
    "p": "privacy.html",
@@ -6178,8 +6178,8 @@
   },
   {
    "p": "settings/index.html",
-   "s": 12378,
-   "h": "b38ceeb9a54d0fd55164759583f6d8ca2bcd9f476de317d49853a025a7af450f"
+   "s": 12510,
+   "h": "e64a3c22b645bf92e04148c19df9ff222ebabfd239082e2e32c3c5bc43ad8dac"
   },
   {
    "p": "student-privacy.html",
@@ -6203,8 +6203,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 11266,
-   "h": "c3bce262631b2d1b81063857389621fb6acf6bf9b6890502ca2ac9a5ca9f820e"
+   "s": 11330,
+   "h": "ff7390fa6651a12153dc480e98d52f906f870cbb9be241341934e13354e40441"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6213,18 +6213,18 @@
   },
   {
    "p": "sw.js",
-   "s": 11226,
-   "h": "db8d521eac54f2daa4cb05eef64bcb481cdb23fd03ef57c80a16425f834e2114"
+   "s": 11290,
+   "h": "02d67b9a18dbab31e251a4aa143ea51dc038c149b035ba338ab5997413d7fde8"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v167",
+ "site_version": "v168",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v83",
-  "_test-accounts/site/sw.js": "ma-site-v168",
+  "_test-accounts/site/sw.js": "ma-site-v169",
   "quiet-water/sw.js": "quiet-water-site-v83",
-  "sw.js": "ma-site-v167"
+  "sw.js": "ma-site-v168"
  },
- "smoke_marker": "cb-release:418d3861c6eec2503e68917b9c25e81efec41ba3:44",
- "index_nomarker_sha256": "a1b131ef5d7696f23e53a6ca14178f9d871c7e47a6ab9e3fa8ccb82f4c4901df"
+ "smoke_marker": "cb-release:59eb04e9c994a8acfd4bf6494690e891529e190d:45",
+ "index_nomarker_sha256": "b1cdd52c745f407935a9b5ef902543382e128a402539008655c64446cf420ef0"
 }
