@@ -1,0 +1,186 @@
+{
+ "format": 1,
+ "channel": "console",
+ "seq": 1,
+ "commit": "fa2973ccebae98d02226f01264719011b4d593b0",
+ "target": "launch",
+ "version": "c1-2026-12-28",
+ "created": "2026-12-28 21:00:58 PST",
+ "bundle": "bundles/fa2973ccebae98d02226f01264719011b4d593b0-1.bin",
+ "sha256": "c144b266dd7b6eeb90793d3028604f281f82baebc639b46fbe603ad8fc5b2bfa",
+ "size": 156149,
+ "note": "First console release, Zach okayed: membership emails console-api patch, dash-shortcuts catalog line, pre-launch trials console changes",
+ "files": [
+  {
+   "p": "_console-patches/10-membership-emails.json",
+   "s": 8808,
+   "h": "1c41bafe71f0eb0d19a7bd1a302c4615b46ffcfce28024b20adf7e04c8453852"
+  },
+  {
+   "p": "_console-patches/20-dash-shortcuts.json",
+   "s": 606,
+   "h": "05d7fef8e211334ae9ea371dd20e511f99a5347411f4dff312a7809906f6679a"
+  },
+  {
+   "p": "_console-patches/30-trials-prelaunch.json",
+   "s": 14023,
+   "h": "30e199ebc0317e14fa82c1dd38e5152ac0047a7cbba26de9024c2a48b9adf7c6"
+  },
+  {
+   "p": "accounts.js",
+   "s": 33073,
+   "h": "9c570ab7fbeb815248c36f46f3abf8809bd8a769c6008fb1ca6fbf09be3d0a51"
+  },
+  {
+   "p": "activity.js",
+   "s": 5703,
+   "h": "f3d82abd86f149d296b7bf434697b5b2e35653840857aeed8f9fa17b28bc7b9a"
+  },
+  {
+   "p": "admin.css",
+   "s": 30753,
+   "h": "56e86222a92b0de5d1bb6a3f1cb434d15ce5404d557524b7738a3cfa6cbf392c"
+  },
+  {
+   "p": "admin.js",
+   "s": 12000,
+   "h": "d81155082920db3d3c289fc1a4453270561f16f4268a06da3300cd0464543cfb"
+  },
+  {
+   "p": "analytics.js",
+   "s": 9522,
+   "h": "2928e9c5cfa87dc1e2c63de71a3fe06698e0fdd6711bbf8139c75c17ca8840db"
+  },
+  {
+   "p": "api/deploy.php",
+   "s": 4157,
+   "h": "d5a93d03dd5b8b6836126aa7f7aaf3ef2814606b611c3e26effe478ab3881858"
+  },
+  {
+   "p": "api/index.php",
+   "s": 1284,
+   "h": "1d37c478fb0a34aa1fac46cda10cb2fe17fa089f022de536abdab02cb59c5b74"
+  },
+  {
+   "p": "auth.js",
+   "s": 1939,
+   "h": "c344d32a364b4d927645cf2bc2103236e37e4c7f62eaa8e7deda645c005508a2"
+  },
+  {
+   "p": "banners.js",
+   "s": 21686,
+   "h": "46fc96fe079a52ba766ac357212e7fc6fe5f3df52a154083d632d3153b74fa50"
+  },
+  {
+   "p": "billing.js",
+   "s": 9517,
+   "h": "141c88f0936ebd040c043c1668838fce7103dc701b8aceebea5db00e5461bfd7"
+  },
+  {
+   "p": "bugs.js",
+   "s": 16242,
+   "h": "23638a7b0037240a65730a61dc9e813ece4415f2ece852a21526de313eb573fb"
+  },
+  {
+   "p": "classbunch-wordmark.svg",
+   "s": 8139,
+   "h": "3aef7735231e06333e179b558dde08c5481de959a2e3218c326317f3cda29827"
+  },
+  {
+   "p": "console-api/membership-emails.php",
+   "s": 14607,
+   "h": "b0a11aa2d4d143d8dc091483c241dccff92070d834212e42885d47f3c4050818"
+  },
+  {
+   "p": "deploy.js",
+   "s": 5769,
+   "h": "354e83174d471c29d33f522f2c1de963138d202f2b1e7949beb9e221d6bb42f4"
+  },
+  {
+   "p": "districts.js",
+   "s": 15821,
+   "h": "7f70f8922753031f677da9d02910b3939f1071c7f8a475d78052769ef0a0fcf8"
+  },
+  {
+   "p": "features.js",
+   "s": 16881,
+   "h": "d80bb677a7307cbd5d1465a683dd802735985f4bb2b4b7315e3b8dce617d39f7"
+  },
+  {
+   "p": "fonts/OFL.txt",
+   "s": 4385,
+   "h": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+  },
+  {
+   "p": "fonts/inter-var.woff2",
+   "s": 29500,
+   "h": "0cc4a080dd25d70d49d702997a86bf87d6300350e695d058c9a08a887f8a1a7e"
+  },
+  {
+   "p": "fonts/nunito-sans-800.woff2",
+   "s": 11600,
+   "h": "1de8100d143030167cf7cee545d856da0ce9aa7835600fd7698a84987f27fd78"
+  },
+  {
+   "p": "health.js",
+   "s": 17778,
+   "h": "cb0102c3c159f91562a4352dbac97fc6aa46538df99d2c5b2093f6950bafaab5"
+  },
+  {
+   "p": "icon.svg",
+   "s": 317,
+   "h": "ca32460608a954173f2ee500cee22bfb5e835682746c54f6a43626f59ce9d27b"
+  },
+  {
+   "p": "messages.css",
+   "s": 12510,
+   "h": "fe77c021bc8ab134ab282b23c2cd00e74cc0b387678aa7ff457f1ce85c562d99"
+  },
+  {
+   "p": "messages.js",
+   "s": 29750,
+   "h": "8bb87a36843c9caa2d6fba04f9f9be3b6cb445e1e8cfb14ee496ef45fd2b70e4"
+  },
+  {
+   "p": "qr.js",
+   "s": 1115,
+   "h": "19739b11b3cdbd00ad8b8ef3babb217cb5f75c2d93f09b8e6c3f372740f2cb42"
+  },
+  {
+   "p": "robots.txt",
+   "s": 26,
+   "h": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  {
+   "p": "signin-brand.css",
+   "s": 4827,
+   "h": "21572eedbdc7034c9ba04be80bc12bd51ba38e7598ca3d3a867edffc5142d76f"
+  },
+  {
+   "p": "signin.js",
+   "s": 8222,
+   "h": "41276f14bf1cf78c8b0c0f41de59d0ec6052709dfa0e7839e07fb424a80b4322"
+  },
+  {
+   "p": "start.js",
+   "s": 137,
+   "h": "652525f06a7a4e5c22fa83ec05766efd1af7706f08bc9239e4304671712f362d"
+  },
+  {
+   "p": "vendor/qrcode.js",
+   "s": 56833,
+   "h": "f9b2114c46ad77f28c36432d32aa2300cebb7f6abe3e4c59bf95542b3bf2856f"
+  },
+  {
+   "p": "index.html",
+   "s": 42073,
+   "h": "8a7a1818db04025375c515ed10b959a799f17dbb29541ba2a371e78719dee4c5"
+  },
+  {
+   "p": "signin.html",
+   "s": 5833,
+   "h": "a1edb740009baf15d2a2b672e52ad600bdc1caad0a2a346fb651568d27a091a3"
+  }
+ ],
+ "smoke_marker": "cb-release:fa2973ccebae98d02226f01264719011b4d593b0:1"
+}
