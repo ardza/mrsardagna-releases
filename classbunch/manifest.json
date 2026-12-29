@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 49,
- "commit": "66a32c4cac8c290296de3243925acf8de62c4ba0",
+ "seq": 50,
+ "commit": "c0f351ed36c40701a56d05debf983a07d9b907e6",
  "target": "launch",
- "version": "r49-2026-12-28",
- "created": "2026-12-28 23:30:59 PST",
- "bundle": "bundles/66a32c4cac8c290296de3243925acf8de62c4ba0-49.bin",
- "sha256": "25efd393bb04af4af7b7fad035575aa5e02b2edf1224f1863fb998d391705d7c",
- "size": 25717138,
- "note": "Bigger solar facts, signed-out homepage fonts, Monkey Chain vines, Lamp settings, blob size",
+ "version": "r50-2026-12-29",
+ "created": "2026-12-29 14:41:43 PST",
+ "bundle": "bundles/c0f351ed36c40701a56d05debf983a07d9b907e6-50.bin",
+ "sha256": "02e50cd950bcbbfa32fd8344da76fe0ba94acc94b7e87e4244317f85eab80f5f",
+ "size": 26106629,
+ "note": "r50: Solar System planet spin and the new Balloon House with the UFO and alien",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -2087,6 +2087,56 @@
    "h": "7fef3784482e7f2fa23cdd263b4e81d90c202be2241ab64b7ac23ac106482bc8"
   },
   {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/earth-map.webp",
+   "s": 17768,
+   "h": "91956fd5d109a2080cc8a11755280d3b88ea80e032caff1ba0bcb95285199425"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/jupiter-map.webp",
+   "s": 1824,
+   "h": "03f16d8e525c17da29e5c47af7d5615efa8b3cfa86978b19ea089f0e66684378"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/mars-map.webp",
+   "s": 22266,
+   "h": "a960be1c0e31b2613070af14213362f81b4c1f8c1126099d36d02857c2705639"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/mercury-map.webp",
+   "s": 18630,
+   "h": "bec4c99bc984bbd152062cccb7c35b5ee1e9e934d74eb2702406e5304bd1b9bf"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/neptune-map.webp",
+   "s": 19798,
+   "h": "15cc1817ee0e0d3f414219d33e6214668b3bcd029db8bcac5525d9e49039dcf6"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/saturn-map.webp",
+   "s": 23428,
+   "h": "ffa7bf41b0ba0bdd219e497fac434310c653b0570a1c8879339fc2c4d068cb46"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/saturn-rings.webp",
+   "s": 22906,
+   "h": "86c22393d40a3b72590e12c650a6c313b48f7adfad14caa3083ff1cd90c045ab"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/uranus-map.webp",
+   "s": 20948,
+   "h": "94cfb52bdf1620f5fce329fd96a6d92ae78e0ae66a8c90f73da7681792f2bf73"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/uranus-rings.webp",
+   "s": 5138,
+   "h": "7a3c56a6a8b16e45d311e5b469d4aaa4ed3ef1f5d034ac8d8fdefb62b3f8165e"
+  },
+  {
+   "p": "_test-accounts/site/quiet-water/assets/solar-system/spin/venus-map.webp",
+   "s": 21932,
+   "h": "bd452b3b2fb4fac1bf4e7987ec22aa566bbba0f3875c7c61bcaa984155fb9ee4"
+  },
+  {
    "p": "_test-accounts/site/quiet-water/assets/solar-system/starfield-portrait.webp",
    "s": 40450,
    "h": "76bdf3743422a7acbdfaad3ff0392ff5a5ced61f0503ac398bb1ca8855693834"
@@ -2758,8 +2808,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/balloons.js",
-   "s": 63648,
-   "h": "be13d0d7c47186cfbbdb19fd42fee92eb2ec4268d1d72aa3c13ff17888a277e5"
+   "s": 121644,
+   "h": "e9f107496833cc3d5d99b596a26ca04335848ef8773ae5ebff27150a0056cb8c"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/bounce-pics.js",
@@ -2813,8 +2863,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/main.js",
-   "s": 23040,
-   "h": "1bcc8450ef2b53f3e3340ed80e1afca5442c214d41d0c33eb6d10bbf5777ff5d"
+   "s": 23124,
+   "h": "c553c0e4a6385399019846e3ab2ef5b403c53edbd13a2d06e4fe346a644ca382"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/monkeys.js",
@@ -2838,8 +2888,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/js/solar-system.js",
-   "s": 48891,
-   "h": "dc7e7ccd019d88df56e7d8481c5b7682f78ac636428051fe952c372cdfc2067a"
+   "s": 56200,
+   "h": "23d5bc6b876a3005acbf925e3cbfcbb4d2b0f6022df0c5d5a527b9abdec175f6"
   },
   {
    "p": "_test-accounts/site/quiet-water/js/state-symbols.js",
@@ -4912,6 +4962,56 @@
    "h": "7fef3784482e7f2fa23cdd263b4e81d90c202be2241ab64b7ac23ac106482bc8"
   },
   {
+   "p": "quiet-water/assets/solar-system/spin/earth-map.webp",
+   "s": 17768,
+   "h": "91956fd5d109a2080cc8a11755280d3b88ea80e032caff1ba0bcb95285199425"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/jupiter-map.webp",
+   "s": 1824,
+   "h": "03f16d8e525c17da29e5c47af7d5615efa8b3cfa86978b19ea089f0e66684378"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/mars-map.webp",
+   "s": 22266,
+   "h": "a960be1c0e31b2613070af14213362f81b4c1f8c1126099d36d02857c2705639"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/mercury-map.webp",
+   "s": 18630,
+   "h": "bec4c99bc984bbd152062cccb7c35b5ee1e9e934d74eb2702406e5304bd1b9bf"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/neptune-map.webp",
+   "s": 19798,
+   "h": "15cc1817ee0e0d3f414219d33e6214668b3bcd029db8bcac5525d9e49039dcf6"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/saturn-map.webp",
+   "s": 23428,
+   "h": "ffa7bf41b0ba0bdd219e497fac434310c653b0570a1c8879339fc2c4d068cb46"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/saturn-rings.webp",
+   "s": 22906,
+   "h": "86c22393d40a3b72590e12c650a6c313b48f7adfad14caa3083ff1cd90c045ab"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/uranus-map.webp",
+   "s": 20948,
+   "h": "94cfb52bdf1620f5fce329fd96a6d92ae78e0ae66a8c90f73da7681792f2bf73"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/uranus-rings.webp",
+   "s": 5138,
+   "h": "7a3c56a6a8b16e45d311e5b469d4aaa4ed3ef1f5d034ac8d8fdefb62b3f8165e"
+  },
+  {
+   "p": "quiet-water/assets/solar-system/spin/venus-map.webp",
+   "s": 21932,
+   "h": "bd452b3b2fb4fac1bf4e7987ec22aa566bbba0f3875c7c61bcaa984155fb9ee4"
+  },
+  {
    "p": "quiet-water/assets/solar-system/starfield-portrait.webp",
    "s": 40450,
    "h": "76bdf3743422a7acbdfaad3ff0392ff5a5ced61f0503ac398bb1ca8855693834"
@@ -5583,8 +5683,8 @@
   },
   {
    "p": "quiet-water/js/balloons.js",
-   "s": 63648,
-   "h": "be13d0d7c47186cfbbdb19fd42fee92eb2ec4268d1d72aa3c13ff17888a277e5"
+   "s": 121644,
+   "h": "e9f107496833cc3d5d99b596a26ca04335848ef8773ae5ebff27150a0056cb8c"
   },
   {
    "p": "quiet-water/js/bounce-pics.js",
@@ -5638,8 +5738,8 @@
   },
   {
    "p": "quiet-water/js/main.js",
-   "s": 23040,
-   "h": "1bcc8450ef2b53f3e3340ed80e1afca5442c214d41d0c33eb6d10bbf5777ff5d"
+   "s": 23124,
+   "h": "c553c0e4a6385399019846e3ab2ef5b403c53edbd13a2d06e4fe346a644ca382"
   },
   {
    "p": "quiet-water/js/monkeys.js",
@@ -5663,8 +5763,8 @@
   },
   {
    "p": "quiet-water/js/solar-system.js",
-   "s": 48891,
-   "h": "dc7e7ccd019d88df56e7d8481c5b7682f78ac636428051fe952c372cdfc2067a"
+   "s": 56200,
+   "h": "23d5bc6b876a3005acbf925e3cbfcbb4d2b0f6022df0c5d5a527b9abdec175f6"
   },
   {
    "p": "quiet-water/js/state-symbols.js",
@@ -5974,7 +6074,7 @@
   {
    "p": "_test-accounts/site/quiet-water/index.html",
    "s": 6036,
-   "h": "65b5138ccf6a918657d722125e7a6d52d8c75aeedd9c97039e7d69bab95c3c9d"
+   "h": "766392dbab31345d254ed94e07c48d1ae258d8723bc4d0fbfb7d5c0add5ac939"
   },
   {
    "p": "_test-accounts/site/settings/index.html",
@@ -6164,7 +6264,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "94100f5a253cb546dbf7ccd3ffae6b15201040de4fc95760ff62dd0ff2845e05"
+   "h": "2c50ce16a812c8878ea189adc3a1381b459e0e4da02b2227d2b2e43d098e205e"
   },
   {
    "p": "privacy.html",
@@ -6174,7 +6274,7 @@
   {
    "p": "quiet-water/index.html",
    "s": 5988,
-   "h": "64d13a1960dbca951458220244351b4d7fc37921a81956664b12af2c0a94e84f"
+   "h": "7d7b2ad0e837e35e61d26d6885894bc9874caa15f63e4f66443132990875957a"
   },
   {
    "p": "settings/index.html",
@@ -6198,8 +6298,8 @@
   },
   {
    "p": "_test-accounts/site/quiet-water/sw.js",
-   "s": 5668,
-   "h": "49642c39a66bb48585f91c25d580891366a1cc06098b486b7207e20b9847d564"
+   "s": 6398,
+   "h": "9210635f035757135bad9f434b7321afdd0b2f9bad40414ac1b42ff0e46df4e2"
   },
   {
    "p": "_test-accounts/site/sw.js",
@@ -6208,8 +6308,8 @@
   },
   {
    "p": "quiet-water/sw.js",
-   "s": 5668,
-   "h": "49642c39a66bb48585f91c25d580891366a1cc06098b486b7207e20b9847d564"
+   "s": 6398,
+   "h": "9210635f035757135bad9f434b7321afdd0b2f9bad40414ac1b42ff0e46df4e2"
   },
   {
    "p": "sw.js",
@@ -6220,11 +6320,11 @@
  "fixed_bugs": [],
  "site_version": "v172",
  "sw_cache": {
-  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v85",
+  "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v86",
   "_test-accounts/site/sw.js": "ma-site-v173",
-  "quiet-water/sw.js": "quiet-water-site-v85",
+  "quiet-water/sw.js": "quiet-water-site-v86",
   "sw.js": "ma-site-v172"
  },
- "smoke_marker": "cb-release:66a32c4cac8c290296de3243925acf8de62c4ba0:49",
+ "smoke_marker": "cb-release:c0f351ed36c40701a56d05debf983a07d9b907e6:50",
  "index_nomarker_sha256": "78fe0616e57a794b4ebc7708a5f9b21977875df5107fc6518af62d2a4eee48a6"
 }
