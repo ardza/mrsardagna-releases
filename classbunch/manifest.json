@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "classbunch",
- "seq": 38,
- "commit": "af332fe11eccc07332cc3b03af04f621e5598422",
+ "seq": 39,
+ "commit": "7c49e1e3e7d6174eaa2de0baacd83ef782256935",
  "target": "launch",
- "version": "r38-2026-12-28",
- "created": "2026-12-28 17:12:11 PST",
- "bundle": "bundles/af332fe11eccc07332cc3b03af04f621e5598422-38.bin",
- "sha256": "f0703305a6980c6f8febbd32e9af9b5735ed1a35b4e2196942c12d72192471e8",
- "size": 25664872,
- "note": "Dec 28 2026 5:02 PM PT: Release 36 - Quiet Time constellation picture opacity lowered from 0.54 to 0.40 per Zach; no switches changed",
+ "version": "r39-2026-12-28",
+ "created": "2026-12-28 17:20:58 PST",
+ "bundle": "bundles/7c49e1e3e7d6174eaa2de0baacd83ef782256935-39.bin",
+ "sha256": "91ed989f83b6de76275a9053f49b25268c58eb786fc3ea2ef050330fd98a23ab",
+ "size": 25666466,
+ "note": "Dec 28 2026 5:03 PM PT: Release 37 - Settings No district option, default when no district is saved; no switches changed",
  "files": [
   {
    "p": "_test-accounts/accounts-bugs.js",
@@ -803,8 +803,8 @@
   },
   {
    "p": "_test-accounts/site/js/countdown-page.js",
-   "s": 15832,
-   "h": "ea703b318f5bf730407092720fa85d5ec657be2ae64ba4173575a8378b099173"
+   "s": 15955,
+   "h": "4adbc44ebfba18beb775b3bfe4c619a74abbac4ee25c1790c3524a907c296627"
   },
   {
    "p": "_test-accounts/site/js/countdown-view.js",
@@ -813,8 +813,8 @@
   },
   {
    "p": "_test-accounts/site/js/dashboard.js",
-   "s": 208116,
-   "h": "19688d00435cfb3766b4b9d3888668be643f1f79335052ab75cc618b88e115e6"
+   "s": 208523,
+   "h": "1fd6afd798939c34e1b799c3271319eed4c9d5e591ed03436aea9c2f12f95ca9"
   },
   {
    "p": "_test-accounts/site/js/define.js",
@@ -823,8 +823,8 @@
   },
   {
    "p": "_test-accounts/site/js/district.js",
-   "s": 6969,
-   "h": "08479f297431bc870ac698c9adfdfa263013ccdc580b89d6429e2c1e127099e6"
+   "s": 8800,
+   "h": "cf0f0afd2572183c16852ce4503a885725b9d6f9f6cf54d7a7649c9f471fdadb"
   },
   {
    "p": "_test-accounts/site/js/first-login-guide.js",
@@ -948,8 +948,8 @@
   },
   {
    "p": "_test-accounts/site/js/lunch.js",
-   "s": 12117,
-   "h": "b00f5e3e86f38831dde167ed9a64aa22f9ba8a017da41437d7792b6e630fb8f2"
+   "s": 12317,
+   "h": "5180c569f05c0accc9f899ca1cde889c4d31db57a98902bdbc5deb8dea614a1c"
   },
   {
    "p": "_test-accounts/site/js/math-engine.js",
@@ -1013,8 +1013,8 @@
   },
   {
    "p": "_test-accounts/site/js/settings-page.js",
-   "s": 14349,
-   "h": "d11721a7ca0d33f4d932c606658132945473ef56662e5b6fa7a83a0da21660b0"
+   "s": 15063,
+   "h": "86010fbbf8f1260b993cb67bfd9458833e6d77df25998c5be6d45d9c99a7d048"
   },
   {
    "p": "_test-accounts/site/js/settings-panes.js",
@@ -3628,8 +3628,8 @@
   },
   {
    "p": "js/countdown-page.js",
-   "s": 15832,
-   "h": "ea703b318f5bf730407092720fa85d5ec657be2ae64ba4173575a8378b099173"
+   "s": 15955,
+   "h": "4adbc44ebfba18beb775b3bfe4c619a74abbac4ee25c1790c3524a907c296627"
   },
   {
    "p": "js/countdown-view.js",
@@ -3638,8 +3638,8 @@
   },
   {
    "p": "js/dashboard.js",
-   "s": 208116,
-   "h": "19688d00435cfb3766b4b9d3888668be643f1f79335052ab75cc618b88e115e6"
+   "s": 208523,
+   "h": "1fd6afd798939c34e1b799c3271319eed4c9d5e591ed03436aea9c2f12f95ca9"
   },
   {
    "p": "js/define.js",
@@ -3648,8 +3648,8 @@
   },
   {
    "p": "js/district.js",
-   "s": 6969,
-   "h": "08479f297431bc870ac698c9adfdfa263013ccdc580b89d6429e2c1e127099e6"
+   "s": 8800,
+   "h": "cf0f0afd2572183c16852ce4503a885725b9d6f9f6cf54d7a7649c9f471fdadb"
   },
   {
    "p": "js/first-login-guide.js",
@@ -3773,8 +3773,8 @@
   },
   {
    "p": "js/lunch.js",
-   "s": 12117,
-   "h": "b00f5e3e86f38831dde167ed9a64aa22f9ba8a017da41437d7792b6e630fb8f2"
+   "s": 12317,
+   "h": "5180c569f05c0accc9f899ca1cde889c4d31db57a98902bdbc5deb8dea614a1c"
   },
   {
    "p": "js/math-engine.js",
@@ -3838,8 +3838,8 @@
   },
   {
    "p": "js/settings-page.js",
-   "s": 14349,
-   "h": "d11721a7ca0d33f4d932c606658132945473ef56662e5b6fa7a83a0da21660b0"
+   "s": 15063,
+   "h": "86010fbbf8f1260b993cb67bfd9458833e6d77df25998c5be6d45d9c99a7d048"
   },
   {
    "p": "js/settings-panes.js",
@@ -5898,8 +5898,8 @@
   },
   {
    "p": "_test-accounts/site/countdown/index.html",
-   "s": 8167,
-   "h": "ec7a34023d762d384e937369022ecad5ef9508275657de1524195ef012bebb6a"
+   "s": 8120,
+   "h": "c8f8f77b9784597d90e9eac5d406b6b1aa40d8b4cd747269f02aba529d7732c6"
   },
   {
    "p": "_test-accounts/site/games/cactus-garden/index.html",
@@ -5959,7 +5959,7 @@
   {
    "p": "_test-accounts/site/index.html",
    "s": 10643,
-   "h": "8f592fd874a6aeb11dcc2e8e645437bab862b329a70a2b82fc1ffb1cf53bcfd3"
+   "h": "54ef6ea80ae75bfb81b682c0a64226e269eaeefffe60a2c3988d0570a9b1ea25"
   },
   {
    "p": "_test-accounts/site/privacy.html",
@@ -5973,8 +5973,8 @@
   },
   {
    "p": "_test-accounts/site/settings/index.html",
-   "s": 12367,
-   "h": "88e47f866c8c6a728300b3f738469f205733d3841873b32effe4577ec998622a"
+   "s": 12426,
+   "h": "e95b3f5bf8f4bfbd02f16fae9b8e58b1721d28fb9651e34ee8ae4dee20c4cece"
   },
   {
    "p": "_test-accounts/site/student-privacy.html",
@@ -6098,8 +6098,8 @@
   },
   {
    "p": "countdown/index.html",
-   "s": 8119,
-   "h": "11a38a4792ef6a301cfd120c272d06bb8aaed50089d820f7478526f4e48ccfc9"
+   "s": 8072,
+   "h": "8f0963d2bbd8302a1b5f95e14f9620e238c9e23cca1e7d65f4841e35452654bc"
   },
   {
    "p": "games/cactus-garden/index.html",
@@ -6159,7 +6159,7 @@
   {
    "p": "index.html",
    "s": 10685,
-   "h": "7f57bfa37e1a6080a06862dcb21911cda99838c2f09a40049336bacfe07515d8"
+   "h": "e9a9286baefc72c30fd6de907afc0227d3ea8d407fe046bd0816180a8fef558b"
   },
   {
    "p": "privacy.html",
@@ -6173,8 +6173,8 @@
   },
   {
    "p": "settings/index.html",
-   "s": 12319,
-   "h": "cf6fb649dbd539196c9c3c6ce0acdc23ec3fb44329df2184bd8f1a281bb3ef55"
+   "s": 12378,
+   "h": "c5003651300542bc746967849ce4f5d25b6f095f64e7dacb4ea5975d68c1486f"
   },
   {
    "p": "student-privacy.html",
@@ -6198,8 +6198,8 @@
   },
   {
    "p": "_test-accounts/site/sw.js",
-   "s": 10424,
-   "h": "2f14a14afc6a05878b6ff8a231cd1c718f0d8e88a66ffb7912d9b2c07d214157"
+   "s": 10519,
+   "h": "57bbe4081a0e373514a8ebed3667836d85d900384455123fe88d40ff9cbfafda"
   },
   {
    "p": "quiet-water/sw.js",
@@ -6208,18 +6208,18 @@
   },
   {
    "p": "sw.js",
-   "s": 10384,
-   "h": "ce0ddee5ac0a6da3315d4cd8fe5b0a0fea99381d3cd757726d4e375c6b21c2ef"
+   "s": 10479,
+   "h": "ef49fc76b69da88e8d48f5723d264353a1091a7d94dbe0cecdc63ab1bd93b643"
   }
  ],
  "fixed_bugs": [],
- "site_version": "v161",
+ "site_version": "v162",
  "sw_cache": {
   "_test-accounts/site/quiet-water/sw.js": "quiet-water-site-v81",
-  "_test-accounts/site/sw.js": "ma-site-v162",
+  "_test-accounts/site/sw.js": "ma-site-v163",
   "quiet-water/sw.js": "quiet-water-site-v81",
-  "sw.js": "ma-site-v161"
+  "sw.js": "ma-site-v162"
  },
- "smoke_marker": "cb-release:af332fe11eccc07332cc3b03af04f621e5598422:38",
- "index_nomarker_sha256": "56532b5141b9d95446771572c56d201cb12bb26352c7bc11d97955287ccc5eb3"
+ "smoke_marker": "cb-release:7c49e1e3e7d6174eaa2de0baacd83ef782256935:39",
+ "index_nomarker_sha256": "ddac97449c4b8a0193a521bea5d749df940b4bc205f207dd27d282e7c8b1b3f4"
 }
