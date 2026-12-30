@@ -1,31 +1,16 @@
 {
  "format": 1,
  "channel": "console",
- "seq": 3,
- "commit": "c6d01352b66fb96f8cf11880a608307c6841a919",
+ "seq": 4,
+ "commit": "cfe5570b516435d0e2a1db5c593c970ec5de0bc7",
  "target": "launch",
- "version": "c3-2026-12-29",
- "created": "2026-12-29 17:51:53 PST",
- "bundle": "bundles/c6d01352b66fb96f8cf11880a608307c6841a919-3.bin",
- "sha256": "abf64c915884254ed35e580ce9a67891f3ac8093643163fd9fc376d0c4d25e73",
- "size": 200588,
+ "version": "c4-2026-12-29",
+ "created": "2026-12-29 17:54:19 PST",
+ "bundle": "bundles/cfe5570b516435d0e2a1db5c593c970ec5de0bc7-4.bin",
+ "sha256": "46c6f047ec5235d549822ea79305eeaf91371644f7a047f7cf3742e1a7c42753",
+ "size": 195393,
  "note": "Console Install as app, Zach okayed Dec 29 5:38 PM PT",
  "files": [
-  {
-   "p": "_console-patches/10-membership-emails.json",
-   "s": 8808,
-   "h": "1c41bafe71f0eb0d19a7bd1a302c4615b46ffcfce28024b20adf7e04c8453852"
-  },
-  {
-   "p": "_console-patches/20-dash-shortcuts.json",
-   "s": 606,
-   "h": "05d7fef8e211334ae9ea371dd20e511f99a5347411f4dff312a7809906f6679a"
-  },
-  {
-   "p": "_console-patches/30-trials-prelaunch.json",
-   "s": 14023,
-   "h": "30e199ebc0317e14fa82c1dd38e5152ac0047a7cbba26de9024c2a48b9adf7c6"
-  },
   {
    "p": "accounts.js",
    "s": 33073,
@@ -214,7 +199,7 @@
   {
    "p": "index.html",
    "s": 42226,
-   "h": "0fb7d06009cac89a1de1d5c746da5b377ee674f87a83f83c3e304521269cbfb0"
+   "h": "8a97a43e9ff4f8a60cbd19760e97e4897386f865a604ebefdb14552ff977b78d"
   },
   {
    "p": "signin.html",
@@ -222,5 +207,5 @@
    "h": "a50cfb06ca42057eca238f462546be122c8d465f772fedbe9216401468e69439"
   }
  ],
- "smoke_marker": "cb-release:c6d01352b66fb96f8cf11880a608307c6841a919:3"
+ "smoke_marker": "cb-release:cfe5570b516435d0e2a1db5c593c970ec5de0bc7:4"
 }
