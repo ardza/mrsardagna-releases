@@ -1,14 +1,14 @@
 {
  "format": 1,
  "channel": "console",
- "seq": 4,
+ "seq": 5,
  "commit": "cfe5570b516435d0e2a1db5c593c970ec5de0bc7",
  "target": "launch",
- "version": "c4-2026-12-29",
- "created": "2026-12-29 17:54:19 PST",
- "bundle": "bundles/cfe5570b516435d0e2a1db5c593c970ec5de0bc7-4.bin",
- "sha256": "46c6f047ec5235d549822ea79305eeaf91371644f7a047f7cf3742e1a7c42753",
- "size": 195393,
+ "version": "c5-2026-12-29",
+ "created": "2026-12-29 17:56:00 PST",
+ "bundle": "bundles/cfe5570b516435d0e2a1db5c593c970ec5de0bc7-5.bin",
+ "sha256": "e3feb1c94fbe5711822ca4f8129bc4bdcf40565c50ee1b7d1bb302b89a9afc2e",
+ "size": 195398,
  "note": "Console Install as app, Zach okayed Dec 29 5:38 PM PT",
  "files": [
   {
@@ -199,7 +199,7 @@
   {
    "p": "index.html",
    "s": 42226,
-   "h": "8a97a43e9ff4f8a60cbd19760e97e4897386f865a604ebefdb14552ff977b78d"
+   "h": "0230d7e7a7e68c6d3754d2493f7aac62a6c2cb5af0261ff01488753bfadbe57b"
   },
   {
    "p": "signin.html",
@@ -207,5 +207,5 @@
    "h": "a50cfb06ca42057eca238f462546be122c8d465f772fedbe9216401468e69439"
   }
  ],
- "smoke_marker": "cb-release:cfe5570b516435d0e2a1db5c593c970ec5de0bc7:4"
+ "smoke_marker": "cb-release:cfe5570b516435d0e2a1db5c593c970ec5de0bc7:5"
 }
