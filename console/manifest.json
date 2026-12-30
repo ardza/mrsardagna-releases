@@ -1,15 +1,15 @@
 {
  "format": 1,
  "channel": "console",
- "seq": 2,
- "commit": "834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a",
+ "seq": 3,
+ "commit": "c6d01352b66fb96f8cf11880a608307c6841a919",
  "target": "launch",
- "version": "c2-2026-12-28",
- "created": "2026-12-28 21:10:17 PST",
- "bundle": "bundles/834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a-2.bin",
- "sha256": "26ef02c1a05cc5e3c5eace19eac6473673c61e7694d0bea4446f237143bb0d8b",
- "size": 161002,
- "note": "Console release c2, Zach okayed: membership emails console-api patch, dash-shortcuts catalog line, pre-launch trials console changes; live console API door files kept",
+ "version": "c3-2026-12-29",
+ "created": "2026-12-29 17:51:53 PST",
+ "bundle": "bundles/c6d01352b66fb96f8cf11880a608307c6841a919-3.bin",
+ "sha256": "abf64c915884254ed35e580ce9a67891f3ac8093643163fd9fc376d0c4d25e73",
+ "size": 200588,
+ "note": "Console Install as app, Zach okayed Dec 29 5:38 PM PT",
  "files": [
   {
    "p": "_console-patches/10-membership-emails.json",
@@ -90,6 +90,46 @@
    "p": "console-api/membership-emails.php",
    "s": 14607,
    "h": "b0a11aa2d4d143d8dc091483c241dccff92070d834212e42885d47f3c4050818"
+  },
+  {
+   "p": "console-icon-192.png",
+   "s": 5662,
+   "h": "dc93c3679d94c1a29f0c66b4746d6a3e0f51e9e469197fa80e2e178043972e51"
+  },
+  {
+   "p": "console-icon-512.png",
+   "s": 16109,
+   "h": "841d30be87f165de90049e865ae9f8d85d3f67e880fd2dcb8fdc6237ee4823f0"
+  },
+  {
+   "p": "console-icon-maskable-192.png",
+   "s": 3699,
+   "h": "cf9b070b90dac880399d51c56ecd306b68ba789a59b84f51870a172a46e677d3"
+  },
+  {
+   "p": "console-icon-maskable-512.png",
+   "s": 9985,
+   "h": "7aadf6ceed0e3cd038128d3e8b7f89f7c53673634557b0eb13e5df3f9bdcaa59"
+  },
+  {
+   "p": "console-install.css",
+   "s": 2090,
+   "h": "d26a5ef948376be47f93ba83a3cb02b800fde8164b658a0b299a44e1720a4520"
+  },
+  {
+   "p": "console-install.js",
+   "s": 8003,
+   "h": "33ee05a440b045f753792ba297bc5662017db564cfc81e463866e414a51cb9f0"
+  },
+  {
+   "p": "console-manifest.json",
+   "s": 998,
+   "h": "a21aa1224a3b9c3b289949ec85ff1dca2f956fd0abab03b3c5e88e82f803540e"
+  },
+  {
+   "p": "console-sw.js",
+   "s": 3278,
+   "h": "59dc66bbdbccac758d5a4eb51b105e807d8daeb4d5a31cb89b1056fcc40eeeb4"
   },
   {
    "p": "deploy.js",
@@ -173,14 +213,14 @@
   },
   {
    "p": "index.html",
-   "s": 42073,
-   "h": "7b3096b5439f7de138b8dd958f819ed9084a699376dee8ffcbe583d674b5ecc8"
+   "s": 42226,
+   "h": "0fb7d06009cac89a1de1d5c746da5b377ee674f87a83f83c3e304521269cbfb0"
   },
   {
    "p": "signin.html",
-   "s": 5833,
-   "h": "a1edb740009baf15d2a2b672e52ad600bdc1caad0a2a346fb651568d27a091a3"
+   "s": 5931,
+   "h": "a50cfb06ca42057eca238f462546be122c8d465f772fedbe9216401468e69439"
   }
  ],
- "smoke_marker": "cb-release:834c9bdb6f8e79f2fbfa34246fe0eec5403e8d3a:2"
+ "smoke_marker": "cb-release:c6d01352b66fb96f8cf11880a608307c6841a919:3"
 }
